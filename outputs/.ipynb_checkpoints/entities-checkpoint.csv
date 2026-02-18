@@ -1,0 +1,194 @@
+row_id,start_char,end_char,text,text_norm,label
+0,68,80,breast cells,breast cells,CELL
+0,94,100,donors,donors,ORGANISM
+1,0,23,Human TFIIH kinase CDK7,human tfiih kinase cdk7,ORGANISM
+2,33,37,ESR1,esr1,GENE_OR_GENE_PRODUCT
+2,117,134,estrogen receptor,estrogen receptor,GENE_OR_GENE_PRODUCT
+2,144,168,breast cancer cell lines,breast cancer cell lines,CELL
+3,48,82,human vascular smooth muscle cells,human vascular smooth muscle cells,ORGANISM
+4,4,23,E3 ubiquitin ligase,e3 ubiquitin ligase,GENE_OR_GENE_PRODUCT
+4,91,95,ACF7,acf7,GENE_OR_GENE_PRODUCT
+5,0,3,p53,p53,GENE_OR_GENE_PRODUCT
+6,31,44,human lineage,human lineage,ORGANISM
+6,83,89,genome,genome,CELLULAR_COMPONENT
+7,0,4,MYCL,mycl,CELL
+7,9,14,EP400,ep400,GENE_OR_GENE_PRODUCT
+7,40,45,MCPyV,mcpyv,ORGANISM
+8,53,67,blood exosomes,blood exosomes,CELLULAR_COMPONENT
+9,15,20,ADAR1,adar1,GENE_OR_GENE_PRODUCT
+10,55,83,human pluripotent stem cells,human pluripotent stem cells,ORGANISM
+11,15,33,MCF10A-ER-Src cell,mcf10a-er-src cell,CELL
+12,21,25,BRD4,brd4,GENE_OR_GENE_PRODUCT
+13,0,4,HPIP,hpip,GENE_OR_GENE_PRODUCT
+13,29,38,cartilage,cartilage,TISSUE
+14,0,5,FOXP2,foxp2,GENE_OR_GENE_PRODUCT
+14,22,29,primate,primate,ORGANISM
+15,42,68,pancreas cancer cell lines,pancreas cancer cell lines,CELL
+15,160,163,E47,e47,GENE_OR_GENE_PRODUCT
+15,187,194,nucleus,nucleus,CELLULAR_COMPONENT
+15,210,219,tamoxifen,tamoxifen,SIMPLE_CHEMICAL
+16,87,96,leiomyoma,leiomyoma,CANCER
+17,52,62,Everolimus,everolimus,SIMPLE_CHEMICAL
+17,76,98,B Lymphoblastoid Cells,b lymphoblastoid cells,CELL
+18,0,11,Type I IFNs,type i ifns,GENE_OR_GENE_PRODUCT
+18,16,19,TNF,tnf,GENE_OR_GENE_PRODUCT
+18,68,85,Human Macrophages,human macrophages,ORGANISM
+19,27,35,C1orf106,c1orf106,GENE_OR_GENE_PRODUCT
+19,39,69,papillary thyroid cancer cells,papillary thyroid cancer cells,CANCER
+20,36,47,Cancer Cell,cancer cell,CANCER
+21,43,55,HEB-/- hESCs,heb-/- hescs,ORGANISM
+23,16,24,cellular,cellular,CELL
+23,132,143,single-cell,single-cell,CELL
+24,0,13,Human RNase L,human rnase l,ORGANISM
+24,24,33,Signaling,signaling,CELLULAR_COMPONENT
+25,77,83,cancer,cancer,CANCER
+27,65,84,neuroblastoma tumor,neuroblastoma tumor,CANCER
+27,112,117,tumor,tumor,CANCER
+28,34,60,bronchial epithelial cells,bronchial epithelial cells,CELL
+28,80,87,TGF-Î²1,tgf-î²1,GENE_OR_GENE_PRODUCT
+28,98,106,Estrogen,estrogen,SIMPLE_CHEMICAL
+29,7,11,Cell,cell,CELL
+29,39,95,human haemopoietic lympho-myeloid progenitor populations,human haemopoietic lympho-myeloid progenitor populations,ORGANISM
+29,97,101,LMPP,lmpp,CELL
+29,103,106,MLP,mlp,GENE_OR_GENE_PRODUCT
+29,111,114,GMP,gmp,SIMPLE_CHEMICAL
+30,28,31,CD8,cd8,GENE_OR_GENE_PRODUCT
+30,33,40,T cells,t cells,CELL
+31,61,72,TNBC Tissue,tnbc tissue,CANCER
+32,11,29,Kaposiâs sarcoma,kaposiâs sarcoma,CANCER
+32,52,59,glucose,glucose,SIMPLE_CHEMICAL
+32,64,69,lipid,lipid,SIMPLE_CHEMICAL
+33,14,31,mitochondrial DNA,mitochondrial dna,CELLULAR_COMPONENT
+33,54,65,hepatocytic,hepatocytic,TISSUE
+33,85,116,human Amniotic Epithelial cells,human amniotic epithelial cells,ORGANISM
+34,40,45,RIG-I,rig-i,GENE_OR_GENE_PRODUCT
+34,71,86,human monocytes,human monocytes,ORGANISM
+35,20,27,YFV-17D,yfv-17d,ORGANISM
+35,53,56,CD8,cd8,GENE_OR_GENE_PRODUCT
+35,68,74,humans,humans,ORGANISM
+36,56,79,cancer cell populations,cancer cell populations,CANCER
+37,34,38,mice,mice,ORGANISM
+37,42,69,human pluripotent stem cell,human pluripotent stem cell,ORGANISM
+38,26,32,FKBP25,fkbp25,GENE_OR_GENE_PRODUCT
+38,61,74,HEK 293 cells,hek 293 cells,CELL
+39,0,26,Human embryonic stem cells,human embryonic stem cells,ORGANISM
+39,41,50,embryonic,embryonic,DEVELOPING_ANATOMICAL_STRUCTURE
+39,55,69,extraembryonic,extraembryonic,DEVELOPING_ANATOMICAL_STRUCTURE
+39,82,95,mouse embryos,mouse embryos,ORGANISM
+40,48,52,YAP1,yap1,GENE_OR_GENE_PRODUCT
+40,93,97,YAP1,yap1,GENE_OR_GENE_PRODUCT
+40,101,110,U251 cell,u251 cell,CELL
+40,146,149,APP,app,GENE_OR_GENE_PRODUCT
+41,61,74,breast tumors,breast tumors,CANCER
+43,0,34,Human ES Cell-derived Hepatoblasts,human es cell-derived hepatoblasts,ORGANISM
+43,50,57,Lineage,lineage,CELL
+44,0,5,CD95L,cd95l,GENE_OR_GENE_PRODUCT
+44,34,46,cancer cells,cancer cells,CELL
+45,0,5,CD95L,cd95l,GENE_OR_GENE_PRODUCT
+45,37,42,CD95L,cd95l,GENE_OR_GENE_PRODUCT
+45,53,65,cancer cells,cancer cells,CELL
+47,40,61,high density collagen,high density collagen,GENE_OR_GENE_PRODUCT
+47,81,93,cancer cells,cancer cells,CELL
+48,0,5,CD95L,cd95l,GENE_OR_GENE_PRODUCT
+48,34,46,cancer cells,cancer cells,CELL
+48,101,116,[FasLRNAseq.lg],[faslrnaseq.lg],SIMPLE_CHEMICAL
+49,0,5,CD95L,cd95l,GENE_OR_GENE_PRODUCT
+49,34,46,cancer cells,cancer cells,CELL
+50,44,66,hepatic stellate cells,hepatic stellate cells,CELL
+51,30,68,human monocyte derived dendritic cells,human monocyte derived dendritic cells,ORGANISM
+51,99,102,LPS,lps,SIMPLE_CHEMICAL
+51,104,107,C5a,c5a,GENE_OR_GENE_PRODUCT
+52,4,33,phosphatidylinositol 3-kinase,phosphatidylinositol 3-kinase,SIMPLE_CHEMICAL
+52,79,93,bladder cancer,bladder cancer,CANCER
+53,50,64,hair follicles,hair follicles,MULTI_TISSUE_STRUCTURE
+53,66,70,bulb,bulb,TISSUE
+54,31,43,DOCK8 CRISPR,dock8 crispr,GENE_OR_GENE_PRODUCT
+54,44,58,KHYG1 NK cells,khyg1 nk cells,CELL
+55,75,97,acute myeloid leukemia,acute myeloid leukemia,CANCER
+56,35,42,CAL-101,cal-101,SIMPLE_CHEMICAL
+56,46,50,AKTi,akti,SIMPLE_CHEMICAL
+56,58,71,human T cells,human t cells,ORGANISM
+56,112,119,T cells,t cells,CELL
+57,60,63,Tn5,tn5,CELLULAR_COMPONENT
+58,60,63,Tn5,tn5,CELLULAR_COMPONENT
+59,20,25,brain,brain,ORGAN
+60,19,25,HCT116,hct116,CELL
+60,99,106,3MB-PP1,3mb-pp1,SIMPLE_CHEMICAL
+61,30,35,RAB25,rab25,GENE_OR_GENE_PRODUCT
+61,74,80,cancer,cancer,CANCER
+62,45,53,patients,patients,ORGANISM
+63,30,34,Lung,lung,ORGAN
+63,127,153,Glycogen Synthase Kinase 3,glycogen synthase kinase 3,GENE_OR_GENE_PRODUCT
+64,12,31,histone demethylase,histone demethylase,GENE_OR_GENE_PRODUCT
+64,32,37,KDM5C,kdm5c,GENE_OR_GENE_PRODUCT
+64,41,55,super-enhancer,super-enhancer,CANCER
+65,25,48,CDK8/19 Mediator Kinase,cdk8/19 mediator kinase,GENE_OR_GENE_PRODUCT
+65,65,77,HCT116 cells,hct116 cells,CELL
+65,102,111,TNF-alpha,tnf-alpha,GENE_OR_GENE_PRODUCT
+66,25,48,CDK8/19 Mediator Kinase,cdk8/19 mediator kinase,GENE_OR_GENE_PRODUCT
+66,65,77,HEK293 cells,hek293 cells,CELL
+66,102,111,TNF-alpha,tnf-alpha,GENE_OR_GENE_PRODUCT
+67,13,37,human meningioma samples,human meningioma samples,ORGANISM
+68,40,62,pluripotent stem cells,pluripotent stem cells,CELL
+68,113,124,germ layers,germ layers,CANCER
+69,32,37,human,human,ORGANISM
+69,44,54,ectodermal,ectodermal,ANATOMICAL_SYSTEM
+70,11,51,pancreatic cancer-associated fibroblasts,pancreatic cancer-associated fibroblasts,CANCER
+71,0,5,PRDM1,prdm1,GENE_OR_GENE_PRODUCT
+71,32,60,human colon cancer organoids,human colon cancer organoids,ORGANISM
+72,43,47,IKKB,ikkb,GENE_OR_GENE_PRODUCT
+72,71,94,estrogen receptor alpha,estrogen receptor alpha,GENE_OR_GENE_PRODUCT
+72,112,116,IKKB,ikkb,GENE_OR_GENE_PRODUCT
+72,130,137,inhibts,inhibts,GENE_OR_GENE_PRODUCT
+72,157,170,anti-estrogen,anti-estrogen,SIMPLE_CHEMICAL
+72,180,198,human breast cells,human breast cells,ORGANISM
+73,9,14,blood,blood,ORGANISM_SUBSTANCE
+74,41,61,Histone Deacetylases,histone deacetylases,GENE_OR_GENE_PRODUCT
+74,85,93,Enhancer,enhancer,ORGANISM
+75,24,27,MYC,myc,GENE_OR_GENE_PRODUCT
+75,56,59,DNA,dna,CELLULAR_COMPONENT
+76,43,47,FXR1,fxr1,GENE_OR_GENE_PRODUCT
+76,61,71,H358 cells,h358 cells,CELL
+77,10,21,Plasma Cell,plasma cell,CELL
+77,63,70,B cells,b cells,CELL
+78,45,71,hepatic organoids cultures,hepatic organoids cultures,CELL
+79,92,100,patients,patients,ORGANISM
+79,126,144,high-grade gliomas,high-grade gliomas,CANCER
+79,188,194,oxygen,oxygen,SIMPLE_CHEMICAL
+81,19,54,Fuchs Endothelial Corneal Dystrophy,fuchs endothelial corneal dystrophy,CANCER
+82,55,60,Virus,virus,ORGANISM
+82,78,93,dendritic cells,dendritic cells,CELL
+83,36,54,myeloma cell lines,myeloma cell lines,CELL
+84,55,68,breast tumors,breast tumors,CANCER
+84,84,89,women,women,ORGANISM
+85,0,6,ARID1A,arid1a,GENE_OR_GENE_PRODUCT
+85,11,17,ARID1B,arid1b,GENE_OR_GENE_PRODUCT
+85,26,38,HCT116 cells,hct116 cells,CELL
+86,73,80,patient,patient,ORGANISM
+87,32,36,HBO1,hbo1,GENE_OR_GENE_PRODUCT
+87,57,90,ovarian cancer cell line UWB1.289,ovarian cancer cell line uwb1.289,CELL
+88,0,6,ARID1A,arid1a,GENE_OR_GENE_PRODUCT
+88,11,17,ARID1B,arid1b,GENE_OR_GENE_PRODUCT
+88,26,38,TOV21G cells,tov21g cells,CELL
+89,18,30,keratinocyte,keratinocyte,CELL
+89,65,82,epidermal barrier,epidermal barrier,PATHOLOGICAL_FORMATION
+90,0,4,ATF6,atf6,GENE_OR_GENE_PRODUCT
+90,16,25,organelle,organelle,CELLULAR_COMPONENT
+90,42,50,cellular,cellular,CELL
+90,60,88,human mesenchymal stem cells,human mesenchymal stem cells,ORGANISM
+91,51,59,neuronal,neuronal,CELL
+92,55,63,neuronal,neuronal,CELL
+93,52,70,N1-methyladenosine,n1-methyladenosine,SIMPLE_CHEMICAL
+93,84,92,nuclear-,nuclear-,GENE_OR_GENE_PRODUCT
+94,22,57,high-grade serous ovarian carcinoma,high-grade serous ovarian carcinoma,CANCER
+94,86,125,serous tubal intra-epithelial carcinoma,serous tubal intra-epithelial carcinoma,MULTI_TISSUE_STRUCTURE
+95,0,9,VHL/HIF2a,vhl/hif2a,GENE_OR_GENE_PRODUCT
+96,28,43,patient-matched,patient-matched,CANCER
+96,51,57,kidney,kidney,ORGAN
+96,62,67,ccRCC,ccrcc,CANCER
+97,0,4,KSHV,kshv,ORGANISM
+97,36,63,lymphatic endothelial cells,lymphatic endothelial cells,CELL
+97,65,69,LECs,lecs,CELL
+99,55,62,ANGPTL4,angptl4,GENE_OR_GENE_PRODUCT
+99,66,78,tumor tissue,tumor tissue,CANCER
+99,109,129,urothelial carcinoma,urothelial carcinoma,CANCER

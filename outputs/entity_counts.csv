@@ -1,0 +1,171 @@
+label,text_norm,count
+GENE_OR_GENE_PRODUCT,cd95l,5
+CELL,cancer cells,5
+CELL,cellular,2
+CANCER,cancer,2
+GENE_OR_GENE_PRODUCT,cd8,2
+CELL,t cells,2
+GENE_OR_GENE_PRODUCT,yap1,2
+CANCER,breast tumors,2
+CELLULAR_COMPONENT,tn5,2
+ORGANISM,patients,2
+GENE_OR_GENE_PRODUCT,cdk8/19 mediator kinase,2
+CELL,hct116 cells,2
+GENE_OR_GENE_PRODUCT,tnf-alpha,2
+GENE_OR_GENE_PRODUCT,ikkb,2
+GENE_OR_GENE_PRODUCT,arid1a,2
+GENE_OR_GENE_PRODUCT,arid1b,2
+CELL,neuronal,2
+CELL,breast cells,1
+ORGANISM,donors,1
+ORGANISM,human tfiih kinase cdk7,1
+GENE_OR_GENE_PRODUCT,esr1,1
+GENE_OR_GENE_PRODUCT,estrogen receptor,1
+CELL,breast cancer cell lines,1
+ORGANISM,human vascular smooth muscle cells,1
+GENE_OR_GENE_PRODUCT,e3 ubiquitin ligase,1
+GENE_OR_GENE_PRODUCT,acf7,1
+GENE_OR_GENE_PRODUCT,p53,1
+ORGANISM,human lineage,1
+CELLULAR_COMPONENT,genome,1
+CELL,mycl,1
+GENE_OR_GENE_PRODUCT,ep400,1
+ORGANISM,mcpyv,1
+CELLULAR_COMPONENT,blood exosomes,1
+GENE_OR_GENE_PRODUCT,adar1,1
+ORGANISM,human pluripotent stem cells,1
+CELL,mcf10a-er-src cell,1
+GENE_OR_GENE_PRODUCT,brd4,1
+GENE_OR_GENE_PRODUCT,hpip,1
+TISSUE,cartilage,1
+GENE_OR_GENE_PRODUCT,foxp2,1
+ORGANISM,primate,1
+CELL,pancreas cancer cell lines,1
+GENE_OR_GENE_PRODUCT,e47,1
+CELLULAR_COMPONENT,nucleus,1
+SIMPLE_CHEMICAL,tamoxifen,1
+CANCER,leiomyoma,1
+SIMPLE_CHEMICAL,everolimus,1
+CELL,b lymphoblastoid cells,1
+GENE_OR_GENE_PRODUCT,type i ifns,1
+GENE_OR_GENE_PRODUCT,tnf,1
+ORGANISM,human macrophages,1
+GENE_OR_GENE_PRODUCT,c1orf106,1
+CANCER,papillary thyroid cancer cells,1
+CANCER,cancer cell,1
+ORGANISM,heb-/- hescs,1
+CELL,single-cell,1
+ORGANISM,human rnase l,1
+CELLULAR_COMPONENT,signaling,1
+CANCER,neuroblastoma tumor,1
+CANCER,tumor,1
+CELL,bronchial epithelial cells,1
+GENE_OR_GENE_PRODUCT,tgf-î²1,1
+SIMPLE_CHEMICAL,estrogen,1
+CELL,cell,1
+ORGANISM,human haemopoietic lympho-myeloid progenitor populations,1
+CELL,lmpp,1
+GENE_OR_GENE_PRODUCT,mlp,1
+SIMPLE_CHEMICAL,gmp,1
+CANCER,tnbc tissue,1
+CANCER,kaposiâs sarcoma,1
+SIMPLE_CHEMICAL,glucose,1
+SIMPLE_CHEMICAL,lipid,1
+CELLULAR_COMPONENT,mitochondrial dna,1
+TISSUE,hepatocytic,1
+ORGANISM,human amniotic epithelial cells,1
+GENE_OR_GENE_PRODUCT,rig-i,1
+ORGANISM,human monocytes,1
+ORGANISM,yfv-17d,1
+ORGANISM,humans,1
+CANCER,cancer cell populations,1
+ORGANISM,mice,1
+ORGANISM,human pluripotent stem cell,1
+GENE_OR_GENE_PRODUCT,fkbp25,1
+CELL,hek 293 cells,1
+ORGANISM,human embryonic stem cells,1
+DEVELOPING_ANATOMICAL_STRUCTURE,embryonic,1
+DEVELOPING_ANATOMICAL_STRUCTURE,extraembryonic,1
+ORGANISM,mouse embryos,1
+CELL,u251 cell,1
+GENE_OR_GENE_PRODUCT,app,1
+ORGANISM,human es cell-derived hepatoblasts,1
+CELL,lineage,1
+GENE_OR_GENE_PRODUCT,high density collagen,1
+SIMPLE_CHEMICAL,[faslrnaseq.lg],1
+CELL,hepatic stellate cells,1
+ORGANISM,human monocyte derived dendritic cells,1
+SIMPLE_CHEMICAL,lps,1
+GENE_OR_GENE_PRODUCT,c5a,1
+SIMPLE_CHEMICAL,phosphatidylinositol 3-kinase,1
+CANCER,bladder cancer,1
+MULTI_TISSUE_STRUCTURE,hair follicles,1
+TISSUE,bulb,1
+GENE_OR_GENE_PRODUCT,dock8 crispr,1
+CELL,khyg1 nk cells,1
+CANCER,acute myeloid leukemia,1
+SIMPLE_CHEMICAL,cal-101,1
+SIMPLE_CHEMICAL,akti,1
+ORGANISM,human t cells,1
+ORGAN,brain,1
+CELL,hct116,1
+SIMPLE_CHEMICAL,3mb-pp1,1
+GENE_OR_GENE_PRODUCT,rab25,1
+ORGAN,lung,1
+GENE_OR_GENE_PRODUCT,glycogen synthase kinase 3,1
+GENE_OR_GENE_PRODUCT,histone demethylase,1
+GENE_OR_GENE_PRODUCT,kdm5c,1
+CANCER,super-enhancer,1
+CELL,hek293 cells,1
+ORGANISM,human meningioma samples,1
+CELL,pluripotent stem cells,1
+CANCER,germ layers,1
+ORGANISM,human,1
+ANATOMICAL_SYSTEM,ectodermal,1
+CANCER,pancreatic cancer-associated fibroblasts,1
+GENE_OR_GENE_PRODUCT,prdm1,1
+ORGANISM,human colon cancer organoids,1
+GENE_OR_GENE_PRODUCT,estrogen receptor alpha,1
+GENE_OR_GENE_PRODUCT,inhibts,1
+SIMPLE_CHEMICAL,anti-estrogen,1
+ORGANISM,human breast cells,1
+ORGANISM_SUBSTANCE,blood,1
+GENE_OR_GENE_PRODUCT,histone deacetylases,1
+ORGANISM,enhancer,1
+GENE_OR_GENE_PRODUCT,myc,1
+CELLULAR_COMPONENT,dna,1
+GENE_OR_GENE_PRODUCT,fxr1,1
+CELL,h358 cells,1
+CELL,plasma cell,1
+CELL,b cells,1
+CELL,hepatic organoids cultures,1
+CANCER,high-grade gliomas,1
+SIMPLE_CHEMICAL,oxygen,1
+CANCER,fuchs endothelial corneal dystrophy,1
+ORGANISM,virus,1
+CELL,dendritic cells,1
+CELL,myeloma cell lines,1
+ORGANISM,women,1
+ORGANISM,patient,1
+GENE_OR_GENE_PRODUCT,hbo1,1
+CELL,ovarian cancer cell line uwb1.289,1
+CELL,tov21g cells,1
+CELL,keratinocyte,1
+PATHOLOGICAL_FORMATION,epidermal barrier,1
+GENE_OR_GENE_PRODUCT,atf6,1
+CELLULAR_COMPONENT,organelle,1
+ORGANISM,human mesenchymal stem cells,1
+SIMPLE_CHEMICAL,n1-methyladenosine,1
+GENE_OR_GENE_PRODUCT,nuclear-,1
+CANCER,high-grade serous ovarian carcinoma,1
+MULTI_TISSUE_STRUCTURE,serous tubal intra-epithelial carcinoma,1
+GENE_OR_GENE_PRODUCT,vhl/hif2a,1
+CANCER,patient-matched,1
+ORGAN,kidney,1
+CANCER,ccrcc,1
+ORGANISM,kshv,1
+CELL,lymphatic endothelial cells,1
+CELL,lecs,1
+GENE_OR_GENE_PRODUCT,angptl4,1
+CANCER,tumor tissue,1
+CANCER,urothelial carcinoma,1
