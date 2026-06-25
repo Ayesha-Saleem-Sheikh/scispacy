@@ -1,0 +1,3266 @@
+cui,canonical_name,ent_text,mention_count,unique_GSEs,max_score
+C0000744,Abetalipoproteinemia,Abl,2,2,0.9595
+C0000975,acetate,acetate,1,1,0.9938
+C0001068,Acetyltransferase,Acetyltransferase,1,1,0.982
+C0001187,acriflavine,Acriflavine,2,2,0.9778
+C0001430,Adenoma,human adenomas,1,1,0.7819
+C0001443,adenosine,Adenosine,1,1,0.9897
+C0001455,cyclic AMP,cAMP,1,1,0.9769
+C0001457,ADENOSINE DEAMINASE,adenosine deaminase acting,1,1,0.8506
+C0001480,adenosine triphosphate,ATP,1,1,0.9748
+C0001483,Adenoviruses,adenoviruses,1,1,0.988
+C0001511,Tissue Adhesions,adhesion-,1,1,0.8347
+C0001527,Adipose tissue,adipose tissue,3,3,0.992
+C0001527,Adipose tissue,Adipose Tissue,1,1,0.992
+C0001527,Adipose tissue,human adipose tissue,1,1,0.843
+C0001527,Adipose tissue,interscapular adipose tissue,1,1,0.7014
+C0001527,Adipose tissue,omental adipose tissues,1,1,0.8027
+C0001613,Adrenal Cortex,cortical,2,2,0.9834
+C0001613,Adrenal Cortex,Cortical Neuron,1,1,0.7434
+C0001613,Adrenal Cortex,Human cortical,1,1,0.7714
+C0001613,Adrenal Cortex,cortical neurons,1,1,0.7182
+C0001614,Adrenal Cortex Diseases,Human Cortex,1,1,0.7194
+C0001614,Adrenal Cortex Diseases,cortex,1,1,0.9741
+C0002170,Alopecia,Alopecia,1,1,0.9928
+C0002199,Interferon-alpha,interferon alpha,1,1,0.9688
+C0002199,Interferon-alpha,interferon-alpha,1,1,0.9713
+C0002358,Alu Elements,Alu repeats,1,1,0.8359
+C0002395,Alzheimer's Disease,Alzheimerâs,1,1,0.8302
+C0002630,Structure of amnion,amniotic cells,1,1,0.7621
+C0002630,Structure of amnion,amniotic membrane,1,1,0.9679
+C0002638,Amniotic Fluid,amniotic fluid,1,1,0.9781
+C0002638,Amniotic Fluid,fetal amniotic fluid,1,1,0.8313
+C0002716,Amyloid,Brain Amyloid,1,1,0.7546
+C0002736,Amyotrophic Lateral Sclerosis,ALS,1,1,0.9864
+C0002842,Androgen Antagonists,antiandrogen,2,2,0.9855
+C0002844,Androgens,androgen,2,2,0.9851
+C0003315,Antigen-Presenting Cells,APC,2,2,0.9677
+C0003315,Antigen-Presenting Cells,Antiviral Dendritic Cell,1,1,0.7591
+C0003323,CD4 Antigens,CD4,16,15,0.9912
+C0003451,Antiviral Agents,Antiviral,1,1,0.9795
+C0003451,Antiviral Agents,Lentiviral,1,1,0.7502
+C0003451,Antiviral Agents,lentiviral,1,1,0.7502
+C0003461,Anus,anal,1,1,0.98
+C0003501,Aortic valve structure,Human Aortic Valves,2,2,0.819
+C0003507,Aortic Valve Stenosis,AS,1,1,0.9999
+C0003765,arginine,H4 Arginine,1,1,0.8821
+C0003790,Arkansas,AR,1,1,0.9999
+C0003968,ascorbic acid,vitamin C,2,2,0.9803
+C0004112,Astrocytes,astrocytes,6,6,0.9886
+C0004112,Astrocytes,Astrocytes,2,2,0.9886
+C0004112,Astrocytes,astrocyte,1,1,0.9893
+C0004112,Astrocytes,astroglial cells,1,1,0.9798
+C0004112,Astrocytes,human astrocytes,1,1,0.8072
+C0004135,Ataxia Telangiectasia,Ataxia-Telangiectasia,1,1,0.9757
+C0004475,azacitidine,5-Azacytidine,1,1,0.9676
+C0004475,azacitidine,5-aza-deoxy-cytidine,1,1,0.7349
+C0004475,azacitidine,Aza,1,1,0.8963
+C0004475,azacitidine,Azacytidine,1,1,0.9663
+C0004561,B-Lymphocytes,B cell,4,4,0.9861
+C0004561,B-Lymphocytes,B cells,4,4,0.9843
+C0004561,B-Lymphocytes,B Cells,2,2,0.9843
+C0004561,B-Lymphocytes,B-cells,2,2,0.9758
+C0004561,B-Lymphocytes,B Cell,1,1,0.9861
+C0004561,B-Lymphocytes,B Lymphocytes,1,1,0.9911
+C0004561,B-Lymphocytes,B-cell,1,1,0.968
+C0004561,B-Lymphocytes,B-lymphocyte,1,1,0.9728
+C0004561,B-Lymphocytes,NaÃ¯ve B cells,1,1,0.8524
+C0004561,B-Lymphocytes,human B-cells,1,1,0.7453
+C0004886,BCG Vaccine,Bacillus Calmette-GuÃ,1,1,0.85
+C0005221,beta-Globins,beta-globin,2,2,0.9796
+C0005373,Bicuspid,Bicuspid,2,2,0.9849
+C0005516,Biological Markers,Biomarkers,1,1,0.9749
+C0005525,Biological Response Modifiers,BRM,1,1,0.9345
+C0005558,Biopsy,biopsies,2,2,0.9709
+C0005682,Urinary Bladder,bladder,1,1,0.9762
+C0005684,Malignant neoplasm of urinary bladder,bladder cancer,2,2,0.9693
+C0005684,Malignant neoplasm of urinary bladder,Bladder Cancer,1,1,0.9693
+C0005684,Malignant neoplasm of urinary bladder,cancerous bladder tissues,1,1,0.7092
+C0005684,Malignant neoplasm of urinary bladder,human bladder cancer tissues,1,1,0.7225
+C0005695,Bladder Neoplasm,Bladder tumor,1,1,0.981
+C0005767,Blood,blood,13,13,0.9994
+C0005767,Blood,Blood,2,2,0.9994
+C0005767,Blood,blood-,2,2,0.7295
+C0005767,Blood,human blood,2,2,0.7067
+C0005767,Blood,Human Blood,1,1,0.7067
+C0005773,Blood Cells,Blood Cells,1,1,0.992
+C0005773,Blood Cells,blood cells,1,1,0.992
+C0005821,Blood Platelets,human platelets,1,1,0.784
+C0005821,Blood Platelets,platelet,1,1,0.9922
+C0005821,Blood Platelets,platelets,1,1,0.9778
+C0005847,Blood Vessel,Vascular,4,4,0.9889
+C0005847,Blood Vessel,vascular,3,3,0.9889
+C0005847,Blood Vessel,Vascular histone,2,2,0.7222
+C0005847,Blood Vessel,aortic vessels,1,1,0.7288
+C0005854,Blood - brain barrier anatomy,Human Blood Brain Barrier,1,1,0.8668
+C0005854,Blood - brain barrier anatomy,blood-brain barrier,1,1,0.9633
+C0005931,Bone and Bones,bone,3,3,0.9879
+C0005953,Bone Marrow,bone marrow,3,3,0.9782
+C0005953,Bone Marrow,Bone Marrow,2,2,0.9782
+C0005953,Bone Marrow,Human Bone Marrow,1,1,0.7987
+C0005953,Bone Marrow,human bone marrow,1,1,0.7987
+C0005955,Bone Marrow Cells,bone marrow CD34+ cells,2,2,0.8491
+C0005955,Bone Marrow Cells,bone marrow cells,1,1,0.9805
+C0006034,Borrelia burgdorferi,Borrelia burgdorferi,1,1,0.972
+C0006104,Brain,brain,11,11,0.9862
+C0006104,Brain,human brains,1,1,0.7368
+C0006118,Brain Neoplasms,Brain Tumor,1,1,0.9871
+C0006141,Breast,breast cells,2,2,0.733
+C0006142,Malignant neoplasm of breast,breast cancer,38,38,0.9909
+C0006142,Malignant neoplasm of breast,Breast Cancer,8,8,0.9909
+C0006142,Malignant neoplasm of breast,breast cancer patients,3,3,0.7675
+C0006142,Malignant neoplasm of breast,Breast Cancers,2,2,0.9925
+C0006142,Malignant neoplasm of breast,Breast Cancer Patientsâ,1,1,0.7875
+C0006142,Malignant neoplasm of breast,ER+ Breast Cancer,1,1,0.8863
+C0006142,Malignant neoplasm of breast,ER+ breast cancer,1,1,0.8863
+C0006142,Malignant neoplasm of breast,breast cancer brain,1,1,0.8565
+C0006142,Malignant neoplasm of breast,breast cancer xenografts,1,1,0.7318
+C0006142,Malignant neoplasm of breast,breast cancers,1,1,0.9925
+C0006142,Malignant neoplasm of breast,human breast cancers,1,1,0.8434
+C0006521,Butyrates,butyrate,1,1,0.9767
+C0006611,Mucin-1 Antigen,Mucin 1,1,1,0.9737
+C0006674,calcitriol,"1,25(OH)2D3",1,1,0.9838
+C0006675,calcium,calcium,1,1,0.9657
+C0006812,Camptothecin,Camptothecin,1,1,0.9725
+C0006826,Malignant Neoplasms,cancer,25,25,0.9915
+C0006826,Malignant Neoplasms,cancers,5,5,0.9926
+C0006826,Malignant Neoplasms,Cancer,4,4,0.9915
+C0006826,Malignant Neoplasms,human cancer,3,3,0.7323
+C0006826,Malignant Neoplasms,human cancers,2,2,0.7581
+C0006826,Malignant Neoplasms,malignancies,2,2,0.9861
+C0006826,Malignant Neoplasms,B-Cell Malignancies Lead,1,1,0.7283
+C0006826,Malignant Neoplasms,B-cell malignancies,1,1,0.8051
+C0006826,Malignant Neoplasms,Human Cancer,1,1,0.7323
+C0006826,Malignant Neoplasms,NK-cell malignancies,1,1,0.7837
+C0006826,Malignant Neoplasms,cancer-,1,1,0.799
+C0006826,Malignant Neoplasms,malignant glioma tumors,1,1,0.836
+C0006826,Malignant Neoplasms,steers cancer,1,1,0.7581
+C0006901,Blood capillaries,capillary,1,1,0.9868
+C0007097,Carcinoma,carcinoma,1,1,0.9923
+C0007102,Malignant tumor of colon,colon cancer,10,10,0.9862
+C0007102,Malignant tumor of colon,colon cancer cells,3,3,0.8177
+C0007102,Malignant tumor of colon,Colon Cancer,1,1,0.9862
+C0007102,Malignant tumor of colon,Colon Cancer Cells,1,1,0.8177
+C0007102,Malignant tumor of colon,colon cancer lines,1,1,0.8177
+C0007112,Adenocarcinoma of prostate,human prostate adenocarcinoma,1,1,0.8928
+C0007115,Malignant neoplasm of thyroid,thyroid cancer cell lines,1,1,0.7579
+C0007115,Malignant neoplasm of thyroid,thyroid cancer cells,1,1,0.8379
+C0007115,Malignant neoplasm of thyroid,thyroid cancers,1,1,0.9902
+C0007117,Basal cell carcinoma,basal cell carcinoma,1,1,0.984
+C0007124,Noninfiltrating Intraductal Carcinoma,DCIS,1,1,0.9728
+C0007131,Non-Small Cell Lung Carcinoma,non-small cell lung cancer,5,5,0.9687
+C0007131,Non-Small Cell Lung Carcinoma,NSCLC,3,3,0.9844
+C0007131,Non-Small Cell Lung Carcinoma,non-small cell lung cancer cells,2,2,0.8905
+C0007131,Non-Small Cell Lung Carcinoma,MET-amplified non-small cell lung cancer cells,1,1,0.7633
+C0007131,Non-Small Cell Lung Carcinoma,Non-small Cell Lung Cancer,1,1,0.9687
+C0007131,Non-Small Cell Lung Carcinoma,non-small-cell lung cancer cell lines,1,1,0.8302
+C0007134,Renal Cell Carcinoma,cell renal cell carcinoma,3,3,0.9376
+C0007134,Renal Cell Carcinoma,Renal Cell Carcinoma,2,2,0.9872
+C0007134,Renal Cell Carcinoma,RCC,1,1,0.9872
+C0007134,Renal Cell Carcinoma,adenocarcinoma cell lines,1,1,0.8003
+C0007134,Renal Cell Carcinoma,carcinoma cells,1,1,0.8783
+C0007134,Renal Cell Carcinoma,human adenocarcinoma cell lines,1,1,0.7253
+C0007134,Renal Cell Carcinoma,renal carcinoma,1,1,0.9848
+C0007134,Renal Cell Carcinoma,renal cell carcinoma,1,1,0.9872
+C0007134,Renal Cell Carcinoma,renal cell carcinoma cell lines,1,1,0.868
+C0007137,Squamous cell carcinoma,Squamous Cell Carcinoma,2,2,0.9736
+C0007137,Squamous cell carcinoma,squamous cell carcinoma,2,2,0.9736
+C0007137,Squamous cell carcinoma,Squamous Cell Carcinoma Cells,1,1,0.8874
+C0007138,"Carcinoma, Transitional Cell",Urothelial Carcinoma,1,1,0.9876
+C0007138,"Carcinoma, Transitional Cell",transitional cell carcinomas,1,1,0.9861
+C0007138,"Carcinoma, Transitional Cell",urothelial carcinoma,1,1,0.9876
+C0007301,Cartilage,cartilage,1,1,0.9864
+C0007461,Caudate nucleus structure,caudate nucleus tissues,1,1,0.7948
+C0007570,Celiac Disease,celiac disease,1,1,0.9872
+C0007585,Cell Culture Techniques,GBM stem cell cultures,2,2,0.7773
+C0007585,Cell Culture Techniques,Cell Cultures,1,1,0.9781
+C0007592,Cell Extracts,cell-free extracts,1,1,0.7506
+C0007592,Cell Extracts,extracts,1,1,0.8162
+C0007600,Cultured Cell Line,cell lines,10,10,0.9923
+C0007600,Cultured Cell Line,melanoma cell lines,8,8,0.722
+C0007600,Cultured Cell Line,cell line,4,4,0.9911
+C0007600,Cultured Cell Line,SJSA cell lines,3,3,0.8257
+C0007600,Cultured Cell Line,B-ALL cell lines,2,2,0.8395
+C0007600,Cultured Cell Line,HCC cell lines,2,2,0.8594
+C0007600,Cultured Cell Line,melanoma cell line,2,2,0.7008
+C0007600,Cultured Cell Line,8988T PDA Cell Line,1,1,0.7008
+C0007600,Cultured Cell Line,CUTLL1 cell line,1,1,0.7492
+C0007600,Cultured Cell Line,CUTLL1 cell lines,1,1,0.7687
+C0007600,Cultured Cell Line,Cell Line,1,1,0.9911
+C0007600,Cultured Cell Line,Cell Lines,1,1,0.9923
+C0007600,Cultured Cell Line,DLBCL Cell Lines,1,1,0.7956
+C0007600,Cultured Cell Line,DLBCL cell line,1,1,0.7775
+C0007600,Cultured Cell Line,DU-145 cell line,1,1,0.7492
+C0007600,Cultured Cell Line,Ewing cell line,1,1,0.7775
+C0007600,Cultured Cell Line,H460 cell line,1,1,0.8093
+C0007600,Cultured Cell Line,HCC1954 cell lines,1,1,0.7442
+C0007600,Cultured Cell Line,HNSCC cell lines,1,1,0.7956
+C0007600,Cultured Cell Line,Hep-G2 Cell Line,1,1,0.7492
+C0007600,Cultured Cell Line,JEG3 cell line,1,1,0.8093
+C0007600,Cultured Cell Line,K562 cell line,1,1,0.8093
+C0007600,Cultured Cell Line,LNCaP/AR cell lines,1,1,0.722
+C0007600,Cultured Cell Line,MCF7 cell lines,1,1,0.8257
+C0007600,Cultured Cell Line,MSC cell lines,1,1,0.8594
+C0007600,Cultured Cell Line,PEL cell lines,1,1,0.8594
+C0007600,Cultured Cell Line,SCC cell lines,1,1,0.8594
+C0007600,Cultured Cell Line,SF210 cell line,1,1,0.7775
+C0007600,Cultured Cell Line,SHEEC cell lines,1,1,0.7956
+C0007600,Cultured Cell Line,T-ALL cell lines HSB2,1,1,0.7509
+C0007600,Cultured Cell Line,T-ALL cell lines LOUCY,1,1,0.7328
+C0007600,Cultured Cell Line,U2OS cell line,1,1,0.8453
+C0007600,Cultured Cell Line,cell line U2OS,1,1,0.8453
+C0007600,Cultured Cell Line,cell lines BCBL-1,1,1,0.7687
+C0007600,Cultured Cell Line,hepG2 cell line,1,1,0.7775
+C0007600,Cultured Cell Line,human MM cell lines,1,1,0.7442
+C0007600,Cultured Cell Line,myeloma cell lines,1,1,0.7442
+C0007600,Cultured Cell Line,pre-B-ALL cell lines,1,1,0.7509
+C0007610,Cell Nucleus,nucleus,1,1,0.9823
+C0007634,Cells,cell,81,77,0.9955
+C0007634,Cells,cells,49,48,0.985
+C0007634,Cells,Cell,34,32,0.9955
+C0007634,Cells,cellular,27,27,0.9826
+C0007634,Cells,Cells,14,14,0.985
+C0007634,Cells,Cellular,7,7,0.9826
+C0007634,Cells,U2OS cells,4,4,0.7787
+C0007634,Cells,K562 cells,3,3,0.7342
+C0007634,Cells,NB4 cells,3,3,0.7787
+C0007634,Cells,PC9 cells,3,1,0.7787
+C0007634,Cells,AML cells,2,2,0.7787
+C0007634,Cells,HCC cells,2,2,0.7787
+C0007634,Cells,Huh7 cells,2,2,0.7787
+C0007634,Cells,RPE1 cells,2,2,0.7342
+C0007634,Cells,TK6 cells,2,2,0.7787
+C0007634,Cells,lung cells,2,2,0.7342
+C0007634,Cells,pulp cells,2,2,0.7342
+C0007634,Cells,22Rv1 cells,1,1,0.7342
+C0007634,Cells,293FT cells,1,1,0.7787
+C0007634,Cells,3D cell,1,1,0.8128
+C0007634,Cells,AML Cells,1,1,0.7787
+C0007634,Cells,AML3 cells,1,1,0.7342
+C0007634,Cells,BJ cells,1,1,0.8325
+C0007634,Cells,BJAB cells,1,1,0.7342
+C0007634,Cells,C4-2 cell,1,1,0.7039
+C0007634,Cells,C4-2 cells,1,1,0.7342
+C0007634,Cells,Cellular Iron,1,1,0.8023
+C0007634,Cells,DKO cells,1,1,0.7787
+C0007634,Cells,EVT cells,1,1,0.7787
+C0007634,Cells,FET cells,1,1,0.7787
+C0007634,Cells,G2/M cell,1,1,0.7039
+C0007634,Cells,G401 cells,1,1,0.7342
+C0007634,Cells,GIST cell,1,1,0.7039
+C0007634,Cells,H358 cells,1,1,0.7342
+C0007634,Cells,H9 cells,1,1,0.8325
+C0007634,Cells,H929 cells,1,1,0.7342
+C0007634,Cells,HBE cells,1,1,0.7787
+C0007634,Cells,JEG3 cells,1,1,0.7342
+C0007634,Cells,LY2 cells,1,1,0.7787
+C0007634,Cells,MIHA cells,1,1,0.7342
+C0007634,Cells,MPN cells,1,1,0.7787
+C0007634,Cells,MRC5 cells,1,1,0.7342
+C0007634,Cells,SJSA cells,1,1,0.7342
+C0007634,Cells,T47D cells,1,1,0.7342
+C0007634,Cells,Tfr cells,1,1,0.7787
+C0007634,Cells,U251 cell,1,1,0.7039
+C0007634,Cells,U251 cells,1,1,0.7342
+C0007634,Cells,cSCC cells,1,1,0.7342
+C0007634,Cells,cellular amino,1,1,0.7708
+C0007634,Cells,hES cells,1,1,0.7787
+C0007667,Centenarians,centenarians,1,1,0.9923
+C0007765,Cerebellum,Cerebellar,1,1,0.9798
+C0007765,Cerebellum,cerebellar,1,1,0.9798
+C0007766,Intracranial Aneurysm,intracranial aneurysms,1,1,0.9606
+C0007776,Cerebral cortex,Human Cerebral Cortex,1,1,0.836
+C0008059,Child,children,2,2,0.9768
+C0008059,Child,Children,1,1,0.9768
+C0008168,chloramphenicol,chloramphenicol,1,1,0.997
+C0008203,Chlorides,CLCN2 Chloride,1,1,0.7814
+C0008377,cholesterol,cholesterol,2,2,0.9911
+C0008441,Chondroblastoma,chondroblastomas,1,1,0.9905
+C0008497,Choriocarcinoma,choriocarcinoma cells,1,1,0.859
+C0008545,Chromatids,chromatid,3,3,0.9913
+C0008546,Chromatin,chromatin,40,40,0.987
+C0008546,Chromatin,Chromatin,19,19,0.987
+C0008546,Chromatin,HAEC chromatin,1,1,0.8212
+C0008546,Chromatin,ZNF217 chromatin,1,1,0.7645
+C0008633,Chromosomes,chromosomal,3,3,0.9844
+C0008633,Chromosomes,Chromosomal,2,2,0.9844
+C0008633,Chromosomes,aneuploid chromosomal,1,1,0.73
+C0008680,Cryptogenic pulmonary eosinophilia,eosinophilic chronic,1,1,0.8058
+C0008838,cisplatin,cisplatin,2,2,0.9732
+C0008838,cisplatin,Cisplatin,1,1,0.9732
+C0009013,Clone Cells,T-cell clone,2,2,0.8042
+C0009013,Clone Cells,Clone,1,1,0.9848
+C0009013,Clone Cells,cell clones,1,1,0.9919
+C0009013,Clone Cells,clones,1,1,0.99
+C0009170,cocaine,Cocaine,1,1,0.9661
+C0009324,Ulcerative Colitis,ulcerative colitis,2,2,0.972
+C0009324,Ulcerative Colitis,UC,1,1,0.972
+C0009325,collagen,collagen,1,1,0.9815
+C0009325,collagen,collagen VI,1,1,0.8779
+C0009368,Colon structure (body structure),Colon,1,1,0.9798
+C0009368,Colon structure (body structure),colon,1,1,0.9798
+C0009375,Colonic Neoplasms,colon preneoplasia,1,1,0.833
+C0009376,Colonic Polyps,colon polyps,1,1,0.9646
+C0009402,Colorectal Carcinoma,colorectal cancer,7,7,0.9869
+C0009402,Colorectal Carcinoma,colorectal cancer cells,5,5,0.8615
+C0009402,Colorectal Carcinoma,colorectal cancer patients,2,2,0.8058
+C0009402,Colorectal Carcinoma,Colorectal Cancer,1,1,0.9869
+C0009402,Colorectal Carcinoma,DLD1 colorectal cancer cell,1,1,0.8058
+C0009402,Colorectal Carcinoma,HT-29 colorectal cancer cells,1,1,0.7742
+C0009402,Colorectal Carcinoma,Human Colorectal Cancer Cell Line,1,1,0.7331
+C0009402,Colorectal Carcinoma,colorectal cancer cell lines,1,1,0.7895
+C0009402,Colorectal Carcinoma,colorectal carcinoma,1,1,0.9883
+C0009402,Colorectal Carcinoma,colorectal carcinoma cell lines,1,1,0.8141
+C0009402,Colorectal Carcinoma,human colorectal cancer specimens,1,1,0.7208
+C0009404,Colorectal Neoplasms,colorectal tumor,2,2,0.9853
+C0009404,Colorectal Neoplasms,colorectal tumors,1,1,0.9852
+C0009413,Colostrum,colostrum,1,1,0.9904
+C0010035,Hereditary corneal dystrophy,Corneal Dystrophy,1,1,0.9762
+C0010090,Corpus Callosum,corpus callosum,1,1,0.9667
+C0010287,Creatine Kinase,Creatine Kinase,1,1,0.9847
+C0010346,Crohn Disease,Crohnâs,3,3,0.7462
+C0010346,Crohn Disease,Crohn,1,1,0.8959
+C0010346,Crohn Disease,Crohn Disease,1,1,0.9498
+C0010346,Crohn Disease,Crohn's disease,1,1,0.9476
+C0010453,Anthropological Culture,3D culture,1,1,0.8609
+C0010453,Anthropological Culture,Retina Cultures,1,1,0.7345
+C0010453,Anthropological Culture,retina cultures,1,1,0.7345
+C0010461,Cu-Zn Superoxide Dismutase,SOD1,1,1,0.9655
+C0010606,Adenoid Cystic Carcinoma,adenoid cystic carcinoma,1,1,0.9888
+C0010674,Cystic Fibrosis,Cystic Fibrosis,1,1,0.9844
+C0010674,Cystic Fibrosis,Cystic Fibrosis Cells,1,1,0.845
+C0010834,Cytoplasm,cytoplasmic,5,5,0.9867
+C0010834,Cytoplasm,cytoplasmic COMPASS,1,1,0.7714
+C0010843,cytosine,cytosine,1,1,0.9838
+C0010853,Cytoskeleton,cytoskeleton,1,1,0.9746
+C0011015,daunorubicin,DRB,1,1,0.9699
+C0011015,daunorubicin,daunorubicin,1,1,0.9703
+C0011106,Decidua,decidual,1,1,0.9562
+C0011306,Dendritic Cells,Human Dendritic Cells,3,3,0.8442
+C0011306,Dendritic Cells,dendritic cells,2,2,0.9835
+C0011306,Dendritic Cells,human dendritic cells,1,1,0.8442
+C0011315,Dengue Virus,Dengue Virus,1,1,0.9744
+C0011399,Dental Pulp,pulp,1,1,0.9879
+C0011777,dexamethasone,Dexamethasone,1,1,0.9782
+C0011777,dexamethasone,dexamethasone,1,1,0.9782
+C0012197,Diethylhexyl Phthalate,DEHP,1,1,0.9351
+C0012236,DiGeorge Syndrome,chromosome 22q11.2,1,1,0.8562
+C0012265,digoxin,digoxin,1,1,0.9458
+C0012472,dinoprostone,PGE2,1,1,0.9955
+C0012634,Disease,disease,8,8,0.9868
+C0012823,Diving (activity),DivingÂ,2,2,0.9249
+C0012854,DNA,DNA,71,68,0.9884
+C0012873,DNA Modification Methylases,DNMT,1,1,0.9859
+C0012929,"DNA, Mitochondrial",mitochondrial DNA,3,3,0.9849
+C0012929,"DNA, Mitochondrial",mtDNA,1,1,0.9573
+C0013018,Donor person,donors,6,6,0.9967
+C0013018,Donor person,Donor,1,1,0.9917
+C0013018,Donor person,donor PBMC,1,1,0.7391
+C0013089,doxorubicin,Doxorubicin,1,1,0.9769
+C0013089,doxorubicin,doxorubicin,1,1,0.9769
+C0013090,doxycycline,Doxycycline,4,4,0.9679
+C0013090,doxycycline,DOX,1,1,0.9679
+C0013138,"Drosophila <fruit fly, genus>",Drosophila,1,1,0.995
+C0013264,"Muscular Dystrophy, Duchenne",DMD,1,1,0.9942
+C0013480,Ebola virus,Ebola Virus VP35,1,1,0.8095
+C0013574,Ectoderm,Ectoderm,1,1,0.9851
+C0013574,Ectoderm,ectoderm,1,1,0.9851
+C0013574,Ectoderm,ectodermal,1,1,0.9742
+C0013725,Eicosanoids,eicosanoid,1,1,0.9871
+C0013867,Electroretinography,ERG,1,1,0.9918
+C0013935,Embryo,embryonic,2,2,0.9773
+C0013935,Embryo,embryos,1,1,0.9955
+C0013935,Embryo,mouse embryos,1,1,0.7603
+C0013935,Embryo,porcine embryos,1,1,0.7039
+C0014060,"Encephalitis, St. Louis",SLE,1,1,0.9721
+C0014124,Endocardium,endocardium,1,1,0.9897
+C0014136,Endocrine system,endocrine,2,2,0.9765
+C0014144,Endoderm,human endoderm,2,2,0.7689
+C0014144,Endoderm,Endoderm RNA-seq,1,1,0.7158
+C0014144,Endoderm,endoderm,1,1,0.9802
+C0014180,Endometrium,human endometrium,2,2,0.8243
+C0014239,Endoplasmic Reticulum,ER,7,7,0.9607
+C0014239,Endoplasmic Reticulum,ERÎ±,1,1,0.8755
+C0014239,Endoplasmic Reticulum,Endoplasmic Reticulum,1,1,0.9848
+C0014239,Endoplasmic Reticulum,endoplasmic reticulum,1,1,0.9848
+C0014241,Endoribonucleases,RNAse,1,1,0.9867
+C0014241,Endoribonucleases,viral endoribonuclease SOX,1,1,0.8075
+C0014257,Endothelium,endothelial,5,5,0.9798
+C0014257,Endothelium,Endothelium,2,2,0.9803
+C0014257,Endothelium,Endothelial,1,1,0.9798
+C0014257,Endothelium,Endothelial NR4A1,1,1,0.8124
+C0014257,Endothelium,endothelial cytokine,1,1,0.7455
+C0014257,Endothelium,endothelium,1,1,0.9803
+C0014264,Endotoxins,Endotoxin,1,1,0.9769
+C0014520,Epidermis,epidermal,3,3,0.9833
+C0014520,Epidermis,epidermal barrier,1,1,0.7375
+C0014520,Epidermis,epidermal lineage,1,1,0.7375
+C0014597,Epithelial Cells,human mammary epithelial cells,8,8,0.7331
+C0014597,Epithelial Cells,Airway epithelial cells,3,3,0.8312
+C0014597,Epithelial Cells,epithelial cells,3,3,0.9835
+C0014597,Epithelial Cells,mammary epithelial cells,3,3,0.8121
+C0014597,Epithelial Cells,Airway Epithelial Cells,2,2,0.8312
+C0014597,Epithelial Cells,Epithelial Cells,2,2,0.9835
+C0014597,Epithelial Cells,airway epithelial cells,2,2,0.8312
+C0014597,Epithelial Cells,human airway epithelial cells,2,2,0.747
+C0014597,Epithelial Cells,human lung epithelial cells,2,2,0.7775
+C0014597,Epithelial Cells,Calu-3 airway epithelial cells,1,1,0.7331
+C0014597,Epithelial Cells,Epithelial cells,1,1,0.9835
+C0014597,Epithelial Cells,HMLEs,1,1,0.7331
+C0014597,Epithelial Cells,Human Airway Epithelial Cells,1,1,0.747
+C0014597,Epithelial Cells,Human Airway epithelial cells,1,1,0.747
+C0014597,Epithelial Cells,Human Gastric Epithelial Cells,1,1,0.7331
+C0014597,Epithelial Cells,breast epithelial cells,1,1,0.8312
+C0014597,Epithelial Cells,human mammary epithelial cell,1,1,0.7236
+C0014597,Epithelial Cells,human nasal epithelial cells,1,1,0.7602
+C0014597,Epithelial Cells,inHuman Epithelial Cell,1,1,0.8051
+C0014597,Epithelial Cells,mammary epithelial cell,1,1,0.8051
+C0014597,Epithelial Cells,vaginal epithelial cells,1,1,0.8063
+C0014609,Epithelium,epithelium,2,2,0.9843
+C0014609,Epithelium,Airway Epithelium,1,1,0.7781
+C0014609,Epithelium,lung epithelium,1,1,0.8319
+C0014644,Epstein-Barr virus,EBV,3,3,0.9975
+C0014644,Epstein-Barr virus,Epstein-Barr virus,3,3,0.9597
+C0014644,Epstein-Barr virus,Epstein-Barr Virus,1,1,0.9597
+C0014644,Epstein-Barr virus,epstein-barr virus,1,1,0.9597
+C0014695,ergocalciferol,Vitamin D,1,1,0.9709
+C0014762,Erythroblasts,Cell Erythroblasts,4,4,0.8633
+C0014762,Erythroblasts,human erythroblasts,1,1,0.8389
+C0014930,Estrogen Antagonists,anti-estrogen,1,1,0.854
+C0014930,Estrogen Antagonists,antiestrogens,1,1,0.9893
+C0014939,estrogens,Estrogen,3,3,0.9894
+C0014939,estrogens,estrogen,3,3,0.9894
+C0014939,estrogens,Estrogens,1,1,0.9914
+C0014994,ethyl ether,Ether,1,1,0.9747
+C0015350,Extracellular Matrix,extracellular matrix,2,2,0.9808
+C0015350,Extracellular Matrix,ECM,1,1,0.9805
+C0015684,Fatty Acids,fatty acid,1,1,0.9721
+C0015689,omega-3 fatty acids,n-3 PUFA,1,1,0.9838
+C0015934,Fetal Growth Retardation,IUGR,1,1,0.9945
+C0015935,Fetal Heart,fetal heart,1,1,0.9791
+C0015935,Fetal Heart,human fetal heart,1,1,0.7995
+C0015936,Fetal Hemoglobin,fetal hemoglobin,1,1,0.9796
+C0015965,Fetus,fetal,2,2,0.963
+C0015965,Fetus,fetus,1,1,0.9653
+C0015982,Fibrin,Fibrin,1,1,0.9773
+C0016026,Fibroblast Growth Factor,FGF,1,1,0.9998
+C0016030,Fibroblasts,fibroblasts,13,12,0.9874
+C0016030,Fibroblasts,human fibroblasts,8,8,0.8187
+C0016030,Fibroblasts,Fibroblasts,5,5,0.9874
+C0016030,Fibroblasts,Human Fibroblasts,2,2,0.8187
+C0016030,Fibroblasts,human lung fibroblasts,2,2,0.7323
+C0016030,Fibroblasts,BJ foreskin fibroblasts,1,1,0.7147
+C0016030,Fibroblasts,MRC-5 human fibroblasts,1,1,0.7147
+C0016030,Fibroblasts,Synovial Fibroblasts,1,1,0.7513
+C0016030,Fibroblasts,dermal fibroblasts,1,1,0.7943
+C0016030,Fibroblasts,donor fibroblasts,1,1,0.8187
+C0016030,Fibroblasts,fibroblast,1,1,0.9886
+C0016030,Fibroblasts,fibroblast cell,1,1,0.9881
+C0016030,Fibroblasts,human fibroblast,1,1,0.8072
+C0016030,Fibroblasts,human fibroblast cell,1,1,0.8482
+C0016030,Fibroblasts,human foreskin fibroblast cells,1,1,0.7226
+C0016030,Fibroblasts,lung fibroblast cell line,1,1,0.7882
+C0016030,Fibroblasts,synovial fibroblasts,1,1,0.7513
+C0016194,Flagellin,flagellin,1,1,0.9779
+C0016360,fluorouracil,5-FU,1,1,0.9911
+C0016564,formaldehyde,Formaldehyde,1,1,0.9797
+C0016719,Friedreich Ataxia,FRDA,1,1,0.9425
+C0016719,Friedreich Ataxia,Friedreichâs,1,1,0.8153
+C0016781,Fuchs Endothelial Dystrophy,Fuchs Endothelial Corneal Dystrophy,1,1,0.9577
+C0016832,Fungi,fungal,1,1,0.9751
+C0016995,Gambling,BET,2,2,0.9987
+C0017011,Gamma Rays,IFN gamma,1,1,0.7859
+C0017070,"Ganglia, Spinal",dorsal root ganglion,1,1,0.9741
+C0017262,Gene Expression,DGE,2,2,0.7846
+C0017354,"Genes, Lethal",Lethal,1,1,0.79
+C0017375,tat Genes,Tat,2,2,0.9995
+C0017420,Genitalia,genital,1,1,0.9874
+C0017428,Genome,genome,7,7,0.9965
+C0017428,Genome,Genomeâwide,1,1,0.7027
+C0017428,Genome,murine genomes,1,1,0.7262
+C0017471,Germ Cells,Germ Cell,1,1,0.9935
+C0017471,Germ Cells,Human germ cell,1,1,0.7793
+C0017471,Germ Cells,germ cell,1,1,0.9935
+C0017472,Germ Layers,germ layers,1,1,0.9878
+C0017525,Giant Cell Tumors,giant cell tumor,1,1,0.9816
+C0017562,Gingiva,gingival tissue,1,1,0.7266
+C0017636,Glioblastoma,glioblastoma,6,6,0.9785
+C0017636,Glioblastoma,glioblastoma cells,4,4,0.8221
+C0017636,Glioblastoma,Glioblastoma,3,3,0.9785
+C0017636,Glioblastoma,T98G glioblastoma cells,1,1,0.7397
+C0017636,Glioblastoma,U87MG glioblastoma cells,1,1,0.7227
+C0017636,Glioblastoma,glioblastoma patients,1,1,0.7579
+C0017636,Glioblastoma,glioblastoma tumorsphere,1,1,0.7068
+C0017636,Glioblastoma,glioblastoma tumour,1,1,0.7989
+C0017636,Glioblastoma,human glioblastoma,1,1,0.8221
+C0017636,Glioblastoma,human glioblastoma cells,1,1,0.7227
+C0017636,Glioblastoma,human glioblastomas,1,1,0.8336
+C0017638,Glioma,glioma,4,4,0.9844
+C0017638,Glioma,Glioma,1,1,0.9844
+C0017638,Glioma,glioma cell,1,1,0.7625
+C0017725,glucose,glucose,6,6,0.9921
+C0017725,glucose,Glucose,3,3,0.9921
+C0017797,glutamine,Glutamine,1,1,0.9857
+C0017797,glutamine,glutamine,1,1,0.9857
+C0017952,Glycolysis,pro-glycolytic,1,1,0.7068
+C0018120,Ovarian Follicle,ovarian follicle-like cells,1,1,0.7273
+C0018183,granulocyte,PNH granulocytes,1,1,0.8838
+C0018207,granulosa cell,Granulosa Cells,1,1,0.9893
+C0018207,granulosa cell,Human ovarian granulosa cell,1,1,0.8889
+C0018207,granulosa cell,mural granulosa cells,1,1,0.8492
+C0018296,Guanosine Triphosphate Phosphohydrolases,GTPase,1,1,0.9561
+C0018346,Guanosine Monophosphate,GMP,1,1,0.991
+C0018670,Head,caput,1,1,0.979
+C0018671,Head and Neck Neoplasms,head and neck tumours,1,1,0.9079
+C0018684,Health,lung health â,1,1,0.7652
+C0018787,Heart,cardiac,4,4,0.9876
+C0018787,Heart,heart,3,3,0.9954
+C0018787,Heart,Cardiac,1,1,0.9876
+C0018787,Heart,Coronary,1,1,0.9925
+C0018787,Heart,Heart,1,1,0.9954
+C0018787,Heart,hearts,1,1,0.9721
+C0018850,Heat shock proteins,HEK293 Heat-shock,1,1,0.7063
+C0018866,Erinaceidae,Hedgehog,1,1,0.9775
+C0018873,HeLa Cells,HeLa cells,11,11,0.9883
+C0018873,HeLa Cells,HeLa,6,6,0.9933
+C0018873,HeLa Cells,HeLa-S3 cells,2,2,0.7747
+C0018873,HeLa Cells,Human HeLa S3 cells,1,1,0.7412
+C0018873,HeLa Cells,Human HeLa cells,1,1,0.7924
+C0018873,HeLa Cells,human HeLa cell,1,1,0.7796
+C0018873,HeLa Cells,human HeLa cells,1,1,0.7924
+C0018882,Helix (Snails),SNAIL S6A,1,1,0.7857
+C0018894,Helper-Inducer T-Lymphocyte,T helper cell,1,1,0.9564
+C0018894,Helper-Inducer T-Lymphocyte,T-helper cell,1,1,0.9506
+C0018894,Helper-Inducer T-Lymphocyte,human T helper cell,1,1,0.793
+C0018943,Hematology (discipline),hematologic,1,1,0.9901
+C0018956,Hematopoietic stem cells,Hematopoietic Stem,2,2,0.8969
+C0018956,Hematopoietic stem cells,hematopoietic cells,2,2,0.9052
+C0018956,Hematopoietic stem cells,hematopoietic stem cell,2,2,0.9782
+C0018956,Hematopoietic stem cells,HSPCs,1,1,0.8769
+C0018956,Hematopoietic stem cells,Haematopoietic Stem,1,1,0.9048
+C0018956,Hematopoietic stem cells,Hematopoietic Progenitors,1,1,0.8608
+C0018956,Hematopoietic stem cells,Hematopoietic Stem/Progenitor Cell,1,1,0.8737
+C0018956,Hematopoietic stem cells,Human Hematopoietic Cells,1,1,0.8008
+C0018956,Hematopoietic stem cells,Human Hematopoietic Stem Cells,1,1,0.8828
+C0018956,Hematopoietic stem cells,hematopoietic progenitor cell,1,1,0.9764
+C0018956,Hematopoietic stem cells,hematopoietic progenitor cells,1,1,0.9758
+C0018956,Hematopoietic stem cells,hematopoietic stem cells,1,1,0.978
+C0018956,Hematopoietic stem cells,hematopoietic stem/progenitor cells,1,1,0.8769
+C0018956,Hematopoietic stem cells,human haematopoietic stem cells,1,1,0.828
+C0018956,Hematopoietic stem cells,human hematopoietic stem,1,1,0.7884
+C0018956,Hematopoietic stem cells,human hematopoietic stem/progenitor cells,1,1,0.8171
+C0019163,Hepatitis B,HBV,3,3,0.9925
+C0019169,hepatitis B virus,hepatitis B viruses,1,1,0.9846
+C0019196,Hepatitis C,HCV,1,1,0.9889
+C0019196,Hepatitis C,Hepatitis C virus,1,1,0.9799
+C0019196,Hepatitis C,hepatitis C virus,1,1,0.9799
+C0019369,Herpesviridae,herpesvirus ORF57,1,1,0.7982
+C0019397,Heterochromatin,heterochromatin,3,3,0.9857
+C0019564,Hippocampus (Brain),hippocampal,1,1,0.9784
+C0019588,histamine,Histamine,1,1,0.9846
+C0019643,Histone Deacetylase,Histone Deacetylases,1,1,0.982
+C0019643,Histone Deacetylase,Histone deacetylase,1,1,0.9821
+C0019643,Histone Deacetylase,Sin3A histone deacetylase,1,1,0.8688
+C0019643,Histone Deacetylase,histone deacetylase,1,1,0.9821
+C0019647,Histone H3,Histone H3,1,1,0.9553
+C0019652,Histones,histone,13,13,0.9866
+C0019652,Histones,Histone,11,11,0.9866
+C0019652,Histones,EZH1 Histone,1,1,0.787
+C0019652,Histones,EZH2 histone,1,1,0.787
+C0019652,Histones,histone H3K56,1,1,0.7535
+C0019682,HIV,HIV,5,5,0.9881
+C0020094,Human T-lymphotropic virus 1,Human Lymphoma Cell Line,1,1,0.7367
+C0020179,Huntington Disease,Huntington,1,1,0.794
+C0020196,hyaluronic acid,hyaluronic acid,1,1,0.972
+C0020281,hydrogen peroxide,H2O2,1,1,0.9923
+C0020305,Hydrops Fetalis,hydrops fetalis,1,1,0.9862
+C0020336,hydroxychloroquine,Hydroxychloroquine,1,1,0.9709
+C0020725,Type II Mucolipidosis,N1ICD,1,1,0.7219
+C0020843,Immunoglobulin D,IgD,1,1,0.9743
+C0020885,ileum,Ileal,1,1,0.9703
+C0020926,Imides,IMiD,2,2,0.7356
+C0020969,"Immunity, Innate",human OEC innate immune responses to,1,1,0.8024
+C0020969,"Immunity, Innate",human innate immune response,1,1,0.8715
+C0021027,Immunoglobulins,Immunoglobulin,1,1,0.9912
+C0021236,indole,Indole,1,1,0.9792
+C0021289,"Infant, Newborn",Human Neonates,1,1,0.7696
+C0021289,"Infant, Newborn",newborns,1,1,0.9732
+C0021344,human papillomavirus,HPV,2,2,0.9971
+C0021358,Inferior Colliculus,fetal testes,1,1,0.7807
+C0021400,Influenza,influenza,1,1,0.9824
+C0021501,Wounds - qualifier,wounds,1,1,0.993
+C0021533,Inosine Monophosphate,IMP,1,1,0.9926
+C0021547,inositol,myo-inositol,1,1,0.9674
+C0021641,Insulin,Insulin,1,1,0.9697
+C0021665,Insulin-Like Growth Factor I,IGF-1,1,1,0.9809
+C0021701,Integrins,Integrin,4,4,0.9532
+C0021721,Intercellular Junctions,junctions,1,1,0.8289
+C0021743,Interferon Type I,Type I Interferon,1,1,0.9695
+C0021743,Interferon Type I,Type I interferon,1,1,0.9695
+C0021745,interferon type II,IFNg,2,2,0.9461
+C0021745,interferon type II,IFN-g,1,1,0.9949
+C0021747,Interferons,interferon,1,1,0.958
+C0021755,Interleukin-1,IL-1,1,1,0.9936
+C0021755,Interleukin-1,IL1b,1,1,0.9783
+C0021755,Interleukin-1,human macrophage cell,1,1,0.7292
+C0021756,Interleukin-2,IL-2,1,1,0.9945
+C0021756,Interleukin-2,Interleukin-2,1,1,0.9639
+C0021758,interleukin-4,IL-4,1,1,0.9963
+C0021760,interleukin-6,IL-6,3,2,0.9951
+C0021764,Interleukins,Interleukins 12,1,1,0.8899
+C0021792,Interneurons,interneuron,3,3,0.9682
+C0021792,Interneurons,Interneuron,1,1,0.9682
+C0021792,Interneurons,cortical interneurons,1,1,0.7571
+C0021852,"Intestines, Small",Small Intestine,1,1,0.9848
+C0021853,Intestines,bowel,2,2,0.9781
+C0021853,Intestines,intestinal,2,2,0.9885
+C0021853,Intestines,Bowel,1,1,0.9781
+C0021853,Intestines,Human intestinal DC,1,1,0.7582
+C0022023,Ions,Ion,4,4,0.9139
+C0022131,Islets of Langerhans,human pancreatic islets,3,3,0.8478
+C0022131,Islets of Langerhans,human pancreatic islet,2,2,0.8433
+C0022131,Islets of Langerhans,Fetal Islet Cell,1,1,0.7844
+C0022131,Islets of Langerhans,Human Islet Cells,1,1,0.8007
+C0022131,Islets of Langerhans,human islet cell,1,1,0.7844
+C0022131,Islets of Langerhans,human islet Î² cells,1,1,0.8007
+C0022131,Islets of Langerhans,islets,1,1,0.8521
+C0022457,K-ras Oncogene,KRAS,5,5,0.9688
+C0022567,keratinocyte,human keratinocytes,4,4,0.8298
+C0022567,keratinocyte,keratinocyte,3,2,0.9763
+C0022567,keratinocyte,keratinocytes,3,3,0.9764
+C0022567,keratinocyte,iPSC-derived keratinocytes,1,1,0.7041
+C0022567,keratinocyte,keratinocyte metaplasia,1,1,0.7211
+C0022567,keratinocyte,monolayer keratinocytes,1,1,0.7506
+C0022646,Kidney,kidney,4,4,0.9973
+C0022646,Kidney,Human Kidney,1,1,0.7366
+C0022646,Kidney,human kidney,1,1,0.7366
+C0022688,Natural Killer Cells,KHYG1 NK cells,1,1,0.774
+C0022688,Natural Killer Cells,NK cell,1,1,0.9629
+C0022688,Natural Killer Cells,NK cells,1,1,0.9703
+C0022688,Natural Killer Cells,natural killer cell,1,1,0.975
+C0022801,Hepatic macrophage,Hepatic Stellate Cell,1,1,0.987
+C0022984,Laminin,Laminins,1,1,0.9963
+C0022984,Laminin,laminin,1,1,0.9899
+C0023175,lead,Pb,2,1,0.9993
+C0023267,Fibroid Tumor,leiomyoma,1,1,0.9703
+C0023269,leiomyosarcoma,Leiomyosarcoma,2,2,0.9804
+C0023269,leiomyosarcoma,Subtype II Leiomyosarcoma,1,1,0.7649
+C0023269,leiomyosarcoma,leiomyosarcoma,1,1,0.9804
+C0023395,CD11c Antigens,CD11c,1,1,0.992
+C0023395,CD11c Antigens,CD11c hi,1,1,0.8384
+C0023401,leucine,L-leucine,1,1,0.9642
+C0023418,leukemia,leukemias,6,6,0.9806
+C0023418,leukemia,Leukemia,1,1,0.971
+C0023418,leukemia,leukemia,1,1,0.971
+C0023434,Chronic Lymphocytic Leukemia,chronic lymphocytic leukemia,2,2,0.9763
+C0023434,Chronic Lymphocytic Leukemia,Chronic Lymphocytic Leukemia,1,1,0.9763
+C0023434,Chronic Lymphocytic Leukemia,chronic lymphocytic leukaemia,1,1,0.969
+C0023434,Chronic Lymphocytic Leukemia,chronic lymphocytic leukemia cells,1,1,0.9105
+C0023434,Chronic Lymphocytic Leukemia,chronic lymphocytic leukemia specimens,1,1,0.8493
+C0023448,Lymphoid leukemia,T-lymphoblastic leukemia,1,1,0.885
+C0023448,Lymphoid leukemia,human B lymphoblastic leukemia cell line,1,1,0.754
+C0023449,Acute lymphocytic leukemia,acute lymphoblastic leukemia,3,3,0.9745
+C0023449,Acute lymphocytic leukemia,ALL,1,1,0.9989
+C0023449,Acute lymphocytic leukemia,human MLL-AF4 proB acute lymphoblastic leukemia,1,1,0.7667
+C0023467,"Leukemia, Myelocytic, Acute",AML,17,17,0.9771
+C0023467,"Leukemia, Myelocytic, Acute",acute myeloid leukemia,9,9,0.9771
+C0023467,"Leukemia, Myelocytic, Acute",Acute Myeloid Leukemia,4,4,0.9771
+C0023467,"Leukemia, Myelocytic, Acute",acute myeloid leukemia cell line,1,1,0.8258
+C0023470,Myeloid Leukemia,Myeloid Leukemia,1,1,0.9791
+C0023473,"Myeloid Leukemia, Chronic",CML,1,1,0.9767
+C0023473,"Myeloid Leukemia, Chronic",chronic myeloid leukemia,1,1,0.9767
+C0023480,"Leukemia, Myelomonocytic, Chronic",CMML,1,1,0.9609
+C0023487,Acute Promyelocytic Leukemia,acute promyelocytic leukemia,2,2,0.9709
+C0023492,"Leukemia, T-Cell",leukemia cells,1,1,0.9104
+C0023493,Adult T-Cell Lymphoma/Leukemia,T-ALL,2,2,0.9736
+C0023516,Leukocytes,blood leukocytes,1,1,0.9849
+C0023517,Nongranular leukocyte,mononucleated cells,1,1,0.903
+C0023524,"Leukoencephalopathy, Progressive Multifocal",PML,1,1,0.9636
+C0023688,Ligands,G4 ligand,1,1,0.8532
+C0023688,Ligands,RIG-I ligand,1,1,0.7276
+C0023779,Lipids,Lipid,3,3,0.9893
+C0023779,Lipids,Lipids,1,1,0.9893
+C0023779,Lipids,lipid,1,1,0.9893
+C0023810,Lipopolysaccharides,LPS,1,1,0.9805
+C0023827,liposarcoma,liposarcoma,1,1,0.9903
+C0023884,Liver,liver,6,6,0.9801
+C0023978,Long Terminal Repeat,long terminal repeats,1,1,0.9644
+C0024109,Lung,Pulmonary,6,6,0.9871
+C0024109,Lung,lung,2,2,0.9809
+C0024109,Lung,Lung,1,1,0.9809
+C0024109,Lung,Lungs,1,1,0.9963
+C0024121,Lung Neoplasms,human lung tumors,1,1,0.8094
+C0024131,Lupus Vulgaris,Lupus,1,1,0.9513
+C0024141,"Lupus Erythematosus, Systemic",SLE,1,1,0.9638
+C0024204,lymph nodes,lymph node,3,2,0.989
+C0024204,lymph nodes,Lymph Nodes,1,1,0.9858
+C0024204,lymph nodes,Lymph nodes,1,1,0.9858
+C0024204,lymph nodes,Reactive Lymph Nodes,1,1,0.7347
+C0024264,Lymphocyte,Lymphocyte,1,1,0.9937
+C0024264,Lymphocyte,Lymphocytes,1,1,0.9919
+C0024264,Lymphocyte,lymphocyte,1,1,0.9937
+C0024299,Lymphoma,lymphoma,3,3,0.9952
+C0024299,Lymphoma,lymphomas,1,1,0.9964
+C0024301,"Lymphoma, Follicular",Follicular Lymphoma Lymph Nodes,1,1,0.8752
+C0024305,"Lymphoma, Non-Hodgkin",non-Hodgkin lymphoma,2,2,0.9659
+C0024337,lysine,Lysine,2,2,0.9807
+C0024432,macrophage,macrophage,9,9,0.9919
+C0024432,macrophage,human macrophages,7,7,0.8166
+C0024432,macrophage,macrophages,4,4,0.9848
+C0024432,macrophage,Human Macrophages,3,3,0.8166
+C0024432,macrophage,Macrophage,3,3,0.9919
+C0024432,macrophage,human macrophage,2,2,0.8099
+C0024432,macrophage,MDMs,1,1,0.9759
+C0024432,macrophage,Macrophages,1,1,0.9848
+C0024432,macrophage,THP-1 derived macrophages,1,1,0.7112
+C0024432,macrophage,human monocyte-derived macrophages,1,1,0.8965
+C0024432,macrophage,pleural macrophages,1,1,0.7699
+C0024623,Malignant neoplasm of stomach,Gastric cancer,2,2,0.9911
+C0024623,Malignant neoplasm of stomach,gastric cancer,2,2,0.9911
+C0024623,Malignant neoplasm of stomach,Gastric Cancer,1,1,0.9911
+C0024623,Malignant neoplasm of stomach,Gastric cancer cells,1,1,0.8423
+C0024623,Malignant neoplasm of stomach,gastric cancer cell lines,1,1,0.7618
+C0024623,Malignant neoplasm of stomach,gastric cancers,1,1,0.9912
+C0024623,Malignant neoplasm of stomach,human gastric cancer cells,1,1,0.7451
+C0025023,mebendazole,Mebendazole,1,1,0.9623
+C0025066,Mediastinum,mediastinum,1,1,0.9793
+C0025148,Medulla Oblongata,bulb,1,1,0.9751
+C0025149,Medulloblastoma,medulloblastoma,1,1,0.9841
+C0025201,melanocyte,melanocyte,2,2,0.9871
+C0025201,melanocyte,melanocytes,2,2,0.9862
+C0025201,melanocyte,melanocyte lineage,1,1,0.7571
+C0025201,melanocyte,melanocyte stem cells,1,1,0.7161
+C0025202,melanoma,melanoma,15,15,0.9899
+C0025202,melanoma,Melanomas,3,3,0.9908
+C0025202,melanoma,Melanoma,2,2,0.9899
+C0025202,melanoma,Melanoma Cells,2,2,0.7766
+C0025202,melanoma,melanoma cells,2,2,0.7766
+C0025202,melanoma,Human Melanomas,1,1,0.7944
+C0025202,melanoma,human melanoma,1,1,0.7766
+C0025202,melanoma,malignant melanoma,1,1,0.9883
+C0025202,melanoma,melanomas,1,1,0.9908
+C0025255,Tissue membrane,membrane,1,1,0.9757
+C0025266,Male population group,men,3,1,0.9959
+C0025266,Male population group,Men,1,1,0.9959
+C0025267,Multiple Endocrine Neoplasia Type 1,MEN1,1,1,0.9244
+C0025286,Meningioma,Meningioma-1,1,1,0.8079
+C0025286,Meningioma,meningiomas,1,1,0.98
+C0025485,Mesoderm,Mesoderm,1,1,0.9863
+C0025598,metformin,Metformin,1,1,0.9362
+C0025646,methionine,MET,2,2,0.9878
+C0025646,methionine,methionine,1,1,0.9783
+C0025677,methotrexate,methotrexate,1,1,0.9725
+C0025681,methoxamine,methoxamine,1,1,0.9698
+C0025831,Methyltransferase,methyltransferase,1,1,0.9812
+C0025914,House mice,mice,5,5,0.9993
+C0025914,House mice,Mice,1,1,0.9993
+C0025914,House mice,Mouse,1,1,0.9898
+C0025914,House mice,Mouse Dux,1,1,0.7825
+C0025979,Microfilaments,actin cytoskeleton,1,1,0.9636
+C0026140,"Milk, Human",human milk fat layer,1,1,0.7075
+C0026237,Mitochondria,mitochondrial,8,8,0.9863
+C0026237,Mitochondria,Mitochondrial,2,2,0.9863
+C0026237,Mitochondria,mitochondria,1,1,0.9917
+C0026473,Monocytes,monocytes,9,9,0.989
+C0026473,Monocytes,human monocytes,7,7,0.793
+C0026473,Monocytes,monocyte,4,4,0.9904
+C0026473,Monocytes,Monocytes,3,3,0.989
+C0026473,Monocytes,Monocyte,1,1,0.9904
+C0026473,Monocytes,Monocytic Cells,1,1,0.7892
+C0026473,Monocytes,THP-1 monocytes,1,1,0.793
+C0026473,Monocytes,colonocytes,1,1,0.7199
+C0026609,Motor Neurons,Motor Neurons,1,1,0.9916
+C0026609,Motor Neurons,human motoneurons,1,1,0.8245
+C0026639,Oral mucous membrane structure,oral mucosa,1,1,0.9751
+C0026682,mucins,mucin,1,1,0.9696
+C0026724,Mucous Membrane,mucosal,1,1,0.9773
+C0026724,Mucous Membrane,mucosal sites,1,1,0.7464
+C0026724,Mucous Membrane,rectal mucosal,1,1,0.7183
+C0026764,Multiple Myeloma,myeloma,4,4,0.9862
+C0026764,Multiple Myeloma,multiple myeloma,3,3,0.9872
+C0026764,Multiple Myeloma,Myeloma,1,1,0.9862
+C0026809,Mus,murine mDUX,2,2,0.7522
+C0026844,"Muscle, Smooth, Vascular",vascular smooth muscle cells,2,2,0.8802
+C0026844,"Muscle, Smooth, Vascular",human vascular smooth muscle cells,1,1,0.8035
+C0026845,Muscle Tissue,Muscle,1,1,0.9935
+C0026845,Muscle Tissue,hPSC muscle,1,1,0.7696
+C0026845,Muscle Tissue,muscle,1,1,0.9935
+C0026847,Spinal Muscular Atrophy,spinal muscular,2,2,0.7724
+C0026847,Spinal Muscular Atrophy,Spinal Muscular,1,1,0.7724
+C0027022,Myeloproliferative disease,MPN,1,1,0.8618
+C0027061,Myocardium,Myocardial Noncoding,1,1,0.7053
+C0027061,Myocardium,acute myocardial,1,1,0.7938
+C0027061,Myocardium,myocardial,1,1,0.9722
+C0027270,nicotinamide adenine dinucleotide (NAD),DPN,1,1,0.9944
+C0027430,Nasal Polyps,nasal polyps,2,2,0.9696
+C0027625,Circulating Neoplastic Cells,CTCs,1,1,0.9767
+C0027625,Circulating Neoplastic Cells,Circulating Breast Tumor Cells,1,1,0.8614
+C0027625,Circulating Neoplastic Cells,Circulating Tumor Cell,1,1,0.9778
+C0027625,Circulating Neoplastic Cells,Lung Circulating Tumor Cells,1,1,0.8928
+C0027627,Neoplasm Metastasis,metastatic cancer,1,1,0.9891
+C0027627,Neoplasm Metastasis,pro-metastasis,1,1,0.8028
+C0027651,Neoplasms,tumor,30,30,0.9907
+C0027651,Neoplasms,Tumor,10,10,0.9907
+C0027651,Neoplasms,tumour,4,3,0.9993
+C0027651,Neoplasms,tumours,3,3,0.9989
+C0027651,Neoplasms,Tumors,1,1,0.9983
+C0027651,Neoplasms,human tumors,1,1,0.7373
+C0027651,Neoplasms,tumors,1,1,0.9983
+C0027708,Nephroblastoma,WT1,1,1,0.9847
+C0027713,Nephrons,Human Nephron,1,1,0.7444
+C0027740,Nerve,nerve,1,1,0.9954
+C0027789,Neural Crest,neural crest,2,2,0.9859
+C0027819,Neuroblastoma,neuroblastoma,6,6,0.9907
+C0027819,Neuroblastoma,IMR-32 neuroblastoma cells,2,2,0.7291
+C0027819,Neuroblastoma,Neuroblastoma,2,2,0.9907
+C0027819,Neuroblastoma,human neuroblastoma,2,2,0.8419
+C0027819,Neuroblastoma,Neuroblastoma Cell Lines,1,1,0.7615
+C0027819,Neuroblastoma,human neuroblastoma cells,1,1,0.7448
+C0027819,Neuroblastoma,neuroblastoma cell line IMR5,1,1,0.7144
+C0027819,Neuroblastoma,neuroblastoma cell lines,1,1,0.7615
+C0027819,Neuroblastoma,neuroblastoma cells,1,1,0.8419
+C0027819,Neuroblastoma,neuroblastoma tumor,1,1,0.8419
+C0027836,Neuroglia,Glial,1,1,0.9646
+C0027836,Neuroglia,glial,1,1,0.9646
+C0027882,Neurons,human neurons,4,4,0.7612
+C0027882,Neurons,neuronal cells,4,4,0.7463
+C0027882,Neurons,neurons,3,3,0.9967
+C0027882,Neurons,neural cells,2,2,0.9792
+C0027882,Neurons,Neural Cells,1,1,0.9792
+C0027882,Neurons,Neurons,1,1,0.9967
+C0027882,Neurons,neuron,1,1,0.9829
+C0027950,neutrophil,neutrophils,4,4,0.9817
+C0027950,neutrophil,Human Neutrophils,1,1,0.814
+C0027950,neutrophil,Polymorphprep,1,1,0.7091
+C0027950,neutrophil,human neutrophil,1,1,0.806
+C0027950,neutrophil,human neutrophil granulocytes,1,1,0.7783
+C0027950,neutrophil,human neutrophils,1,1,0.814
+C0028027,niacinamide,Nicotinamide,1,1,0.9852
+C0028027,niacinamide,nicotinamide,1,1,0.9852
+C0028040,nicotine,nicotine,1,1,0.9797
+C0028429,Nose,nasal,1,1,0.9708
+C0028581,Nuclear Matrix,Nuclear Matrix Factor hnRNP,1,1,0.7265
+C0028581,Nuclear Matrix,nuclear matrix,1,1,0.9871
+C0028587,Nuclear Pore,NPC,1,1,0.9942
+C0028623,Nucleosomes,nucleosome,3,3,0.9938
+C0028630,Nucleotides,nucleotide,5,5,0.9884
+C0028630,Nucleotides,Nucleotide,2,2,0.9884
+C0028630,Nucleotides,Triplet nucleotide,1,1,0.7581
+C0028654,Clinical Nurse Specialists,CNS,1,1,0.9689
+C0028864,Oculomotor nerve structure,[III],1,1,0.7084
+C0028908,Oils,oil,1,1,0.9976
+C0028944,Oligodendroglia,Oligodendrocytes,1,1,0.9754
+C0028959,Oligosaccharides,human milk oligosaccharides,2,2,0.7833
+C0029045,Oocytes,Human Oocytes,1,1,0.7327
+C0029045,Oocytes,Oocytes,1,1,0.9593
+C0029045,Oocytes,human oocyte,1,1,0.7118
+C0029205,Organ Culture Techniques,organoid cultures,1,1,0.8202
+C0029219,Organelles,organelle,1,1,0.9926
+C0029250,Organoids,Cortical Organoids,1,1,0.7172
+C0029250,Organoids,Organoids,1,1,0.9858
+C0029250,Organoids,brain organoid,1,1,0.778
+C0029250,Organoids,brain organoids,1,1,0.7904
+C0029250,Organoids,colonic organoids,1,1,0.7393
+C0029250,Organoids,liver organoids,1,1,0.7904
+C0029250,Organoids,organoids,1,1,0.9858
+C0029250,Organoids,thymic organoids,1,1,0.7636
+C0029341,Orthomyxoviridae,H5N1 influenza virus,2,2,0.8603
+C0029341,Orthomyxoviridae,H7N9 influenza virus,1,1,0.8603
+C0029418,Osteoblasts,Human Osteoblasts,1,1,0.8138
+C0029418,Osteoblasts,Osteoblasts,1,1,0.9815
+C0029418,Osteoblasts,osteoblast cultures,1,1,0.7313
+C0029418,Osteoblasts,osteoblasts,1,1,0.9815
+C0029463,Osteosarcoma,Human Osteosarcoma,1,1,0.8279
+C0029463,Osteosarcoma,U2OS osteosarcoma cells,1,1,0.7633
+C0029463,Osteosarcoma,human osteosarcoma cells,1,1,0.7277
+C0029463,Osteosarcoma,osteosarcoma,1,1,0.9854
+C0029939,Ovary,ovaries,2,2,0.9853
+C0029939,Ovary,ovary,1,1,0.9875
+C0030054,oxygen,O2,1,1,0.998
+C0030054,oxygen,oxygen,1,1,0.9706
+C0030190,Plasminogen Activator Inhibitor 1,PAI1,1,1,0.9801
+C0030190,Plasminogen Activator Inhibitor 1,Plasminogen activator inhibitor 1,1,1,0.9801
+C0030274,Pancreas,human pancreas,3,3,0.7766
+C0030274,Pancreas,human pancreatic,2,2,0.8016
+C0030274,Pancreas,Human Pancreatic CTCs,1,1,0.7122
+C0030280,Structure of alpha Cell of islet,Human Alpha Cell,1,1,0.7948
+C0030280,Structure of alpha Cell of islet,human pancreatic alpha to,1,1,0.73
+C0030280,Structure of alpha Cell of islet,pancreatic cell lines,1,1,0.8154
+C0030281,Structure of beta Cell of islet,Beta Cell,1,1,0.9956
+C0030281,Structure of beta Cell of islet,beta cell,1,1,0.9956
+C0030281,Structure of beta Cell of islet,human pancreatic islet cell,1,1,0.7806
+C0030567,Parkinson Disease,Parkinson Disease,1,1,0.9666
+C0030567,Parkinson Disease,Parkinson's disease,1,1,0.963
+C0030567,Parkinson Disease,Parkinson's disease human patients,1,1,0.7394
+C0030705,Patients,patients,48,48,0.9821
+C0030705,Patients,patient,13,13,0.983
+C0030705,Patients,Patients,6,6,0.9821
+C0030705,Patients,Patient,3,3,0.983
+C0030705,Patients,CLL Patients,1,1,0.8376
+C0030705,Patients,CLL patients,1,1,0.8376
+C0030705,Patients,COPD patients,1,1,0.8019
+C0030705,Patients,HIV patients,1,1,0.8376
+C0030705,Patients,RARS patients,1,1,0.8019
+C0030705,Patients,XLA patients,1,1,0.8376
+C0030705,Patients,patient AML,1,1,0.8224
+C0030705,Patients,patient iPSCs,1,1,0.7508
+C0030894,Pentoses,pentose,1,1,0.9805
+C0030956,Peptides,HLA peptides,1,1,0.8387
+C0031013,perhexiline,Perhexiline,1,1,0.9516
+C0031119,Peripheral Nerves,peripheral nerve tissue,1,1,0.8307
+C0031307,Phagocytes,phagocytes,1,1,0.9749
+C0031347,Pharyngeal Neoplasms,laryngo-pharyngeal tumor,1,1,0.8294
+C0031644,Phosphoenolpyruvate Carboxylase,Mitochondrial phosphoenolpyruvate carboxykinase,1,1,0.8124
+C0031678,Phosphoric Monoester Hydrolases,PTP4A1 phosphatase,1,1,0.7981
+C0031727,Phosphotransferases,LATS kinases,1,1,0.7843
+C0031760,Photoreceptors,photoreceptors,1,1,0.9908
+C0032000,Pituitary Adenoma,pituitary adenomas,1,1,0.985
+C0032043,Placenta,human placenta,4,4,0.7786
+C0032043,Placenta,Human Placenta,2,2,0.7786
+C0032043,Placenta,human placental,2,2,0.7896
+C0032043,Placenta,placenta,2,2,0.9926
+C0032043,Placenta,Placenta [RNA-Seq],1,1,0.7018
+C0032052,Human Placental Lactogen,hCS,1,1,0.9752
+C0032112,Plasma Cells,Plasma Cell,1,1,0.995
+C0032112,Plasma Cells,Plasma cell,1,1,0.995
+C0032112,Plasma Cells,human plasma cell,1,1,0.8124
+C0032148,Plasmodium <genus>,Plasmodium PBANKA,1,1,0.7762
+C0032166,Plasticizers,plasticizers,1,1,0.9606
+C0032207,platinum,platinum,1,1,0.9817
+C0032225,Pleura,human pleural,1,1,0.749
+C0032584,polyps,polyps,1,1,0.9765
+C0032592,Polyribosomes,Polysomes,2,2,0.9833
+C0032639,Pontine structure,pontine glioma,1,1,0.7213
+C0032659,geographic population,Human Populations,1,1,0.8021
+C0032659,geographic population,Neuron Populations,1,1,0.7782
+C0032659,geographic population,cancer cell populations,1,1,0.7002
+C0032718,Portal vein structure,portal vein tumor,1,1,0.794
+C0033147,Primates,primate,1,1,0.9817
+C0033195,Pro-Opiomelanocortin,POMC,1,1,0.9452
+C0033306,Progestins,progestins,2,2,0.9793
+C0033306,Progestins,progestin,1,1,0.9707
+C0033308,progesterone,progesterone,1,1,0.9729
+C0033513,proscillaridin,Proscillaridin A,1,1,0.9878
+C0033554,Prostaglandins,prostaglandin,1,1,0.9656
+C0033572,Prostate,prostate,3,3,0.9916
+C0033572,Prostate,Prostate,2,2,0.9916
+C0033572,Prostate,Lethal Prostate,1,1,0.7496
+C0033572,Prostate,human prostate,1,1,0.7779
+C0033578,Prostatic Neoplasms,prostate tumors,1,1,0.9818
+C0033684,Proteins,B proteins,1,1,0.9312
+C0033684,Proteins,proteinÂ,1,1,0.9405
+C0033727,Protons,Ion Proton,1,1,0.8032
+C0033755,Proviruses,HIV provirus,1,1,0.8219
+C0034051,Pulmonary alveolar structure,lung alveolus,1,1,0.9702
+C0034052,Pulmonary artery structure,Pulmonary Arterial,1,1,0.858
+C0034145,Puromycin,puromycin,3,3,0.9795
+C0034169,Structure of putamen,human putamen,1,1,0.7521
+C0034286,Pyrimidine Dimers,cyclobutane pyrimidine,1,1,0.8957
+C0034354,Pyruvates,pyruvate,1,1,0.9673
+C0034786,Androgen Receptor,Androgen Receptor,3,3,0.9872
+C0034786,Androgen Receptor,androgen receptor-regulated,2,2,0.7343
+C0034786,Androgen Receptor,Androgen receptor,1,1,0.9872
+C0034786,Androgen Receptor,androgen-receptor,1,1,0.8556
+C0034802,Epidermal Growth Factor Receptor,EGFR,8,8,0.9994
+C0034802,Epidermal Growth Factor Receptor,EGF Receptor,1,1,0.9524
+C0034802,Epidermal Growth Factor Receptor,epidermal growth factor receptor,1,1,0.9792
+C0034804,Estrogen Receptors,estrogen receptor,4,4,0.9892
+C0034804,Estrogen Receptors,Estrogen Receptor,2,2,0.9892
+C0034804,Estrogen Receptors,Estrogen Receptor Î²,1,1,0.9892
+C0034804,Estrogen Receptors,Latent Estrogen Receptor,1,1,0.8436
+C0034804,Estrogen Receptors,estrogen receptor Î² target,1,1,0.8436
+C0034809,Glucocorticoid Receptor,glucocorticoid receptor,3,3,0.9879
+C0034809,Glucocorticoid Receptor,SGRM,1,1,0.7237
+C0034833,"Receptors, Progesterone",Progesterone Receptor,1,1,0.9795
+C0034833,"Receptors, Progesterone",Progesterone Receptor-,1,1,0.9157
+C0034833,"Receptors, Progesterone",progesterone receptor,1,1,0.9795
+C0035298,Retina,Retina,1,1,0.9885
+C0035298,Retina,Retinal,1,1,0.9796
+C0035298,Retina,retina,1,1,0.9885
+C0035300,Abnormal retinal morphology,retinal tissue,1,1,0.7303
+C0035316,Retinal Ganglion Cells,retinal ganglion cells,1,1,0.9683
+C0035322,Structure of retinal pigment epithelium,RPE,1,1,0.8738
+C0035322,Structure of retinal pigment epithelium,human fetal retina pigment epithelium,1,1,0.8002
+C0035322,Structure of retinal pigment epithelium,human retinal pigment epithelium (RPE) cell line,1,1,0.7337
+C0035322,Structure of retinal pigment epithelium,retinal pigment epithelia,1,1,0.8738
+C0035323,Retinal Pigments,retinal pigmented,1,1,0.9652
+C0035335,Retinoblastoma,RB,1,1,0.9991
+C0035335,Retinoblastoma,Rb,1,1,0.9991
+C0035366,Retroviridae,retroviruses,2,2,0.9846
+C0035412,Rhabdomyosarcoma,Rhabdomyosarcoma Cell Lines,1,1,0.7895
+C0035412,Rhabdomyosarcoma,rhabdomyosarcoma cells,1,1,0.8614
+C0035473,Rhinovirus,Rhinovirus,1,1,0.9807
+C0035473,Rhinovirus,rhinovirus,1,1,0.9807
+C0035542,Ribonucleases,ribonuclease,1,1,0.9889
+C0035549,ribose,Ribose,1,1,0.9846
+C0035553,Ribosomes,Ribosomal,4,4,0.9788
+C0035553,Ribosomes,ribosomal,4,4,0.9788
+C0035553,Ribosomes,human ribosomes,1,1,0.7915
+C0035608,rifampin,rifampin,1,1,0.967
+C0035668,RNA,rna,1,1,0.9932
+C0035679,RNA Polymerase II,RNA Polymerase II,9,9,0.9886
+C0035679,RNA Polymerase II,RNA polymerase II,4,4,0.9886
+C0035679,RNA Polymerase II,CDK9-dependent RNA polymerase II,1,1,0.805
+C0035679,RNA Polymerase II,RNA Polymerase II Serine 2,1,1,0.8163
+C0035679,RNA Polymerase II,pol II,1,1,0.9908
+C0035680,RNA Polymerase III,RNA polymerase III,2,2,0.9863
+C0035701,Ribosomal RNA,rRNA,1,1,0.9604
+C0035709,Small Nuclear RNA,snRNA,1,1,0.9576
+C0035736,"RNA, Viral",viral m6A RNA,1,1,0.8352
+C0035871,rotenone,rotenone,1,1,0.9868
+C0036002,S-adenosylmethionine,S-adenosyl-methionine,1,1,0.9628
+C0036002,S-adenosylmethionine,S-adenosylmethionine,1,1,0.96
+C0036082,Saline Solution,saline,1,1,0.9892
+C0036126,Salmonella typhimurium,Typhimurium,1,1,0.7481
+C0036220,Kaposi Sarcoma,Kaposiâs sarcoma,1,1,0.9438
+C0036344,"Schizophrenia, Catatonic",schizophrenia/epilepsy,1,1,0.7204
+C0036387,Schwann Cells,human Schwann cell,1,1,0.802
+C0036563,Plant seeds,seed,1,1,0.9607
+C0036563,Plant seeds,semen,1,1,0.9813
+C0036638,Sendai virus,Sendai Virus,1,1,0.9638
+C0036638,Sendai virus,Sendai virus,1,1,0.9638
+C0036957,Shigella flexneri,Shigella flexneri,1,1,0.9496
+C0037083,Signal Transduction,Estrogen Signaling,2,2,0.7122
+C0037083,Signal Transduction,FGFR Signaling,1,1,0.8145
+C0037083,Signal Transduction,Immune Signaling,1,1,0.7582
+C0037083,Signal Transduction,RAS Signaling,1,1,0.8477
+C0037083,Signal Transduction,Signaling,1,1,0.9789
+C0037083,Signal Transduction,TNFÎ± Signaling,1,1,0.8854
+C0037262,SKI Anatomical site notation for tumour staging,SKI,1,1,0.9863
+C0037361,Smell Perception,human olfactory,1,1,0.7791
+C0037473,sodium,sodium,1,1,0.9841
+C0037851,Sperm Tail,cauda,1,1,0.7619
+C0037866,Spermatogonia,human spermatogonial stem cells,2,2,0.7523
+C0037866,Spermatogonia,Human Spermatogonia,1,1,0.8297
+C0037868,sperm cell,sperm,4,4,0.9679
+C0037868,sperm cell,spermatozoa,2,2,0.9569
+C0037868,sperm cell,RMS cells,1,1,0.8014
+C0037868,sperm cell,Sperm,1,1,0.9679
+C0038148,Dihydrotestosterone,DHT,1,1,0.9488
+C0038250,Stem cells,stem cell,7,7,0.9947
+C0038250,Stem cells,human neural progenitor cells,4,4,0.7456
+C0038250,Stem cells,Progenitor Cell,3,3,0.9867
+C0038250,Stem cells,stem cells,3,3,0.9869
+C0038250,Stem cells,Human Stem Cells,2,2,0.7913
+C0038250,Stem cells,Stem Cell,2,2,0.9947
+C0038250,Stem cells,Stem cell,2,2,0.9947
+C0038250,Stem cells,human  stem  cell,2,2,0.7803
+C0038250,Stem cells,human stem cell,2,2,0.7803
+C0038250,Stem cells,human stem cells,2,2,0.7913
+C0038250,Stem cells,progenitor cells,2,2,0.9817
+C0038250,Stem cells,Biliary Stem Cell,1,1,0.7264
+C0038250,Stem cells,CPM-high progenitor cells,1,1,0.7928
+C0038250,Stem cells,Glioma Stem Cells,1,1,0.7644
+C0038250,Stem cells,Human neural progenitor cells,1,1,0.7456
+C0038250,Stem cells,Stem Cells,1,1,0.9869
+C0038250,Stem cells,hGPCs,1,1,0.7604
+C0038250,Stem cells,human glial progenitor cells,1,1,0.7604
+C0038250,Stem cells,human placental progenitor cells,1,1,0.706
+C0038250,Stem cells,mesoderm progenitor cells,1,1,0.7928
+C0038250,Stem cells,nephron stem cells,1,1,0.7402
+C0038351,Stomach,gastric,1,1,0.991
+C0038617,Succinates,succinate,1,1,0.9648
+C0039101,synovial sarcoma,synovial sarcoma,1,1,0.9794
+C0039194,T-Lymphocyte,T cells,15,15,0.9747
+C0039194,T-Lymphocyte,T cell,7,7,0.9698
+C0039194,T-Lymphocyte,T lymphocytes,2,2,0.9859
+C0039194,T-Lymphocyte,TEMRA T cells,2,2,0.7199
+C0039194,T-Lymphocyte,human T cells,2,2,0.7199
+C0039194,T-Lymphocyte,CD8Î±Î± T cells,1,1,0.8441
+C0039194,T-Lymphocyte,CD8Î±Î² T cells,1,1,0.8441
+C0039194,T-Lymphocyte,Human T Cells,1,1,0.7199
+C0039194,T-Lymphocyte,Human T cells,1,1,0.7199
+C0039194,T-Lymphocyte,T Cells,1,1,0.9747
+C0039194,T-Lymphocyte,T-cell ALL,1,1,0.818
+C0039194,T-Lymphocyte,T-cells,1,1,0.98
+C0039195,Cytotoxic T-Lymphocytes,cytotoxic T cell,2,2,0.9811
+C0039198,Regulatory T-Lymphocytes,Regulatory T Cells,1,1,0.9788
+C0039198,Regulatory T-Lymphocytes,Regulatory T cell,1,1,0.9806
+C0039198,Regulatory T-Lymphocytes,Regulatory T cells,1,1,0.9788
+C0039198,Regulatory T-Lymphocytes,Treg,1,1,0.7442
+C0039198,Regulatory T-Lymphocytes,Treg cells,1,1,0.9801
+C0039198,Regulatory T-Lymphocytes,human Tr1-like regulatory T cells,1,1,0.727
+C0039198,Regulatory T-Lymphocytes,t-helper-like T regulatory cells,1,1,0.727
+C0039215,CD4 Positive T Lymphocytes,human CD4 T cells,2,2,0.7301
+C0039215,CD4 Positive T Lymphocytes,Human CD4 T Cells,1,1,0.7301
+C0039286,tamoxifen,tamoxifen,5,5,0.9779
+C0039286,tamoxifen,Tamoxifen,2,2,0.9779
+C0039452,Telencephalon,human telencephalon,1,1,0.8414
+C0039538,Teratoma,PA1 teratoma cells,1,1,0.7015
+C0039635,tetrachlorodibenzodioxin,"2,3,7,8-tetrachlorodibenzo-p-dioxin co-exposed cells",1,1,0.8101
+C0040085,Thymidylate Synthase,Thymidylate synthase,1,1,0.9755
+C0040100,Thymoma,AB thymomas,1,1,0.871
+C0040132,Thyroid Gland,thyroid,3,3,0.9902
+C0040132,Thyroid Gland,Thyroid,1,1,0.9902
+C0040135,Thyroid Hormones,thyroid hormones,1,1,0.9876
+C0040300,Body tissue,tissues,9,9,0.9773
+C0040300,Body tissue,tissue,5,5,0.9971
+C0040300,Body tissue,FFPE tissues,3,3,0.7796
+C0040300,Body tissue,Tissue,2,2,0.9971
+C0040300,Body tissue,cancer tissues,2,2,0.7172
+C0040300,Body tissue,HCC tissue,1,1,0.8141
+C0040300,Body tissue,TNBC Tissue,1,1,0.7724
+C0040300,Body tissue,colon tissues,1,1,0.7464
+C0040300,Body tissue,normal tissue,1,1,0.9885
+C0040300,Body tissue,tissue ILC,1,1,0.8141
+C0040300,Body tissue,tissue T cells,1,1,0.7051
+C0040302,titanium,GS FLX Titanium,1,1,0.7749
+C0040426,Tooth structure,Tooth,1,1,0.9862
+C0040519,Tourniquets,Tourniquet,1,1,0.9804
+C0040549,Toxin,Toxin,1,1,0.9707
+C0040690,Transforming Growth Factor beta,TGF-beta,6,6,0.9652
+C0040690,Transforming Growth Factor beta,TGF-b,1,1,0.9995
+C0040690,Transforming Growth Factor beta,TGF-Î²1,1,1,0.7787
+C0040690,Transforming Growth Factor beta,TGFbeta,1,1,0.9528
+C0040845,tretinoin,ATRA,1,1,0.9857
+C0040845,tretinoin,Retinoic acid,1,1,0.9783
+C0040845,tretinoin,all-trans retinoic acid,1,1,0.9702
+C0040845,tretinoin,retinoic acid,1,1,0.9783
+C0041014,liothyronine,T3,1,1,0.999
+C0041178,trophoblast,human trophoblast,1,1,0.8092
+C0041178,trophoblast,trophoblast,1,1,0.976
+C0041178,trophoblast,trophoblast lineage,1,1,0.763
+C0041178,trophoblast,trophoblast subtypes,1,1,0.7426
+C0041256,Tryptophan Oxygenase,IDO,1,1,0.9698
+C0041256,Tryptophan Oxygenase,"indoleamine 2,3-dioxygenase",1,1,0.9698
+C0041368,Tumor Necrosis Factors,tumor necrosis factor,1,1,0.9846
+C0041485,tyrosine,ESR1 tyrosine 537,1,1,0.7146
+C0041538,Ubiquitin,KPC1 Ubiquitin,2,2,0.8069
+C0041560,Glucuronosyltransferase,human glucuronosyltransferases,1,1,0.8489
+C0041633,Umbilical cord structure,umbilical cord,1,1,0.9655
+C0041980,uric acid,uric acid,1,1,0.9921
+C0042071,urokinase,uPA,1,1,0.989
+C0042172,E-Cadherin,E-cadherin,3,3,0.9558
+C0042210,Vaccines,Vaccine,1,1,0.9752
+C0042210,Vaccines,rin vaccine,1,1,0.8159
+C0042291,valproic acid,Valproic Acid,1,1,0.971
+C0042291,valproic acid,Valproic acid,1,1,0.971
+C0042449,Veins,venous,1,1,0.977
+C0042679,vincristine,vincristine,1,1,0.9808
+C0042776,Virus,Virus,6,6,0.9857
+C0042866,vitamin D,Vitamin-D,1,1,0.9628
+C0043125,West Nile virus,Nile virus,1,1,0.7596
+C0043210,Woman,women,5,5,0.9382
+C0043250,Injury wounds,Wound,1,1,0.9788
+C0043292,X Chromosome,X chromosome,3,3,0.9877
+C0043346,Xeroderma Pigmentosum,Kaposi,2,2,0.783
+C0043457,Zebrafish,zebrafish,1,1,0.9917
+C0044602,1-Phosphatidylinositol 3-Kinase,PI3K,2,2,0.9749
+C0044602,1-Phosphatidylinositol 3-Kinase,PI3KÎ´,1,1,0.8013
+C0044602,1-Phosphatidylinositol 3-Kinase,phosphatidylinositol 3-kinase,1,1,0.9697
+C0045093,gemcitabine,gemcitabine,2,2,0.9525
+C0045236,"2,2',2''-trichlorotriethylamine",tris(2-chloroethyl,1,1,0.816
+C0047791,"4,17 beta-dihydroxy-4-androstene-3-one",4-OHT,1,1,0.9598
+C0049065,decitabine,decitabine,3,3,0.9808
+C0049065,decitabine,5-aza-2'-deoxycytidine,1,1,0.9714
+C0049065,decitabine,5-aza-2-deoxycytidine,1,1,0.9722
+C0049241,5-hydroxymethylcytosine,5-hydroxymethylcytosine,2,2,0.9716
+C0050465,acetovanillone,Apocynin,1,1,0.9594
+C0050795,Adenosylhomocysteinase,S-adenosylhomocysteine hydrolase,1,1,0.9581
+C0051028,AICA ribonucleotide,AICAR,1,1,0.9521
+C0051755,Amphiregulin,Amphiregulin,1,1,0.9907
+C0051962,anthrax toxin,Anthrax Lethal Toxin,1,1,0.7922
+C0052441,Aryl Hydrocarbon Receptor,Aryl-hydrocarbon receptor,1,1,0.8742
+C0053800,bisphenol A,bisphenol A,2,2,0.9884
+C0053800,bisphenol A,bisphenol,1,1,0.9876
+C0054201,budesonide,Budesonide,1,1,0.9719
+C0054450,Calcineurin,calcineurin,1,1,0.9783
+C0054874,cathepsin S,cathepsin S,1,1,0.9748
+C0054943,ALANINE AMINOPEPTIDASE,CD13,1,1,0.9895
+C0054946,CD20 Antigens,CD20,1,1,0.9868
+C0054948,"Antigens, CD24",CD24,1,1,0.9848
+C0054950,"Antigens, CD30",CD30,1,1,0.9853
+C0054953,CD34 Antigens,CD34,5,5,0.9885
+C0054954,CD36 Antigens,CD36,1,1,0.9851
+C0054961,CD45 Antigens,CD45,1,1,0.9913
+C0055598,CHOP protocol-cyclophosphamide/doxorubicin/prednisone/vincristine,RCHOP,1,1,0.7139
+C0055670,cyclophosphamide/doxorubicin/prednisone/teniposide protocol,CIC,1,1,0.9755
+C0055911,clofilium,Clofilium,1,1,0.9671
+C0055966,Clusterin,clusterin,1,1,0.9692
+C0056997,Cytosine deaminase,Cytosine Deaminase,1,1,0.9792
+C0057252,decorin,Decorin,1,1,0.9802
+C0058099,Dihydroorotate dehydrogenase,DHODH,1,1,0.9835
+C0058889,CD99 antigen,CD99,1,1,0.9784
+C0058980,eIF-2 Kinase,PKR,1,1,0.9922
+C0058988,Eukaryotic Initiation Factor-4E,eIF4E,1,1,0.9889
+C0059553,Erythroid-Specific DNA-Binding Factors,erythroid-specific,1,1,0.7696
+C0060369,Fibroblast Growth Factor Receptors,Fibroblast Growth Factor Receptor,1,1,0.9804
+C0061202,genistein,Genistein,1,1,0.9931
+C0061514,glutarylphenylalanine-4-nitroanilide,GPNA,1,1,0.9509
+C0062068,fasudil,Fasudil,1,1,0.9782
+C0062529,hepatitis B virus X protein,HBV X,1,1,0.8634
+C0062773,histone acetyltransferase,Histone Acetyltransferase,1,1,0.9831
+C0062773,histone acetyltransferase,histone acetyltransferase,1,1,0.9831
+C0062776,histone methyltransferase,Histone Methyltransferases,1,1,0.9823
+C0063356,invariant chain,CD74,1,1,0.9809
+C0063501,indoleacrylic acid,indoleacrylic acid,1,1,0.9802
+C0063699,Interferon Receptor,Interferon receptor,1,1,0.9718
+C0063717,Interleukin 6 Receptor,IL-6 receptor,1,1,0.9594
+C0064635,Lamins,lamin,1,1,0.9859
+C0065864,medroxyprogesterone acetate,depot medroxyprogesterone acetate,1,1,0.8965
+C0068655,Integrin alphaXbeta2,CR4,1,1,0.9674
+C0069515,erbB-2 Receptor,HER2,4,4,0.9547
+C0069515,erbB-2 Receptor,ERBB2,3,3,0.9862
+C0069515,erbB-2 Receptor,Her2,1,1,0.9547
+C0069906,P-Glycoproteins,P-gp,1,1,0.9956
+C0069919,ranpirnase,P30,1,1,0.9866
+C0070876,phospholamban,human phospholamban,1,1,0.8634
+C0071253,Platelet-Derived Growth Factor Receptor,PDGFR,1,1,0.9945
+C0071388,Poly(A)-specific ribonuclease,Poly(A)-specific ribonuclease,1,1,0.9582
+C0076080,temozolomide,temozolomide,1,1,0.9646
+C0076930,Transforming Growth Factor beta Receptors,TGF-beta receptors,1,1,0.9576
+C0077274,triptolide,Triptolide,1,1,0.9894
+C0077503,Tumor Necrosis Factor Receptor,TNFR,1,1,0.9957
+C0077678,ubiquitin-protein ligase,E3 ubiquitin ligase,1,1,0.9602
+C0077678,ubiquitin-protein ligase,ubiquitin ligase,1,1,0.9055
+C0078058,Vascular Endothelial Growth Factor A,VEGF,2,2,0.9748
+C0078058,Vascular Endothelial Growth Factor A,VEGF-A,1,1,0.9826
+C0078960,Anterior Cruciate Ligament,Anterior Cruciate Ligament,1,1,0.974
+C0078960,Anterior Cruciate Ligament,anterior cruciate ligament,1,1,0.974
+C0078989,Aspartic Acid Endopeptidases,aspartyl protease,1,1,0.9638
+C0079068,c-myc Genes,c-MYC,3,3,0.9814
+C0079068,c-myc Genes,c-Myc,2,2,0.9814
+C0079259,Dystrophin,dystrophin,1,1,0.9804
+C0079419,TP53 gene,p53,27,26,0.9968
+C0079419,TP53 gene,TP53,3,3,0.9958
+C0079419,TP53 gene,P53,1,1,0.9968
+C0079427,Tumor Suppressor Genes,Tumor Suppressor Gene,2,2,0.9857
+C0079427,Tumor Suppressor Genes,onco-suppressor,1,1,0.9173
+C0079460,Granulocyte-Macrophage Colony-Stimulating Factor,GM-CSF,1,1,0.9949
+C0079471,HRAS gene,HRAS,1,1,0.983
+C0079722,"Lymphocytes, Tumor-Infiltrating",TIL,1,1,0.99
+C0079731,B-Cell Lymphomas,B cell lymphoma,2,2,0.9917
+C0079731,B-Cell Lymphomas,B Cell Lymphoma,1,1,0.9917
+C0079731,B-Cell Lymphomas,lymphoma cell lines,1,1,0.7825
+C0079744,Diffuse Large B-Cell Lymphoma,Diffuse Large B Cell Lymphoma cell line,1,1,0.8771
+C0079744,Diffuse Large B-Cell Lymphoma,diffuse large B-cell lymphoma,1,1,0.9768
+C0079772,T-Cell Lymphoma,T-cell lymphomas,1,1,0.982
+C0079784,Macrophage Colony-Stimulating Factor,M-CSF,1,1,0.9965
+C0079904,NF-kappa B,NF-KappaB,2,2,0.9807
+C0079904,NF-kappa B,NF-KB,1,1,0.9961
+C0079904,NF-kappa B,NF-kB,1,1,0.9961
+C0080298,SRC gene,Src,2,2,0.9959
+C0080298,SRC gene,c-Src,1,1,0.9974
+C0081820,"CD48 protein, human",human b-cell,1,1,0.7181
+C0082420,"Endoglin, human",3' end,3,3,0.773
+C0082420,"Endoglin, human",3' End,1,1,0.773
+C0082420,"Endoglin, human",endoglin,1,1,0.9742
+C0082529,Mitogen-Activated Protein Kinase 3,ERK1,1,1,0.9867
+C0082920,HLA-G antigen,HLA-G,1,1,0.992
+C0083031,interleukin-11,IL11,2,2,0.9761
+C0083032,Interleukin 7 Receptor,IL7R,1,1,0.9733
+C0083344,"ASCL1 protein, human",ASCL1,2,2,0.974
+C0084084,pleiotrophin,Pleiotrophin,1,1,0.9766
+C0084347,"LMO1 protein, human",LMO1,1,1,0.9825
+C0084378,RNA Helicase,RNA helicase,1,1,0.9841
+C0084795,Tristetraprolin,Tristetraprolin,1,1,0.9807
+C0085106,Familial benign pemphigus,Hailey-Hailey disease patients,1,1,0.8553
+C0085171,Aphidicolin,APH,1,1,0.9851
+C0085171,Aphidicolin,aphidicolin,1,1,0.9851
+C0085187,telomere,Telomere,2,2,0.9934
+C0085187,telomere,telomere,2,2,0.9934
+C0085207,Gestational Diabetes,GDM,1,1,0.9874
+C0085236,"Macrophages, Alveolar",alveolar macrophages,2,2,0.9773
+C0085274,human parvovirus B19 virus,Parvovirus B19 NS1,1,1,0.8616
+C0085295,interleukin-10,IL-10,1,1,0.9873
+C0085295,interleukin-10,IL10,1,1,0.9718
+C0085358,CD8 Antigens,CD8,11,9,0.9874
+C0085358,CD8 Antigens,CD8 T,1,1,0.8551
+C0085478,Porphyromonas gingivalis,Porphyromonas gingivalis,1,1,0.9809
+C0085669,Acute leukemia,acute leukemia,2,2,0.9721
+C0085828,Transcription Factor AP-1,AP1,1,1,0.9798
+C0086222,Enhancer of transcription,Enhancer,10,10,0.9641
+C0086222,Enhancer of transcription,Enhancer L,1,1,0.909
+C0086222,Enhancer of transcription,enhancer,1,1,0.9641
+C0086411,Histone H2b,H2B,1,1,0.9972
+C0086411,Histone H2b,histone H2B,1,1,0.9531
+C0086418,Homo sapiens,human,116,116,0.999
+C0086418,Homo sapiens,Human,33,33,0.999
+C0086418,Homo sapiens,humans,10,10,0.9995
+C0086418,Homo sapiens,human iPSC,4,4,0.7446
+C0086418,Homo sapiens,Human ESCs,3,3,0.7446
+C0086418,Homo sapiens,Humans,3,3,0.9995
+C0086418,Homo sapiens,human heart,3,3,0.7064
+C0086418,Homo sapiens,human iPSCs,3,3,0.7064
+C0086418,Homo sapiens,Human Heart,2,2,0.7064
+C0086418,Homo sapiens,human CD14,2,2,0.7446
+C0086418,Homo sapiens,human CD4,2,2,0.7898
+C0086418,Homo sapiens,human LIN28,2,2,0.7064
+C0086418,Homo sapiens,human liver,2,2,0.7064
+C0086418,Homo sapiens,human semen,2,2,0.7064
+C0086418,Homo sapiens,Human AML,1,1,0.7898
+C0086418,Homo sapiens,Human DIS3,1,1,0.7446
+C0086418,Homo sapiens,Human Eye,1,1,0.7898
+C0086418,Homo sapiens,Human HSPC,1,1,0.7446
+C0086418,Homo sapiens,Human Liver,1,1,0.7064
+C0086418,Homo sapiens,Human Sperm,1,1,0.7064
+C0086418,Homo sapiens,Human iPS,1,1,0.7898
+C0086418,Homo sapiens,Human iPSCs,1,1,0.7064
+C0086418,Homo sapiens,Human liver,1,1,0.7064
+C0086418,Homo sapiens,human 4D,1,1,0.8443
+C0086418,Homo sapiens,human DNA,1,1,0.7898
+C0086418,Homo sapiens,human FXR,1,1,0.7898
+C0086418,Homo sapiens,human HCCs,1,1,0.7446
+C0086418,Homo sapiens,human ILC,1,1,0.7898
+C0086418,Homo sapiens,human SMA,1,1,0.7898
+C0086418,Homo sapiens,human T cell,1,1,0.7064
+C0086418,Homo sapiens,human T-ALL,1,1,0.7064
+C0086418,Homo sapiens,human cDC,1,1,0.7898
+C0086418,Homo sapiens,human cone,1,1,0.7446
+C0086418,Homo sapiens,human iPS,1,1,0.7898
+C0086418,Homo sapiens,human low,1,1,0.7898
+C0086418,Homo sapiens,human mPB,1,1,0.7898
+C0086418,Homo sapiens,human p53,1,1,0.7898
+C0086447,Ileal Pouches,Ileal pouch,1,1,0.9669
+C0086574,Lymphoid Cells,lymphoid cells,2,2,0.986
+C0086574,Lymphoid Cells,Lymphoid Cell,1,1,0.9863
+C0086661,MYC gene,MYC,7,7,0.9562
+C0086661,MYC gene,myc,1,1,0.9562
+C0087071,Telomerase,telomerase,2,2,0.9871
+C0087071,Telomerase,Human telomerase,1,1,0.806
+C0100748,activin A,Activin A,2,2,0.9782
+C0100804,Neuropilin-1,neuropilin-1,1,1,0.9878
+C0101583,Adenovirus E1A Proteins,Adenovirus E1A C,1,1,0.8389
+C0101583,Adenovirus E1A Proteins,Adenovirus Small E1A,1,1,0.7399
+C0102885,Am 580,AM580,1,1,0.9769
+C0103097,ammonium tetrathiomolybdate,ATM,1,1,0.9672
+C0105770,beta catenin,Wnt/beta-catenin,1,1,0.7752
+C0106701,"BMI1 protein, human",BMI1,2,2,0.9934
+C0107719,"ETS1 protein, human",ETS1,3,3,0.9907
+C0107720,ETS2 Protein,ETS2,1,1,0.9866
+C0108082,Vitamin D3 Receptor,VDR,1,1,0.8673
+C0110610,connective tissue growth factor,CTGF,1,1,0.9878
+C0120285,Green Fluorescent Proteins,green fluorescent protein,4,4,0.9755
+C0120285,Green Fluorescent Proteins,GFP,2,2,0.9939
+C0123538,Heterogeneous-Nuclear Ribonucleoproteins,hnRNP,1,1,0.9985
+C0123538,Heterogeneous-Nuclear Ribonucleoproteins,hnRNP C,1,1,0.9115
+C0127400,Mediator brand of benfluorex hydrochloride,HuR-mediated,2,2,0.727
+C0132555,Nitric Oxide Synthase,nitric oxide synthase,1,1,0.9855
+C0135615,Proprotein Convertase 1,NEC,1,1,0.8875
+C0137714,"RNA, Polyadenylated",poly(A)+,1,1,0.8818
+C0140080,Insulin-Like-Growth Factor I Receptor,IGF1R,2,2,0.9798
+C0140145,"APEX1 protein, human",HAP1,1,1,0.9868
+C0142812,Sodium Butyrate,Sodium butyrate,1,1,0.9778
+C0144576,paclitaxel,Paclitaxel,1,1,0.9746
+C0145822,Thymine DNA Glycosylase,thymine glycosylase MBD4,1,1,0.8022
+C0149630,Bicuspid aortic valve,tricuspid aortic valves,1,1,0.8639
+C0149782,Squamous cell carcinoma of lung,Lung Squamous Cell Carcinoma,1,1,0.9743
+C0149782,Squamous cell carcinoma of lung,lung squamous cell carcinomas,1,1,0.922
+C0149782,Squamous cell carcinoma of lung,lung squamouse cell carcinoma,1,1,0.9336
+C0149925,Small cell carcinoma of lung,lung cancer cell line,1,1,0.7434
+C0149925,Small cell carcinoma of lung,lung cancer cell lines,1,1,0.7236
+C0149925,Small cell carcinoma of lung,sclc,1,1,0.9862
+C0150775,Social Networks,network,4,4,0.9847
+C0150887,Synovial biopsy,synovial biopsies,1,1,0.7442
+C0151546,Oral Cavity Carcinoma,human oral cavity carcinoma cells,1,1,0.8087
+C0152013,Adenocarcinoma of lung (disorder),lung adenocarcinoma,4,4,0.9894
+C0152013,Adenocarcinoma of lung (disorder),A549 lung adenocarcinoma cells,1,1,0.8079
+C0152013,Adenocarcinoma of lung (disorder),HCC827 human lung adenocarcinoma cells,1,1,0.7199
+C0152013,Adenocarcinoma of lung (disorder),Lung Adenocarcinoma,1,1,0.9894
+C0152013,Adenocarcinoma of lung (disorder),Lung adenocarcinoma,1,1,0.9894
+C0152013,Adenocarcinoma of lung (disorder),lung adenocarcinomas,1,1,0.9903
+C0153382,Malignant neoplasm of oropharynx,oropharyngeal cancer cell lines,1,1,0.8047
+C0154830,Proliferative diabetic retinopathy,Proliferative Diabetic Retinopathy,1,1,0.9815
+C0158683,Polycystic liver disease,Human Polycystic Liver Disease,1,1,0.8813
+C0162371,Umbilical Cord Blood,cord blood,1,1,0.9901
+C0162371,Umbilical Cord Blood,human cord blood,1,1,0.7938
+C0162371,Umbilical Cord Blood,umbilical cord blood cells,1,1,0.8623
+C0162508,JUN gene,c-Jun,2,2,0.9813
+C0162508,JUN gene,JUN,1,1,0.9948
+C0162597,Stromal Cells,stromal cells,2,2,0.9814
+C0162597,Stromal Cells,cancer stromal cell,1,1,0.7969
+C0162597,Stromal Cells,human cervical stromal cells,1,1,0.7122
+C0162610,Caenorhabditis elegans,C. elegans,2,2,0.9732
+C0162772,Reactive Oxygen Species,ROS,1,1,0.9952
+C0162783,Prefrontal Cortex,human prefrontal cortex,1,1,0.8421
+C0162795,"Ribonucleoprotein, U1 Small Nuclear",U1 snRNP,1,1,0.9964
+C0162796,"Ribonucleoprotein, U2 Small Nuclear",U2 snRNP,1,1,0.9958
+C0162854,Commonwealth of Independent States,cis,2,2,0.9815
+C0163159,sulforafan,sulforaphane,1,1,0.9816
+C0164786,Proto-Oncogene Proteins c-akt,AKT,4,4,0.9956
+C0164786,Proto-Oncogene Proteins c-akt,Akt,2,2,0.9956
+C0165032,imiquimod,IMQ,1,1,0.9655
+C0165032,imiquimod,imiquimod,1,1,0.9655
+C0166417,PPAR gamma,Peroxisome Proliferator-activated Receptor gamma-,1,1,0.9476
+C0166418,Peroxisome Proliferator-Activated Receptors,peroxisome proliferator-activated receptors,1,1,0.9757
+C0167636,paired box 5 protein (B-cell lineage specific activator),PAX5,1,1,0.9526
+C0168913,Progranulins,Progranulin,1,1,0.9723
+C0169014,erucylphosphocholine,EPC,1,1,0.9807
+C0169101,Mitogen-Activated Protein Kinase Kinases,MEK,3,3,0.9329
+C0169911,messenger protein,Messenger,3,3,0.9824
+C0171406,NADH dehydrogenase (ubiquinone),human mitochondrial complex I,1,1,0.887
+C0171965,"TNFAIP3 protein, human",TNFAIP3,1,1,0.9936
+C0172237,transcription factor TFIIH,TFIIH,1,1,0.9964
+C0173924,Methyl-CpG-Binding Protein 2,MeCP2,1,1,0.9345
+C0174045,rho GTP-Binding Proteins,Rho GTPases,1,1,0.9679
+C0174680,Cyclin D1,cyclin D1,2,2,0.9612
+C0175173,Neocortex,fetal neocortex,1,1,0.7858
+C0175722,Clip,CLIP,4,4,0.9958
+C0175996,Protoplasm,intracellular,4,4,0.9816
+C0175996,Protoplasm,Intracellular,1,1,0.9816
+C0175996,Protoplasm,"intracellular Ca2+,",1,1,0.8583
+C0178784,Organ,organ,2,2,0.9949
+C0179199,"Balance, device",mTORC1 balances,1,1,0.7453
+C0179586,Caps,Cap,1,1,0.9738
+C0181074,Graft material,graft,1,1,0.9874
+C0185283,Muscle biopsy,muscle biopsies,1,1,0.9802
+C0193050,Biopsy of rectum (procedure),rectal biopsies,1,1,0.9692
+C0193388,Biopsy of liver (procedure),Alagille liver biopsies,1,1,0.7657
+C0201595,Tumor necrosis factor assay,PBMC,2,2,0.8378
+C0205042,Coronary artery,coronary artery,4,4,0.9913
+C0205054,Hepatic,hepatic,2,2,0.9772
+C0205054,Hepatic,Hepatic,1,1,0.9772
+C0205093,Lateral,lateral,1,1,0.9873
+C0205100,Peripheral,peripheral,2,2,0.9784
+C0205132,Linear,H9 lines,1,1,0.8374
+C0205132,Linear,hiPSC lines,1,1,0.7006
+C0205169,Bad,BAD,2,2,0.9604
+C0205183,Benign,benign,1,1,0.9894
+C0205219,Diffuse,diffuse large,1,1,0.7435
+C0205263,Induce (action),IFN-g inducible,1,1,0.7696
+C0205263,Induce (action),Inducible,1,1,0.9599
+C0205275,Latent,latent,1,1,0.9895
+C0205282,Malignant - descriptor,Oral Malignant,1,1,0.8211
+C0205332,Reactive,MR1 reactive,1,1,0.836
+C0205357,Smooth,Smooth,1,1,0.981
+C0205369,Specific qualifier value,Brd4-specific,1,1,0.7135
+C0205369,Specific qualifier value,G12C-specific,1,1,0.7135
+C0205369,Specific qualifier value,H3.3-specific,1,1,0.7135
+C0205369,Specific qualifier value,vivo-specific,1,1,0.7135
+C0205548,Stat (do immediately),STAT,1,1,0.9988
+C0205697,"Carcinoma, Spindle-Cell",Spindle Cell Carcinoma,1,1,0.9746
+C0205697,"Carcinoma, Spindle-Cell",sarcomatoid,1,1,0.8267
+C0205725,"herpesvirus 5, human",human cytomegalovirus,4,4,0.9858
+C0205725,"herpesvirus 5, human",HCMV,2,2,0.9909
+C0205725,"herpesvirus 5, human",human cytomegalovirus [RNA-Seq],1,1,0.8331
+C0205725,"herpesvirus 5, human",human cytomegalovirus lytic,1,1,0.8817
+C0205832,Merkel Cells,human Merkel cells,1,1,0.8028
+C0206111,Enteric Nervous System,Enteric Nervous,1,1,0.7971
+C0206111,Enteric Nervous System,enteric nervous,1,1,0.7971
+C0206116,Microglia,human microglia-like cells,1,1,0.7019
+C0206116,Microglia,microglia,1,1,0.9868
+C0206116,Microglia,microglia-like cells,1,1,0.7888
+C0206131,Adipocytes,human adipocytes,2,2,0.804
+C0206131,Adipocytes,adipose,1,1,0.8253
+C0206131,Adipocytes,adipose cells,1,1,0.9873
+C0206190,"Macrophages, Peritoneal",peritoneal macrophages,1,1,0.98
+C0206364,Receptor Protein-Tyrosine Kinases,RON receptor tyrosine kinase,1,1,0.9229
+C0206419,Genus: Coronavirus,Coronavirus,1,1,0.9772
+C0206518,GABA Receptor,GABA receptor,1,1,0.97
+C0206545,Human respiratory syncytial virus,human respiratory syncytial virus,1,1,0.9816
+C0206588,"Receptors, Nuclear",Nuclear Receptor Family 3C,1,1,0.8002
+C0206624,Hepatoblastoma,hepatoblastoma,1,1,0.9879
+C0206633,Angiomyolipoma,human angiomyolipoma cells,1,1,0.7427
+C0206644,"Histiocytoma, Benign Fibrous",Fibroxanthoma,1,1,0.9882
+C0206655,Alveolar rhabdomyosarcoma,alveolar rhabdomyosarcoma,1,1,0.9831
+C0206663,"Neuroectodermal Tumor, Primitive",PNET,1,1,0.9929
+C0206666,"Trophoblastic Tumor, Placental Site",human placental trophoblast,1,1,0.7178
+C0206679,"herpesvirus 1, human",HSV-1,3,3,0.9863
+C0206679,"herpesvirus 1, human",Herpes simplex virus 1,1,1,0.9821
+C0206679,"herpesvirus 1, human",herpes simplex virus type 1,1,1,0.9852
+C0206743,Rhabdoid Tumor,malignant rhabdoid tumors,1,1,0.9264
+C0206754,Neuroendocrine Tumors,Neuroendocrine Tumors,1,1,0.9836
+C0206754,Neuroendocrine Tumors,neuroendocrine tumors,1,1,0.9836
+C0208973,Link brand of magnesium carbonate and aluminum hydroxide,Link,1,1,0.9778
+C0209673,"TFAM protein, human",TFAM,1,1,0.9662
+C0211525,"ROR1 protein, human",ROR1,1,1,0.9857
+C0211525,"ROR1 protein, human",Ror1,1,1,0.9857
+C0211526,"ROR2 protein, human",ROR2,2,2,0.9821
+C0214743,Interleukin-13,IL-13,2,2,0.9948
+C0215848,Hypoxia-Inducible Factor 1,Hif-1Î±,1,1,0.9196
+C0218504,Chemokine CXCL12,CXCL12,1,1,0.9859
+C0220359,"PAX8 protein, human",PAX8,2,2,0.9484
+C0220833,fumarate,Fumarate,1,1,0.9717
+C0221198,Lesion,lesional,2,2,0.7422
+C0221406,Pituitary-dependent Cushing's disease,Cushing's disease adipose,1,1,0.7856
+C0221505,Lesion of brain,Brain Lesions,1,1,0.9858
+C0221908,Epithelial,epithelial,6,6,0.9831
+C0221908,Epithelial,Epithelial,2,2,0.9831
+C0221908,Epithelial,Human Lung Epithelial,1,1,0.7132
+C0221908,Epithelial,Lung Epithelial,1,1,0.8309
+C0221908,Epithelial,Renal Epithelial,1,1,0.7966
+C0221908,Epithelial,human epididymis epithelial,1,1,0.7043
+C0221908,Epithelial,lung epithelial,1,1,0.8309
+C0221928,Dermal - anatomy qualifier,dermal,1,1,0.9811
+C0221971,Hair follicle structure,hair follicles,1,1,0.9889
+C0222331,Subcutaneous Fat,Subcutaneous Adipose Tissues,1,1,0.9235
+C0224444,Structure of vastus lateralis muscle,vastus lateralis muscle,1,1,0.9797
+C0225335,Mesothelial cell,peritoneal mesothelial cells,1,1,0.7642
+C0225336,Endothelial Cells,endothelial cells,7,7,0.9809
+C0225336,Endothelial Cells,Endothelial Cells,3,3,0.9809
+C0225336,Endothelial Cells,human endothelial cells,2,2,0.8562
+C0225336,Endothelial Cells,BECs,1,1,0.7286
+C0225336,Endothelial Cells,Dermal endothelial cells,1,1,0.8292
+C0225336,Endothelial Cells,Human Endothelial Cells,1,1,0.8562
+C0225336,Endothelial Cells,Primary Cardiac Endothelial Cell,1,1,0.7074
+C0225336,Endothelial Cells,blood vascular endothelial cells,1,1,0.7286
+C0225336,Endothelial Cells,corneal endothelial cell-like cells,1,1,0.7484
+C0225336,Endothelial Cells,endothelial cell,1,1,0.9836
+C0225336,Endothelial Cells,human sinusoidal endothelial cells,1,1,0.7071
+C0225336,Endothelial Cells,microvascular endothelial cells,1,1,0.7286
+C0225369,Chondrocyte,chondrocytes,2,2,0.9886
+C0225369,Chondrocyte,human chondrocytes,1,1,0.8306
+C0225668,Clara cell,human bronchiolar epithelial cells,1,1,0.7305
+C0225698,Alveolar Epithelial Cells,lung alveolar epithelial cells,1,1,0.9021
+C0225699,Type-I Pneumocytes,alveolar epithelial type I cell-specific,1,1,0.8188
+C0225809,Left side of heart,Left Heart,1,1,0.995
+C0225828,"Myocytes, Cardiac",Cardiomyocytes,2,2,0.9805
+C0225828,"Myocytes, Cardiac",Cardiomyocyte,1,1,0.9813
+C0225828,"Myocytes, Cardiac",atrial cardiomyocytes,1,1,0.8203
+C0225828,"Myocytes, Cardiac",cardiomyocyte,1,1,0.9813
+C0225828,"Myocytes, Cardiac",human iPSC cardiomyocytes,1,1,0.7649
+C0225828,"Myocytes, Cardiac",iPS cardiomyocytes,1,1,0.8898
+C0225828,"Myocytes, Cardiac",iPSC derived cardiomyocytes,1,1,0.7337
+C0226896,Oral cavity,oral,2,2,0.9888
+C0227060,Mandibular left first premolar tooth,21,1,1,0.9981
+C0227427,Structure of anal sinus,crypts,1,1,0.8863
+C0227472,Structure of submaxillary duct,Whartonâs,1,1,0.8176
+C0227525,Hepatocyte,Human Hepatocytes,2,2,0.8205
+C0227525,Hepatocyte,human hepatocytes,2,2,0.8205
+C0227525,Hepatocyte,HepaRG cells,1,1,0.7455
+C0227525,Hepatocyte,hepatocyte,1,1,0.991
+C0227525,Hepatocyte,hepatocytes,1,1,0.9896
+C0227525,Hepatocyte,hepatocytic,1,1,0.7618
+C0227525,Hepatocyte,human hepatocytes [,1,1,0.796
+C0227525,Hepatocyte,human liver NK cells,1,1,0.753
+C0227599,Transitional epithelial cell of urinary bladder,urothelial,1,1,0.839
+C0227651,"Mesangial Cells, Kidney",human mesangial cells,1,1,0.8327
+C0227813,Body of uterus,corpus,1,1,0.9586
+C0227843,Endometrial,Endometrial cell-type,1,1,0.7343
+C0227843,Endometrial,endometrial,1,1,0.9902
+C0229579,Structure of thyroid parafollicular cell,Thyroid Cells,1,1,0.7965
+C0229601,Hematopoietic,hematopoietic,1,1,0.9739
+C0229613,lymphoblast,lymphoblastoids,1,1,0.7785
+C0229664,peripheral blood,peripheral blood,1,1,0.9801
+C0229671,Serum,serum,1,1,0.9913
+C0229671,Serum,serum [,1,1,0.9049
+C0230613,Zonula Adherens,zonula adherens,1,1,0.9794
+C0230960,Structure of cytotrophoblast,human cytotrophoblast,1,1,0.8514
+C0231044,Structure of primordial sex cell,Human Primordial Germ Cell,1,1,0.8697
+C0235974,Pancreatic carcinoma,pancreatic cancer,8,8,0.9862
+C0235974,Pancreatic carcinoma,pancreatic cancer cells,4,4,0.8724
+C0235974,Pancreatic carcinoma,AsPC-1 human pancreatic carcinoma cells,1,1,0.727
+C0235974,Pancreatic carcinoma,Pancreatic Cancer,1,1,0.9862
+C0235974,Pancreatic carcinoma,Pancreatic cancer exosomes,1,1,0.8205
+C0235974,Pancreatic carcinoma,human pancreatic cancer,1,1,0.8724
+C0235974,Pancreatic carcinoma,human pancreatic cancer cell lines,1,1,0.7396
+C0235974,Pancreatic carcinoma,pancreas cancer,1,1,0.9898
+C0235974,Pancreatic carcinoma,pancreas cancer cell lines,1,1,0.7919
+C0235974,Pancreatic carcinoma,pancreatic cancer epithelium,1,1,0.7907
+C0237284,unresponsive behavior,RA-responsive,1,1,0.7051
+C0238198,Gastrointestinal Stromal Tumors,Gastrointestinal Stromal Tumor Regulate KIT,1,1,0.8552
+C0238288,"Muscular Dystrophy, Facioscapulohumeral",FSHD,1,1,0.9949
+C0238288,"Muscular Dystrophy, Facioscapulohumeral",Facioscapulohumeral Dystrophy,1,1,0.9683
+C0238462,Medullary carcinoma of thyroid,Medullary Thyroid Cancer,1,1,0.9841
+C0238462,Medullary carcinoma of thyroid,non-medullary thyroid cancer,1,1,0.8762
+C0238463,Papillary thyroid carcinoma,papillary thyroid cancer cells,2,2,0.8881
+C0238463,Papillary thyroid carcinoma,Papillary Thyroid Carcinoma,1,1,0.9868
+C0238463,Papillary thyroid carcinoma,human papillary thyroid carcinomas,1,1,0.9043
+C0238463,Papillary thyroid carcinoma,papillary thyroid cancer,1,1,0.9839
+C0242275,epidermal growth factor,EGF,4,4,0.9979
+C0242303,Homeo Box Sequence,Homeobox,1,1,0.9866
+C0242379,Malignant neoplasm of lung,lung cancer,4,4,0.9775
+C0242379,Malignant neoplasm of lung,human lung cancer,2,2,0.7981
+C0242379,Malignant neoplasm of lung,lung cancers,2,2,0.9845
+C0242379,Malignant neoplasm of lung,Lung Cancer,1,1,0.9775
+C0242379,Malignant neoplasm of lung,Lung Cancers,1,1,0.9845
+C0242379,Malignant neoplasm of lung,malignant lung,1,1,0.8333
+C0242633,T-helper cell type 2,TH2 cells,1,1,0.9423
+C0242692,Skeletal muscle structure,Skeletal Muscle,2,2,0.9761
+C0242692,Skeletal muscle structure,human skeletal muscle,2,2,0.8379
+C0242692,Skeletal muscle structure,FSHD skeletal muscle,1,1,0.8609
+C0242692,Skeletal muscle structure,rabbit skeletal muscle,1,1,0.8167
+C0242692,Skeletal muscle structure,skeletal muscle,1,1,0.9761
+C0242697,Muscle Fibers,myotubes,1,1,0.982
+C0242708,"Antirheumatic Drugs, Disease-Modifying",DMARD,1,1,0.9824
+C0242724,Plant Leaves,leaf,1,1,0.9677
+C0243009,CD4 Count determination procedure,CD4+,3,3,0.8366
+C0243043,Heat-Shock Proteins 70,HSP70,1,1,0.9918
+C0243045,Cyclin-Dependent Kinases,CDK,1,1,0.9777
+C0243982,CD44 Antigens,CD44,1,1,0.9851
+C0244895,"DNAJB1 protein, human",DNAJB1,1,1,0.9772
+C0244989,Glycogen Synthase Kinase 3,GSK3,1,1,0.9954
+C0244989,Glycogen Synthase Kinase 3,Glycogen Synthase Kinase 3,1,1,0.9821
+C0246415,docetaxel,docetaxel,2,2,0.9723
+C0248587,"SMARCA4 protein, human",BRG1,2,2,0.9657
+C0248587,"SMARCA4 protein, human",SMARCA4,2,2,0.9692
+C0251006,"FLT3 protein, human",FLT3,1,1,0.9718
+C0252024,"RRAS protein, human",p23,1,1,0.9929
+C0252274,"HD protein, human",Huntingtin,1,1,0.9274
+C0253023,Tumor Necrosis Factor Ligand Superfamily Member 6,CD95L,5,4,0.9791
+C0253050,Stat3 protein,STAT3,6,6,0.9358
+C0254610,Interleukin-15,IL-15,2,2,0.9937
+C0255156,"PPP2R4 protein, human",PP2A,1,1,0.9935
+C0255652,"CDK7 protein, human",CDK7,1,1,0.9723
+C0255652,"CDK7 protein, human",Cdk7,1,1,0.9723
+C0256547,anacardic acid,Anacardic Acid,1,1,0.9823
+C0257110,"PTK6 protein, human",PTK6,1,1,0.9771
+C0257535,Mitogen-Activated Protein Kinase 14,p38 MAPK,1,1,0.9761
+C0257685,zoledronic acid,Zoledronic acid,1,1,0.975
+C0258174,netrin-1,netrin-1,1,1,0.9838
+C0262201,Area X,X,1,1,1.0
+C0262587,Parathyroid Adenoma,parathyroid adenoma cells,1,1,0.878
+C0262950,Skeletal bone,Skeletal Gene,1,1,0.7451
+C0268696,Feline urological syndrome,FUS,4,4,0.9648
+C0278403,Subcutaneous Tissue,subcutaneous fat tissues,1,1,0.9053
+C0278701,Gastric Adenocarcinoma,Gastric Adenocarcinoma,1,1,0.9922
+C0278883,Metastatic melanoma,Metastatic Melanoma,1,1,0.9849
+C0278996,Malignant Head and Neck Neoplasm,HPV-positive head and neck cancers,1,1,0.7064
+C0279000,Liver and Intrahepatic Biliary Tract Carcinoma,liver cancer,1,1,0.9817
+C0279626,Squamous cell carcinoma of esophagus,Esophageal Squamous Cell Carcinoma,2,2,0.9753
+C0279626,Squamous cell carcinoma of esophagus,esophageal squamous cell carcinoma,2,2,0.9753
+C0279626,Squamous cell carcinoma of esophagus,KYSE70 human esophageal squamous carcinoma cell line,1,1,0.8006
+C0279628,Adenocarcinoma Of Esophagus,Esophageal Adenocarcinoma  Cells,1,1,0.8983
+C0279628,Adenocarcinoma Of Esophagus,Esophageal adenocarcinomas,1,1,0.9314
+C0279628,Adenocarcinoma Of Esophagus,esophageal adenocarcinomas,1,1,0.9314
+C0279628,Adenocarcinoma Of Esophagus,human esophageal adenocarcinoma,1,1,0.8983
+C0279661,Acinar cell carcinoma of pancreas,pancreatic adenocarcinoma cell lines,1,1,0.8444
+C0279680,Transitional cell carcinoma of bladder,urothelial bladder carcinoma,2,1,0.9811
+C0279702,Conventional (Clear Cell) Renal Cell Carcinoma,Clear Cell Renal Cell Carcinoma,1,1,0.9914
+C0279702,Conventional (Clear Cell) Renal Cell Carcinoma,Clear Cell Renal Cell Carcinoma Patients,1,1,0.8945
+C0279702,Conventional (Clear Cell) Renal Cell Carcinoma,ccRCC,1,1,0.9898
+C0279754,Estrogen receptor positive,ER+,1,1,0.9915
+C0279756,Estrogen receptor negative,ER-,1,1,0.9714
+C0280100,Solid Neoplasm,Solid Tumours,1,1,0.8554
+C0280573,cytarabine/daunorubicin protocol,DA,1,1,0.9998
+C0281361,Adenocarcinoma of pancreas,pancreatic adenocarcinoma,2,2,0.9889
+C0281361,Adenocarcinoma of pancreas,PDAC,1,1,0.9889
+C0281361,Adenocarcinoma of pancreas,human pancreatic adenocarcinoma cancer tissues,1,1,0.7594
+C0282491,Structure of germinal center of lymph node,germinal centers,1,1,0.9775
+C0282491,Structure of germinal center of lymph node,human germinal center,1,1,0.8385
+C0282549,HL-60 Cells,HL60 cells,1,1,0.9382
+C0282549,HL-60 Cells,RNA-seq HL60 cells,1,1,0.7037
+C0282560,Caco-2 Cells,CACO-2 cells,2,2,0.9744
+C0282560,Caco-2 Cells,Caco-2,1,1,0.8534
+C0282560,Caco-2 Cells,Caco-2 cells,1,1,0.9744
+C0282639,HT29 Cells,HT-29,3,3,0.9967
+C0282639,HT29 Cells,HT-29 cells,2,2,0.967
+C0282639,HT29 Cells,HT29,2,2,0.9854
+C0282639,HT29 Cells,HT29 cells,1,1,0.9432
+C0282683,Tumor Escape,Tumor immune,1,1,0.7658
+C0288194,RNA-Binding Protein EWS,Ewing's sarcoma breakpoint protein EWS,1,1,0.8103
+C0290266,"FOXG1B protein, human",human brain,2,2,0.7758
+C0290266,"FOXG1B protein, human",Human Brain,1,1,0.7758
+C0290266,"FOXG1B protein, human",Human Brain [,1,1,0.7397
+C0291573,caspase-3,caspase-3,1,1,0.9778
+C0292369,"SMARCB1 protein, human",SMARCB1,2,2,0.9608
+C0297323,promyelocytic leukemia-retinoic acid receptor alpha fusion oncoprotein,PML-RARalpha,1,1,0.9589
+C0297981,"RIPK1 protein, human",RIPK1,1,1,0.9529
+C0299048,bone morphogenetic protein receptor type II,BMPR2,1,1,0.9921
+C0300729,"CXCR5 protein, human",human monocyte-derived DCs,1,1,0.7247
+C0301710,Peripheral myelin,peripheral myelin,1,1,0.9683
+C0302583,iron,Iron,1,1,0.9652
+C0318467,Human rhinovirus,Human Rhinovirus,1,1,0.9858
+C0318711,Human rotavirus,human rotavirus,1,1,0.9744
+C0318759,"Dengue virus, type 2",Dengue virus 2,1,1,0.9764
+C0318793,Zika Virus,Zika virus,4,4,0.9386
+C0318793,Zika Virus,ZIKV,3,3,0.9842
+C0318793,Zika Virus,Zika Virus,3,3,0.9386
+C0332134,Preliminary diagnosis qualifier value,PDX,3,3,0.9887
+C0332281,Associated with,DNMT1-associated,1,1,0.7015
+C0332447,Morphologically abnormal structure (morphologic abnormality),Anomaly,1,1,0.9887
+C0332574,macular,Macular,1,1,0.9884
+C0333843,Myeloma cell,myeloma cells,4,4,0.9843
+C0333843,Myeloma cell,Myeloma cells,1,1,0.9843
+C0334044,Dysplasia,dysplasia,2,2,0.9781
+C0334227,"Tumor cells, malignant",cancer cells,15,15,0.9842
+C0334227,"Tumor cells, malignant",cancer cell,7,7,0.9927
+C0334227,"Tumor cells, malignant",cancer cell lines,4,4,0.8105
+C0334227,"Tumor cells, malignant",Cancer Cell,3,3,0.9927
+C0334227,"Tumor cells, malignant",Cancer Cells,2,2,0.9842
+C0334227,"Tumor cells, malignant",Cancers [SW900 cells,1,1,0.7194
+C0334227,"Tumor cells, malignant",HeLa cancer cells,1,1,0.8428
+C0334227,"Tumor cells, malignant",MCF-7 cancer cells,1,1,0.8161
+C0334227,"Tumor cells, malignant",U2OS cancer cell lines,1,1,0.7399
+C0334227,"Tumor cells, malignant",malignant B-cells,1,1,0.8653
+C0334227,"Tumor cells, malignant",malignant T cells,1,1,0.9522
+C0334227,"Tumor cells, malignant",non cancer cell lines,1,1,0.7399
+C0334227,"Tumor cells, malignant",p53-null cancer cells,1,1,0.7489
+C0334287,Fibrolamellar Hepatocellular Carcinoma,fibrolamellar carcinoma,1,1,0.9909
+C0334287,Fibrolamellar Hepatocellular Carcinoma,human fibrolamellar hepatocellular carcinoma,1,1,0.9353
+C0334463,Malignant Fibrous Histiocytoma,Undifferentiated pleomorphic sarcoma,1,1,0.984
+C0334695,Endometrial Stromal Tumors,endometrial stromal tumors,1,1,0.9792
+C0337664,Smoker,smokers,2,2,0.9902
+C0338078,Non-Functioning Pituitary Gland Neoplasm,NFPAs,1,1,0.9207
+C0339284,Polymorphous corneal dystrophy,Posterior Polymorphous,1,1,0.8104
+C0341106,Eosinophilic esophagitis,eosinophilic esophagitis,2,2,0.9792
+C0345904,Malignant neoplasm of liver,human hepatocellular cancers,1,1,0.8886
+C0345905,Intrahepatic Cholangiocarcinoma,human intrahepatic cholangiocarcinoma,1,1,0.9037
+C0345905,Intrahepatic Cholangiocarcinoma,intrahepatic cholangiocarcinoma,1,1,0.9761
+C0349636,Pre B-cell acute lymphoblastic leukemia,pre-B-cell acute lymphoblastic leukemia,1,1,0.963
+C0360714,Hydroxymethylglutaryl-CoA Reductase Inhibitors,Statins,1,1,0.9917
+C0370003,Specimen,samples,1,1,0.797
+C0370232,"1,25-dihydroxyvitamin D","1,25-dihydroxyvitamin D",1,1,0.9602
+C0376358,Malignant neoplasm of prostate,prostate cancer,14,14,0.9911
+C0376358,Malignant neoplasm of prostate,prostate cancer cells,9,9,0.8507
+C0376358,Malignant neoplasm of prostate,LNCaP prostate cancer cells,3,3,0.7569
+C0376358,Malignant neoplasm of prostate,Prostate Cancer,3,3,0.9911
+C0376358,Malignant neoplasm of prostate,Cancerous Prostate Cells,2,2,0.7451
+C0376358,Malignant neoplasm of prostate,Prostate Cancer Cells,2,2,0.8507
+C0376358,Malignant neoplasm of prostate,prostate cancer cell,2,2,0.874
+C0376358,Malignant neoplasm of prostate,prostate cancer cell lines,2,2,0.7732
+C0376358,Malignant neoplasm of prostate,Prostate Cancer Cell Lines,1,1,0.7732
+C0376358,Malignant neoplasm of prostate,Prostate Cancer LNCaP-abl Cells,1,1,0.7008
+C0376358,Malignant neoplasm of prostate,Prostate Cancer Xenografts,1,1,0.7569
+C0376358,Malignant neoplasm of prostate,VCaP prostate cancer cells,1,1,0.7732
+C0376358,Malignant neoplasm of prostate,non-castrate prostate cancer,1,1,0.7666
+C0376358,Malignant neoplasm of prostate,prostate cancer stem cells,1,1,0.7732
+C0376448,Jurkat Cells,Jurkat T cells,1,1,0.925
+C0376515,BCL2 gene,BCL2,3,3,0.9983
+C0376515,BCL2 gene,BCL-2,1,1,0.9942
+C0376526,human herpesvirus 8,KSHV,4,3,0.9955
+C0376571,BRCA1 gene,BRCA1,1,1,0.9799
+C0378781,"TAL1 protein, human",TAL1,1,1,0.9606
+C0379528,gamma-Secretase,gamma-secretase,1,1,0.9777
+C0380603,Fibroblast Growth Factor 2,FGF2,1,1,0.9969
+C0382056,anillin,Anillin,1,1,0.9705
+C0384648,Interleukin-17,IL-17,1,1,0.9948
+C0384768,"IRF3 protein, human",IRF3,1,1,0.9902
+C0387583,cyclooxygenase 2,COX-2,1,1,0.9763
+C0387583,cyclooxygenase 2,Cyclooxygenase-2,1,1,0.9763
+C0387583,cyclooxygenase 2,cyclooxygenase-2,1,1,0.9763
+C0387678,frataxin,frataxin,1,1,0.9755
+C0389252,"RET protein, human",RET,7,7,0.9842
+C0389372,"CD151 antigen, human",CD151,1,1,0.993
+C0393022,rituximab,Rituximab,1,1,0.9764
+C0400822,"Colitis, Lymphocytic",lymphocytic colitis,1,1,0.9854
+C0424215,Sense of identity (observable entity),Neuron Identities,1,1,0.7807
+C0427861,Human cells,human cells,19,19,0.9912
+C0427861,Human cells,Human Cells,3,3,0.9912
+C0427861,Human cells,human cell,3,3,0.9972
+C0427861,Human cells,Human Cell,1,1,0.9972
+C0427861,Human cells,Human cells,1,1,0.9912
+C0429403,Pattern ERG P50,p50,1,1,0.9803
+C0431085,"Tumor cells, uncertain whether benign or malignant",tumor cell,2,2,0.9912
+C0431085,"Tumor cells, uncertain whether benign or malignant",tumor cells,2,2,0.9878
+C0431085,"Tumor cells, uncertain whether benign or malignant",Tumor Cells,1,1,0.9878
+C0431085,"Tumor cells, uncertain whether benign or malignant",Tumor cells,1,1,0.9878
+C0439095,Greek letter alpha (qualifier value),ERR alpha,1,1,0.7836
+C0439662,Immune,Immune,2,2,0.9821
+C0439677,Myeloid,human myeloid,2,2,0.7548
+C0439677,Myeloid,myeloid,2,2,0.9883
+C0439682,Follicular,follicular,3,3,0.9928
+C0439855,Complex,Smc5/6 Complex,1,1,0.7267
+C0439858,Conventional,T conventional cells,1,1,0.7782
+C0440744,Human tissue,human tissues,4,4,0.9856
+C0440744,Human tissue,Human Tissues,1,1,0.9856
+C0440744,Human tissue,human brain tissues,1,1,0.8281
+C0440744,Human tissue,human liver tissue,1,1,0.8274
+C0440744,Human tissue,human myometrial tissue,1,1,0.7223
+C0440744,Human tissue,human tissue,1,1,0.9979
+C0440744,Human tissue,human tissue samples,1,1,0.7801
+C0440746,brain tissue surgical material,brain tissue,1,1,0.9918
+C0441729,Type 1,Type 1,1,1,0.9989
+C0441730,Type 2,human Type 2,1,1,0.7068
+C0442025,Muscular,muscular,1,1,0.9933
+C0442045,Visceral,human visceral,1,1,0.7644
+C0442787,N8,N8,1,1,0.9994
+C0443258,Microvascular,microvascular,1,1,0.988
+C0444099,Skin Specimen,skin,9,9,0.9756
+C0445604,Subclass,Subclasses,1,1,0.9699
+C0450123,Tracheobronchial,HTBE,1,1,0.7156
+C0450123,Tracheobronchial,Human tracheobronchial epithelial,1,1,0.7156
+C0450697,Pericardium acupuncture point PC9,PC9,1,1,0.9901
+C0455825,Left ventricular mass,left ventricular,2,2,0.8714
+C0457385,seconds,SEC,1,1,0.9745
+C0475358,Tumor tissue sample,tumor tissue,1,1,0.9938
+C0476089,Endometrial Carcinoma,human endometrial carcinoma,1,1,0.8861
+C0504196,Epicardial adipose tissue,Epicardial Adipose Tissue,1,1,0.9873
+C0520484,Xenograft procedure,xenograft,6,6,0.9869
+C0520484,Xenograft procedure,xenografts,2,2,0.9784
+C0520484,Xenograft procedure,NB-1 xenografts,1,1,0.8269
+C0520484,Xenograft procedure,T47D xenografts,1,1,0.8269
+C0520484,Xenograft procedure,U87-MG xenografts,1,1,0.7735
+C0520484,Xenograft procedure,VCaP xenografts,1,1,0.8269
+C0520484,Xenograft procedure,Xenograft,1,1,0.9869
+C0520484,Xenograft procedure,lung xenograft,1,1,0.8211
+C0520484,Xenograft procedure,xenotransplants,1,1,0.8253
+C0520510,Materials,archival material,1,1,0.7137
+C0521015,mycobacterial,Mycobacterial,1,1,0.9723
+C0521119,Extracellular,extracellular,4,4,0.9863
+C0521324,Skeletal,skeletal,1,1,0.9647
+C0521377,Rectum and sigmoid colon,rectosigmoid tissue,1,1,0.793
+C0521390,neuronal,neuronal,15,15,0.9817
+C0521390,neuronal,Neuronal,3,3,0.9817
+C0521447,Nuclear (nucleus),nuclear,10,10,0.9957
+C0521447,Nuclear (nucleus),Nuclear,2,2,0.9957
+C0521447,Nuclear (nucleus),Nuclear TIGAR,1,1,0.7886
+C0521447,Nuclear (nucleus),human nuclear,1,1,0.7605
+C0521447,Nuclear (nucleus),nuclear-,1,1,0.8195
+C0521450,lysosomal,lysosomal,1,1,0.9699
+C0521459,mesodermal,Mesodermal,1,1,0.9772
+C0522501,Massive,Mark,1,1,0.9783
+C0524977,Intestinal L Cells,intestinal stem cell,1,1,0.7733
+C0525494,"FEN1 protein, human",human staufen1 protein,1,1,0.7331
+C0527903,CD86 Antigen,CD86,1,1,0.9797
+C0528581,"ZBTB48 protein, human",ZBTB48,1,1,0.9922
+C0529082,Parathyroid Hormone Receptor 2,Parathyroid Hormone 2 Receptor,1,1,0.9875
+C0529085,"KLF4 protein, human",KLF4,2,2,0.9894
+C0529099,Estrogen Receptor beta,Estrogen Receptor Beta,1,1,0.9907
+C0529119,"SMAD3 protein, human",SMAD3,3,3,0.9809
+C0529119,"SMAD3 protein, human",SMAD,1,1,0.8958
+C0530979,bone morphogenetic protein 4,BMP4,2,2,0.9931
+C0531051,"TAF15 protein, human",TAF15,2,2,0.9731
+C0531832,TEL-AML1 fusion protein,TEL-AML1,1,1,0.9771
+C0531920,"SP140 protein, human",SP140,1,1,0.9479
+C0533325,"TWIST1 protein, human",TWIST1,1,1,0.983
+C0533325,"TWIST1 protein, human",Twist1,1,1,0.983
+C0533630,"GPS2 protein, human",GPS2,1,1,0.9897
+C0534100,SUMO-1 Protein,SUMO,1,1,0.7681
+C0537408,"ORF74 protein, Human herpesvirus 8",G protein-coupled receptors,1,1,0.9226
+C0537809,"MEN1 protein, human",Menin,1,1,0.9888
+C0539636,"MKNK1 protein, human",MNK1,1,1,0.9863
+C0539906,"IMP3 protein, human",IGF2BP3,2,2,0.9845
+C0541030,"DAXX protein, human",DAXX,1,1,0.9658
+C0541315,everolimus,Everolimus,1,1,0.9811
+C0553257,Epithelial cell of renal tubule,renal cells,1,1,0.8113
+C0553257,Epithelial cell of renal tubule,tubule epithelial cells,1,1,0.8431
+C0553580,Ewings sarcoma,Ewing sarcoma,4,4,0.9559
+C0553580,Ewings sarcoma,Ewing Sarcoma,1,1,0.9559
+C0553580,Ewings sarcoma,Ewing Sarcoma Cells,1,1,0.8031
+C0553580,Ewings sarcoma,Ewing Sarcoma cells,1,1,0.8031
+C0553580,Ewings sarcoma,Ewing sarcoma cells,1,1,0.8031
+C0553580,Ewings sarcoma,Ewing's sarcoma,1,1,0.9495
+C0553695,Exocrine pancreas,human exocrine pancreas,1,1,0.8455
+C0553723,Squamous cell carcinoma of skin,cutaneous squamous cell carcinoma cell lines,1,1,0.8846
+C0555198,Malignant Glioma,high-grade gliomas,2,2,0.8903
+C0555952,Colorectal,colorectal,1,1,0.9848
+C0555952,Colorectal,colorectalÂ,1,1,0.9748
+C0556628,Anal penetration,anal intercourse,1,1,0.9659
+C0574390,Yapese language,YAP,3,3,0.987
+C0574401,Samoan language,SMO,1,1,0.9901
+C0580267,H3N2,H3N2,2,2,0.9984
+C0585362,Squamous cell carcinoma of mouth,oral squamous cell carcinoma,2,2,0.9697
+C0585362,Squamous cell carcinoma of mouth,Human Oral Squamous Cell Carcinoma Cells,1,1,0.8405
+C0585362,Squamous cell carcinoma of mouth,oral squamous cell carcinomas,1,1,0.9711
+C0586354,Esophageal dysplasia,esophageal epithelial,1,1,0.7098
+C0596123,AHR gene,AHR,2,2,0.9925
+C0596123,AHR gene,AhR,1,1,0.9925
+C0596155,Basal Cell,prostate basal cells,1,1,0.7268
+C0596291,cell stroma,stroma cell,1,1,0.997
+C0596508,Embryonic Stem Cells,embryonic stem cells,5,5,0.9771
+C0596508,Embryonic Stem Cells,embryonic stem cell,2,2,0.9763
+C0596508,Embryonic Stem Cells,Embryonic Stem Cell,1,1,0.9763
+C0596508,Embryonic Stem Cells,H9 embryonic stem cells,1,1,0.927
+C0596508,Embryonic Stem Cells,human ES cell,1,1,0.7288
+C0596882,Mammary Epithelium,Mammary Epithelial,1,1,0.8292
+C0596882,Mammary Epithelium,human mammary epithelium  [SAGE-Seq],1,1,0.7161
+C0596890,MCF-7 Cells,MCF7 cells,10,10,0.943
+C0596890,MCF-7 Cells,MCF-7 cells,8,8,0.9479
+C0596890,MCF-7 Cells,MCF7,6,6,0.989
+C0596890,MCF-7 Cells,MCF-7,2,2,0.9053
+C0596981,Muscle Cells,huamn muscle cells,1,1,0.8205
+C0596981,Muscle Cells,mature T cells,1,1,0.7472
+C0596981,Muscle Cells,muscle cell,1,1,0.9932
+C0596993,Myeloid Progenitor Cells,myeloid cell,1,1,0.9831
+C0596995,Myoblasts,Smooth Muscle Precursor Cells,1,1,0.8625
+C0596995,Myoblasts,human KD3 myoblasts,1,1,0.7063
+C0596995,Myoblasts,human myoblasts,1,1,0.7783
+C0597094,nuclease,Cas9 nuclease,1,1,0.8073
+C0597452,Single-Cell Analysis,single-cell,13,13,0.8039
+C0597452,Single-Cell Analysis,Single-cell,12,12,0.8039
+C0597488,solute,Solute,1,1,0.9966
+C0597673,vitamin receptor,Vitamin D/Vitamin D Receptor,1,1,0.8788
+C0597721,Janus kinase,JAK,5,5,0.9883
+C0598034,BRCA2 gene,BRCA2,1,1,0.9794
+C0598079,American Type Culture Collection,ATCC,1,1,0.9736
+C0598306,Homeo Domain,homeobox  1,1,1,0.9301
+C0598800,Pericytes,Pericytes,1,1,0.9733
+C0598800,Pericytes,pericytes,1,1,0.9733
+C0599220,Protein Subunits,subunits,1,1,0.8377
+C0599297,Glomerular Basement Membrane,GBM,3,3,0.9938
+C0599333,Epithelium of bronchus,HBE,1,1,0.7548
+C0599333,Epithelium of bronchus,human bronchial epithelial,1,1,0.7548
+C0599874,Dioxygenases,3-dioxygenase 1,1,1,0.8009
+C0600327,Toxic Shock Syndrome,TSSs,1,1,0.8296
+C0600401,Retrotransposons,ERV-9 LTR retrotransposon,1,1,0.7944
+C0600600,3' Untranslated Regions,3' UTR,1,1,0.9868
+C0638262,"ITGB3 protein, human",ITGB3,1,1,0.9918
+C0648695,integrin alpha4beta7,alpha to beta,1,1,0.7652
+C0650224,chloromethyl methyl ether,Methyl,1,1,0.7886
+C0650224,chloromethyl methyl ether,methyl,1,1,0.7886
+C0660517,"1,1-dimethyl-4-acetylpiperazinium iodide",HPIP,1,1,0.9794
+C0663285,"NR1I3 protein, human",CAR,1,1,0.9865
+C0663285,"NR1I3 protein, human",Human Constitutive Androstane Receptor,1,1,0.9247
+C0663446,Positive Transcriptional Elongation Factor B,P-TEFb,2,2,0.9905
+C0665313,"activating transcription factor 6, human",ATF6,2,2,0.9623
+C0665341,Estrogen Receptor alpha,estrogen receptor alpha,2,2,0.989
+C0665341,Estrogen Receptor alpha,Eralpha,1,1,0.983
+C0665341,Estrogen Receptor alpha,Estrogen Receptor Alpha,1,1,0.989
+C0665690,fibroblast growth factor 13,FGF13,1,1,0.9893
+C0669365,"NOS3 protein, human",eNOS,1,1,0.9921
+C0672708,vorinostat,SAHA,2,2,0.9696
+C0672708,vorinostat,vorinostat,1,1,0.9791
+C0673026,"Prominin-1, human",CD133,3,3,0.994
+C0673026,"Prominin-1, human",CD133+,1,1,0.7375
+C0673026,"Prominin-1, human",CD133-,1,1,0.7375
+C0675116,"NDRG1 protein, human",NDRG1,1,1,0.9768
+C0675313,"EHF protein, human",Ets homologous factor,2,2,0.9789
+C0675390,"ARID1A protein, human",ARID1A,3,3,0.9413
+C0677647,Mevalonate,mevalonate,1,1,0.9565
+C0677886,Epithelial ovarian cancer,Epithelial Ovarian Cancer,2,2,0.984
+C0677930,Primary Neoplasm,primary tumors,2,2,0.9905
+C0677930,Primary Neoplasm,human mammary primary tumors ER+,1,1,0.7401
+C0678222,Breast Carcinoma,PDX mammary carcinoma,1,1,0.9036
+C0679739,Peer,PEER,1,1,0.9316
+C0682523,Human Cell Line,human cell line,1,1,0.9927
+C0682523,Human Cell Line,human cell lines,1,1,0.9939
+C0682638,Memory B Cells,Memory B cells,1,1,0.9839
+C0682639,Memory T Cells,Memory T Cells,1,1,0.9773
+C0682639,Memory T Cells,Memory T cells,1,1,0.9773
+C0682685,Synaptic cleft,synaptic,2,2,0.8032
+C0684249,Carcinoma of lung,A549 lung carcinoma cells,1,1,0.7568
+C0684249,Carcinoma of lung,lung carcinoma cells,1,1,0.8367
+C0684287,aldehyde dehydrogenases,ALDH,2,2,0.9739
+C0685938,Malignant neoplasm of gastrointestinal tract,gastrointestinal cancers,1,1,0.9889
+C0694883,STK11 gene,LKB1,2,2,0.991
+C0694888,PTEN gene,PTEN,2,2,0.9858
+C0699040,Cell surface,cell surface,1,1,0.9823
+C0699790,Colon Carcinoma,colon carcinoma cells,1,1,0.8474
+C0699791,Stomach Carcinoma,EBV-positive gastric carcinomas,1,1,0.7589
+C0699791,Stomach Carcinoma,gastric carcinoma,1,1,0.9914
+C0699949,airway disease,airway disease,1,1,0.9626
+C0728747,trastuzumab,trastuzumab,2,2,0.9566
+C0732611,Selective Estrogen Receptor Modulators,SERMs,1,1,0.9611
+C0733470,human leukocyte interferon,human lymphoblastoid cells,2,2,0.7401
+C0736268,Liver parenchyma,non-tumor liver tissues,1,1,0.7391
+C0740457,Malignant neoplasm of kidney,kidney cancer,2,2,0.9705
+C0751690,Malignant Peripheral Nerve Sheath Tumor,human malignant peripheral nerve sheath tumors,1,1,0.9223
+C0752229,Estrogen Receptor Modulators,Estrogen receptor coregulator binding modulators,1,1,0.8134
+C0752312,Mitogen-Activated Protein Kinases,ERK,2,2,0.9911
+C0752312,Mitogen-Activated Protein Kinases,MAPK,2,2,0.9641
+C0752689,Heterogeneous-Nuclear Ribonucleoprotein Group H,hnRNP H,1,1,0.9983
+C0753512,Telomere-Binding Proteins,telomere-binding,1,1,0.8909
+C0753826,Fuji lining LC,Fuji,1,1,0.7401
+C0754011,abiraterone,abiraterone,1,1,0.9678
+C0754515,"TERT protein, human",TERT,1,1,0.9792
+C0754727,"TLR2 protein, human",TLR1/TLR2,1,1,0.7626
+C0755123,Ski-interacting protein,SNW1,1,1,0.9788
+C0755295,"FBXW7 protein, human",FBXW7,1,1,0.9934
+C0796154,"SIMPSON-GOLABI-BEHMEL SYNDROME, TYPE 1",SGBS,1,1,0.9843
+C0796392,bevacizumab,bevacizumab,1,1,0.9706
+C0796494,lobe,lobe,1,1,0.9946
+C0812215,RAF1 gene,RAF1,2,2,0.9763
+C0812222,MDM2 gene,MDM2,2,2,0.9953
+C0812237,AXL gene,AXL,1,1,0.9812
+C0812241,BRAF gene,BRAF,4,3,0.979
+C0812246,TNF gene,TNF-alpha,5,5,0.9689
+C0812246,TNF gene,TNF,1,1,0.9944
+C0812246,TNF gene,TNFa,1,1,0.9959
+C0812248,TIAM1 gene,TIAM1,1,1,0.972
+C0812258,E2F1 gene,E2F1,2,2,0.9916
+C0812263,EPHA3 gene,HEK,2,2,0.9562
+C0812265,ERBB3 gene,ERBB3,1,1,0.9835
+C0812287,MYCN gene,MYCN,3,3,0.9688
+C0812287,MYCN gene,N-Myc,1,1,0.9771
+C0812289,MYCL gene,L-MYC,1,1,0.8632
+C0812289,MYCL gene,MYCL,1,1,0.9903
+C0812292,MYBL1 gene,MYBL1,1,1,0.9839
+C0812299,FOSL1 gene,Fra-1,2,1,0.9883
+C0812299,FOSL1 gene,FRA1,1,1,0.9685
+C0812304,GLI1 gene,GLI,1,1,0.9916
+C0812304,GLI1 gene,GLI1,1,1,0.967
+C0812313,JUNB gene,JUNB,1,1,0.9849
+C0812313,JUNB gene,JunB,1,1,0.9849
+C0814995,Skin cell,skin cells,1,1,0.9808
+C0815000,neuroblastoma cell,neuroblastoma cell,1,1,0.9909
+C0815002,GABAergic Neurons,GABAergic neurons,1,1,0.9748
+C0819757,Structure of parenchyma of lung,lung tissue,2,2,0.9875
+C0819757,Structure of parenchyma of lung,IPF lung tissue,1,1,0.8661
+C0819757,Structure of parenchyma of lung,Lung Tissue,1,1,0.9875
+C0819757,Structure of parenchyma of lung,lung tissues,1,1,0.9776
+C0850639,Premalignant Lesion,premalignant lesions,3,3,0.9854
+C0851285,Regulation,HER2-regulated,1,1,0.7216
+C0851285,Regulation,Wnt-regulated,1,1,0.7488
+C0851285,Regulation,p53-regulated,1,1,0.7488
+C0854196,Hepatobiliary Neoplasm,human hepatobiliary,1,1,0.7189
+C0854796,Unresectable Hepatoblastoma,unresectable hepatoblastoma,1,1,0.9757
+C0868971,Human embryo,Human Embryo Single Cell,1,1,0.7064
+C0868971,Human embryo,Human Embryos,1,1,0.9868
+C0870951,Neural Network Simulation,Neural Gene Network,1,1,0.8548
+C0870951,Neural Network Simulation,neuronal networks,1,1,0.8136
+C0872050,Human Fetal Tissue,Human Fetal,1,1,0.7754
+C0872050,Human Fetal Tissue,human fetal,1,1,0.7754
+C0872076,Pluripotent Stem Cells,human pluripotent stem cells,19,19,0.8732
+C0872076,Pluripotent Stem Cells,pluripotent stem cells,15,15,0.9763
+C0872076,Pluripotent Stem Cells,Pluripotent Stem Cells,8,8,0.9763
+C0872076,Pluripotent Stem Cells,Human Pluripotent Stem Cells,6,6,0.8732
+C0872076,Pluripotent Stem Cells,human pluripotent stem cell,4,4,0.8687
+C0872076,Pluripotent Stem Cells,Pluripotent stem cell,3,3,0.9764
+C0872076,Pluripotent Stem Cells,pluripotent stem cell,3,3,0.9764
+C0872076,Pluripotent Stem Cells,Human naÃ¯ve pluripotent stem cells,2,2,0.8403
+C0872076,Pluripotent Stem Cells,Pluripotent Stem Cell,2,2,0.9764
+C0872076,Pluripotent Stem Cells,human pluripotent cells,2,2,0.7828
+C0872076,Pluripotent Stem Cells,pluripotent stem cell-derived,2,2,0.7754
+C0872076,Pluripotent Stem Cells,Pluripotent Cells,1,1,0.8969
+C0872076,Pluripotent Stem Cells,Pluripotent Stem,1,1,0.8867
+C0872076,Pluripotent Stem Cells,Pluripotent Stem Cell Cardiomyocytes,1,1,0.7408
+C0872076,Pluripotent Stem Cells,Pluripotent Stem Cell-Derived,1,1,0.7754
+C0872076,Pluripotent Stem Cells,Pluripotent cell,1,1,0.8881
+C0872076,Pluripotent Stem Cells,human pluripotent stem cells [Single Cell RNA-Seq,1,1,0.7048
+C0872076,Pluripotent Stem Cells,human pluripotent stem cells-,1,1,0.8069
+C0872076,Pluripotent Stem Cells,pluripotent cells,1,1,0.8969
+C0872076,Pluripotent Stem Cells,pluripotent stem cell lines,1,1,0.8687
+C0872351,monolayer,monolayer,1,1,0.9744
+C0878681,Dent's disease,Disease patients,2,2,0.7464
+C0879615,Stromal Neoplasm,tumor stroma,1,1,0.8896
+C0883208,Lymphoma cells,lymphoma cells,1,1,0.9913
+C0898756,Heterogeneous-Nuclear Ribonucleoprotein L,hnRNP L,1,1,0.9979
+C0903042,"WFDC2 protein, human",EP4,1,1,0.977
+C0903042,"WFDC2 protein, human",human epididymis cells,1,1,0.7498
+C0903042,"WFDC2 protein, human",human epididymis epithelium,1,1,0.7024
+C0905893,"PAX7 protein, human",PAX7,1,1,0.9494
+C0905893,"PAX7 protein, human",Pax7,1,1,0.9494
+C0906558,"CDKN1C protein, human",CDKN1C,1,1,0.9845
+C0908880,EWS-FLI1 fusion protein,EWS-FLI1,2,2,0.9928
+C0917891,Xenograft Model Antitumor Assays,tumor xenograft,1,1,0.846
+C0917996,Cerebral Aneurysm,human cerebral aneurysms [RNA-seq],1,1,0.7253
+C0919267,ovarian neoplasm,ovarian cancer,3,3,0.9846
+C0919267,ovarian neoplasm,Ovarian Cancer,1,1,0.9846
+C0919267,ovarian neoplasm,human ovarian cancer cells,1,1,0.7611
+C0919267,ovarian neoplasm,ovarian cancer cells,1,1,0.8368
+C0919428,NQO1 gene,NQO1,1,1,0.9908
+C0919487,NTRK1 gene,Neurotrophic Tyrosine Kinase Receptor 1,1,1,0.9852
+C0919509,FGFR1 gene,FGFR1,1,1,0.997
+C0919528,KMT2A gene,MLL1,2,2,0.9757
+C0919528,KMT2A gene,MLL,1,1,0.9543
+C0920995,Subintima,lamina,1,1,0.9929
+C0927195,Stroma,stroma,2,2,0.9988
+C0934502,anatomical layer,layer,1,1,0.967
+C0935572,Stalking (behavior),stalk,2,2,0.9638
+C0935597,Acinus organ component,Acinus,1,1,0.9817
+C0935992,Telomerase RNA Component,TERC,1,1,0.9312
+C0946608,Citrus aurantiifolia (plant),LIMÂ,1,1,0.7348
+C0949892,Ebolavirus,Ebolavirus,2,2,0.9631
+C0950301,Baker's Antifol,BAF,1,1,0.9544
+C0950625,Neural Cell Adhesion Molecule L1,L1CAM,1,1,0.9636
+C0960948,Mi-2 Nucleosome Remodeling and Deacetylase Complex,NuRD,1,1,0.715
+C0961208,"TRAF3IP2 protein, human",TRAF3IP2,1,1,0.9366
+C0963182,Tankyrase,tankyrase,1,1,0.9473
+C0965245,"CD274 protein, human",PD-L1,3,3,0.996
+C0965245,"CD274 protein, human",CD274,1,1,0.9923
+C0965398,"FCRL4 protein, human",FcRL4,1,1,0.9921
+C0965915,sharpin,SHARPIN,1,1,0.9734
+C0966897,hepcidin,Hepcidin,1,1,0.9256
+C0967993,"KEAP1 protein, human",Keap1,1,1,0.9915
+C0968086,"RBM15 protein, human",RBM15,1,1,0.9833
+C0968181,"IRF5 protein, human",IRF5,1,1,0.9894
+C0971207,"TLR7 protein, human",TLR7,1,1,0.9942
+C0971226,EBV-encoded nuclear antigen 1,EBNA1,1,1,0.7185
+C0971285,Aurora Kinase A,AURKA,1,1,0.9829
+C0999806,Human papillomavirus 16,Human Papillomavirus 16 Oncoproteins,1,1,0.779
+C1017317,Ancylostoma ceylanicum (invertebrate),Ancylostoma ceylanicum,1,1,0.9565
+C1019118,Ips <Invertebrate>,iPS,1,1,0.9947
+C1083374,unclassified dsDNA viruses,dsDNA,1,1,0.85
+C1099168,interferon kappa,IFN-kappa,1,1,0.9817
+C1099355,RNA-Induced Silencing Complex,RISC,2,2,0.9808
+C1099360,"HNRNPM protein, human",hnRNP M [hnRNPM,1,1,0.8816
+C1101610,MicroRNAs,microRNA-9,1,1,0.7869
+C1113654,Neural Stem Cells,neural stem cells,3,3,0.9826
+C1113654,Neural Stem Cells,Human Neural Stem Cell,2,2,0.8475
+C1113654,Neural Stem Cells,human neural stem cells,2,2,0.851
+C1113654,Neural Stem Cells,Human Neural Stem Cells,1,1,0.851
+C1113654,Neural Stem Cells,Neural Stem Cells,1,1,0.9826
+C1113654,Neural Stem Cells,human neural stem cell tissue,1,1,0.7388
+C1121142,O-GlcNAc transferase,O-GlcNAc transferase,1,1,0.9529
+C1121711,Estrogen Receptor 1,estrogen receptor 1,1,1,0.9899
+C1122016,"MLL3 protein, human",KMT2C,1,1,0.9949
+C1122259,"SETDB1 protein, human",SETDB1,1,1,0.9598
+C1122962,gefitinib,gefitinib,4,3,0.9613
+C1134651,beta-Glucans,Beta-glucan,1,1,0.9858
+C1135130,Avastin,Avastin,1,1,0.9662
+C1135918,"Myocytes, Smooth Muscle",HCASM,1,1,0.7297
+C1135918,"Myocytes, Smooth Muscle",Smooth Muscle Cells,1,1,0.9828
+C1135918,"Myocytes, Smooth Muscle",airway smooth muscle cells,1,1,0.8449
+C1135918,"Myocytes, Smooth Muscle",human coronary smooth muscle cell,1,1,0.7297
+C1135936,Syncytiotrophoblasts,Syncytiotrophoblast,1,1,0.9759
+C1135936,Syncytiotrophoblasts,placenta syncytiotrophoblast,1,1,0.8186
+C1136023,Heterogeneous-Nuclear Ribonucleoprotein Group A-B,hnRNP proteins,2,2,0.8705
+C1136023,Heterogeneous-Nuclear Ribonucleoprotein Group A-B,hnRNP A1/A2 proteins,1,1,0.7398
+C1136174,Artemisinins,Artemisinins,1,1,0.9966
+C1136323,Logical Observation Identifiers Names and Codes,LNC,1,1,0.9834
+C1137010,GW9662,GW9662,1,1,0.9733
+C1137457,"CTGF protein, human",CTCF,7,7,0.9836
+C1140680,Malignant neoplasm of ovary,ovarian cancers,1,1,0.9894
+C1140680,Malignant neoplasm of ovary,ovarian carcinomas,1,1,0.9898
+C1141625,"ATF2 protein, human",ATF2,1,1,0.967
+C1143976,"TREM2 protein, human",TREM2,1,1,0.944
+C1144026,"EIF2C2 protein, human",Argonaute 2,2,2,0.9788
+C1144191,"MITF protein, human",MITF,1,1,0.9556
+C1149181,interferon-gamma binding,IFN-gamma,1,1,0.8685
+C1149190,IL-13R activity,IL-13R,1,1,0.9773
+C1150553,cAMP-dependent protein kinase activity,AMPK,2,2,0.9599
+C1150587,JUN kinase activity,JNK,1,1,0.9809
+C1155503,receptor signaling pathway via JAK-STAT,JAK-STAT,1,1,0.7756
+C1155711,Stem Cell Self-Renewal,self-renewal,1,1,0.8303
+C1155976,actin nucleation,Nuclear Actin,1,1,0.7866
+C1156210,chromatin remodeling,Chromatin remodelers CHD9,1,1,0.7357
+C1156305,pronuclear fusion,pronuclear,1,1,0.7909
+C1167110,Promyelocytic Leukemia Nuclear Bodies,ND10,1,1,0.9769
+C1167121,DNA replication factor A complex location,RPA,1,1,0.9979
+C1167122,DNA replication factor C complex,CRISPR/Cas9 activator Complex,1,1,0.7355
+C1167130,CCR4-NOT complex,Ccr4-Not,1,1,0.8489
+C1167386,complement component C1q complex location,C1q,1,1,0.9919
+C1168401,Squamous cell carcinoma of the head and neck,HNSCC,2,2,0.9905
+C1168401,Squamous cell carcinoma of the head and neck,HPV- head and neck squamous cell carcinoma,1,1,0.9322
+C1168401,Squamous cell carcinoma of the head and neck,Head and Neck Squamous cell carcinoma cell-lines,1,1,0.8615
+C1168401,Squamous cell carcinoma of the head and neck,head and neck and esophageal squamous cell carcinomas,1,1,0.8278
+C1171346,Human Embryonic Stem Cells,human embryonic stem cells,33,33,0.9803
+C1171346,Human Embryonic Stem Cells,Human Embryonic Stem Cells,6,6,0.9803
+C1171346,Human Embryonic Stem Cells,Human embryonic stem cells,3,3,0.9803
+C1171346,Human Embryonic Stem Cells,hESC,3,2,0.9841
+C1171346,Human Embryonic Stem Cells,human Embryonic Stem cells,2,2,0.9803
+C1171346,Human Embryonic Stem Cells,H9 hESC,1,1,0.8035
+C1171346,Human Embryonic Stem Cells,HEB-/- hESCs,1,1,0.7419
+C1171346,Human Embryonic Stem Cells,HES3 hESCs,1,1,0.7889
+C1171346,Human Embryonic Stem Cells,hESCs,1,1,0.9694
+C1171346,Human Embryonic Stem Cells,human embryonic stem cell,1,1,0.9802
+C1172090,"CDK9 protein, human",CDK9,3,3,0.976
+C1172253,"METTL3 protein, human",METTL3,3,3,0.9337
+C1172384,"EZH2 protein, human",EZH2,13,13,0.9898
+C1173181,"ZNF224 protein, human",human C2H2 zinc finger proteins [,1,1,0.7402
+C1174252,"PUM2 protein, human",PUMILIO,1,1,0.722
+C1174310,"MAML3 protein, human",Mastermind-like 3,1,1,0.9654
+C1175112,oxidized-L-alpha-1-palmitoyl-2-arachidonoyl-sn-glycero-3-phosphorylcholine,OxPAPC,1,1,0.985
+C1175582,"PBRM1 protein, human",PBRM1,1,1,0.8798
+C1175582,"PBRM1 protein, human",Polybromo-1,1,1,0.8798
+C1175888,"USP6 protein, human",USP6,1,1,0.9786
+C1176019,"Histone-Lysine N-Methyltransferase H3 Lysine-79 Specific, Human",DOT1L,2,2,0.9633
+C1176475,Ductal Carcinoma,duct carcinoma,1,1,0.9938
+C1179830,Epithelial cell of prostate,Prostate Epithelial Cell,1,1,0.9633
+C1181052,Thyroid Gland Follicular Cell,BRAFV600E thyrocyte,1,1,0.7183
+C1182605,Ciliated columnar cell of tracheobronchial tree,human bronchial epithelial cells,2,2,0.7507
+C1182605,Ciliated columnar cell of tracheobronchial tree,Bronchial Epithelial Cells,1,1,0.8149
+C1182605,Ciliated columnar cell of tracheobronchial tree,bronchial epithelial cells,1,1,0.8149
+C1182674,Transitional cell morphology,transitional,1,1,0.9825
+C1183898,Epithelial cell of prostatic duct,Prostate Epithelial Cells,2,2,0.8075
+C1183898,Epithelial cell of prostatic duct,human prostate epithelial cells,1,1,0.7318
+C1235660,Notch,Notch,6,6,0.9632
+C1257751,Erythroid Cells,Human Erythroid Cells,1,1,0.8489
+C1257751,Erythroid Cells,human erythroid cells,1,1,0.8489
+C1257771,"Burst-Forming Units, Erythroid",BFU-E,1,1,0.9964
+C1257772,"Colony-Forming Units, Erythroid",CFU-E,1,1,0.982
+C1257793,Lymphatic Endothelial Cells,lymphatic endothelial cells,2,2,0.9811
+C1257793,Lymphatic Endothelial Cells,LECs,1,1,0.9811
+C1257900,Colicin Plasmids,ETS factors,2,2,0.7123
+C1257909,Diploid Cell,Human Somatic Cell,3,3,0.8207
+C1257909,Diploid Cell,Somatic Cell Nuclear,2,2,0.7737
+C1257909,Diploid Cell,Somatic cell,2,2,0.9898
+C1257909,Diploid Cell,Somatic Cells,1,1,0.9826
+C1257909,Diploid Cell,Somatic Copy,1,1,0.7872
+C1257909,Diploid Cell,human somatic cell,1,1,0.8207
+C1257909,Diploid Cell,somatic cell,1,1,0.9898
+C1257910,Aneuploid Cell,aneuploid cells,1,1,0.9745
+C1257975,Mesenchymal Stem Cells,human mesenchymal stem cells,7,7,0.8747
+C1257975,Mesenchymal Stem Cells,mesenchymal stem cells,5,5,0.9779
+C1257975,Mesenchymal Stem Cells,mesenchymal cells,2,2,0.9764
+C1257975,Mesenchymal Stem Cells,MSC,1,1,0.9779
+C1257975,Mesenchymal Stem Cells,Mesenchymal Cell,1,1,0.9761
+C1257975,Mesenchymal Stem Cells,Mesenchymal Stem Cells,1,1,0.9779
+C1257975,Mesenchymal Stem Cells,mesenchymal RPE,1,1,0.7659
+C1257975,Mesenchymal Stem Cells,mesenchymal carcinoma cells,1,1,0.7811
+C1257975,Mesenchymal Stem Cells,mesenchymal stem cell,1,1,0.9784
+C1257995,"PTGIS protein, human",PTGIS,1,1,0.9407
+C1258005,HCT116 Cells,HCT116 cells,14,14,0.9617
+C1258005,HCT116 Cells,HCT116,6,6,0.903
+C1258005,HCT116 Cells,HCT-116 cell lines,1,1,0.8009
+C1258005,HCT116 Cells,HCT-116 cells,1,1,0.9706
+C1258005,HCT116 Cells,HCT116 p21-/- cells,1,1,0.8236
+C1258847,"CES1 protein, human",REH,2,2,0.9261
+C1259418,"MERTK protein, human",MERTK,1,1,0.9221
+C1259807,"CCNE1 protein, human",CCNE1,1,1,0.9906
+C1259807,"CCNE1 protein, human",cyclin E1,1,1,0.9615
+C1261468,Cell fusion,cell-cell,1,1,0.8363
+C1261473,Sarcoma,soft tissue sarcomas,2,2,0.9871
+C1261473,Sarcoma,FFPE sarcoma,1,1,0.7903
+C1261473,Sarcoma,sarcoma,1,1,0.9907
+C1266002,Non-small cell carcinoma,non-small cell carcinoma,1,1,0.9722
+C1266020,"Hepatocellular carcinoma, clear cell type",hepatocellular carcinoma cell lines,2,2,0.857
+C1266101,Thymic epithelial tumor,thymic epithelial tumors,1,1,0.9219
+C1266180,Large cell medulloblastoma,human medulloblastoma cell lines,1,1,0.7091
+C1267092,Smooth muscle (tissue),Human Airway Smooth Muscle,2,2,0.7098
+C1267092,Smooth muscle (tissue),Airway Smooth Muscle,1,1,0.8024
+C1267092,Smooth muscle (tissue),airway smooth muscle,1,1,0.8024
+C1267092,Smooth muscle (tissue),human airway smooth muscle,1,1,0.7098
+C1272516,Small cell glioblastoma,glioblastoma cell line U251,1,1,0.715
+C1272578,Skin fibroblast,skin fibroblasts,1,1,0.9839
+C1275081,Cardio-facio-cutaneous syndrome,ECFCs,1,1,0.7105
+C1275670,Collateral branch of vessel,collateral,1,1,0.979
+C1275678,Finding of tear meniscus (eye),meniscus tear,1,1,0.9783
+C1281743,Blastocyst structure,Human Blastocyst,1,1,0.8098
+C1281743,Blastocyst structure,human preimplantation embryos,1,1,0.8652
+C1282701,Extraembryonic membranes,extraembryonic,1,1,0.8582
+C1283285,Pancreatic bud,pancreatic bud,1,1,0.9543
+C1284009,Paraxial Mesoderm,Human Paraxial Mesoderm,1,1,0.8512
+C1291208,alpha-Ketoglutarate,dimethyl-2-ketoglutarate,1,1,0.7062
+C1292777,Aggressive natural killer-cell leukemia,Leukemia Cell Bank,1,1,0.8073
+C1292777,Aggressive natural killer-cell leukemia,aggressive B-cell lymphoma,1,1,0.7937
+C1292777,Aggressive natural killer-cell leukemia,natural killer-cell leukemia,1,1,0.8949
+C1301034,Pancreatic intraepithelial neoplasia,pancreatic intraepithelial neoplasia,1,1,0.9725
+C1301363,Blastic plasmacytoid dendritic cell neoplasm,Blastic Plasmacytoid Dendritic Cell Neoplasm,1,1,0.9851
+C1304890,Enteral,enteric neural,1,1,0.7267
+C1307407,"FRAP1 protein, human",mTOR,5,5,0.9327
+C1307598,"GATA3 protein, human",GATA3,2,2,0.9648
+C1307876,"NCOR2 protein, human",NCOR2,2,2,0.9744
+C1308189,"ERF protein, human",ETS2 Repressor,2,2,0.8737
+C1309084,"DDX3X protein, human",DDX3X,1,1,0.9913
+C1309370,"CADM1 protein, human",Lung Cancer Tumor Suppressors,1,1,0.9126
+C1309483,"DICER1 protein, human",Dicer,2,2,0.993
+C1309483,"DICER1 protein, human",DICER-,1,1,0.7609
+C1309710,"ZMYND8 protein, human",ZMYND8,2,2,0.9772
+C1309784,"WHSC1 protein, human",NSD2,1,1,0.9934
+C1309784,"WHSC1 protein, human",WHSC1,1,1,0.9751
+C1309881,"SETBP1 protein, human",SETBP1,1,1,0.9624
+C1310468,"DDX58 protein, human",RIG-I,5,5,0.9497
+C1311116,"RBPJ protein, human",RBPJ,1,1,0.988
+C1317895,"MLL2 protein, human",KMT2D,1,1,0.9929
+C1317909,"DUX4 protein, human",DUX4,4,4,0.9693
+C1317909,"DUX4 protein, human",human DUX4,2,2,0.8313
+C1318127,"YAP1 protein, human",YAP1,3,2,0.991
+C1321301,Peripheral blood mononuclear cell (cell),peripheral blood mononuclear cells,2,2,0.9851
+C1321301,Peripheral blood mononuclear cell (cell),Peripheral Blood Mononuclear Cells,1,1,0.9851
+C1321301,Peripheral blood mononuclear cell (cell),human peripheral blood mononuclear cells,1,1,0.987
+C1321301,Peripheral blood mononuclear cell (cell),peripheral blood monocytes,1,1,0.928
+C1321301,Peripheral blood mononuclear cell (cell),peripheral monocytes,1,1,0.7751
+C1326353,trophectodermal cell proliferation,trophectoderm,1,1,0.7135
+C1328504,Hormone refractory prostate cancer,castration-resistant prostate cancer,4,4,0.9775
+C1328504,Hormone refractory prostate cancer,CRPC,2,2,0.9775
+C1328504,Hormone refractory prostate cancer,CRPCa,1,1,0.872
+C1328504,Hormone refractory prostate cancer,Castrate Resistant Prostate Cancer,1,1,0.8612
+C1328504,Hormone refractory prostate cancer,castration-refractory prostate cancer,1,1,0.7573
+C1328818,Podocytes,Podocyte,1,1,0.9879
+C1328818,Podocytes,human podocytes,1,1,0.7908
+C1328819,Small Molecule,EZH2 small molecule inhibitor,1,1,0.7014
+C1332065,AIM2 gene,AIM2,1,1,0.9914
+C1332078,"Anaplastic large cell lymphoma, ALK negative",ALK- ALCL,1,1,0.9288
+C1332085,RUNX1/RUNX1T1 Fusion Protein,AML1-ETO,3,3,0.7947
+C1332120,ATR gene,ATR,1,1,0.9796
+C1332371,BAG1 gene,cochaperone Bag-1L,2,2,0.7698
+C1332380,BAP1 gene,BAP1,1,1,0.9733
+C1332399,BCL6 gene,BCL6,5,5,0.993
+C1332426,BMP5 gene,BMP5,1,1,0.991
+C1332564,Small cell neuroendocrine carcinoma of bladder,bladder cancer cell lines,1,1,0.768
+C1332610,Brain Stem Glioblastoma,Glioblastoma Stem Cells,2,2,0.7699
+C1332610,Brain Stem Glioblastoma,Glioblastoma stem cells,1,1,0.7699
+C1332610,Brain Stem Glioblastoma,glioblastoma stem cell,1,1,0.7889
+C1332610,Brain Stem Glioblastoma,glioblastoma stem cells,1,1,0.7699
+C1332684,CCL21 gene,SLC,1,1,0.995
+C1332691,CCL5 gene,cell-specific,1,1,0.8087
+C1332757,CHKA gene,CHKA,1,1,0.9588
+C1332803,CTNNB1 gene,CTNNB1,1,1,0.9864
+C1332823,CXCR4 gene,CXCR4,1,1,0.9986
+C1332884,Central Nervous System Leukemia,CNS leukemia,1,1,0.9657
+C1333229,"POLR2A protein, human",POLR2A,1,1,0.9538
+C1333242,DNMT3B gene,DNMT3B,3,3,0.9875
+C1333242,DNMT3B gene,DNMT3B7,1,1,0.7789
+C1333242,DNMT3B gene,Dnmt3b,1,1,0.9875
+C1333522,F3 gene,TF,1,1,0.9996
+C1333533,FBXW7 gene,Ago,1,1,0.9939
+C1333572,FOXO1 gene,FOXO1,2,2,0.9628
+C1333573,FOXO3 gene,FOXO3,1,1,0.9567
+C1333573,FOXO3 gene,FoxO3,1,1,0.9567
+C1333895,HDAC6 gene,HDAC6,1,1,0.9903
+C1333903,HMGA1 gene,HMGA1,1,1,0.9922
+C1333935,HYOU1 gene,hypoxia-regulated,1,1,0.7669
+C1333984,Hepatosplenic T-cell lymphoma,Hepatosplenic T-cell Lymphoma,1,1,0.983
+C1334002,High Grade Ductal Breast Carcinoma In Situ,High-Grade Ductal Carcinoma,1,1,0.803
+C1334030,Histiocytic and Dendritic Cell Neoplasm,Histiocytic Neoplasms,1,1,0.8071
+C1334089,IGF1 gene,IGF1,2,2,0.9809
+C1334096,IGFBP5 gene,IGFBP5,1,1,0.985
+C1334112,IL1B gene,IL-1b,1,1,0.9906
+C1334114,IL2RA gene,IL2RA,1,1,0.9466
+C1334125,CXCR1 gene,CXCR1,1,1,0.9968
+C1334126,CXCR2 gene,CXCR2,2,2,0.997
+C1334195,"IFNGR1 protein, human",Human IFN-gamma,1,1,0.7088
+C1334306,KDR gene,VEGFR2,1,1,0.9801
+C1334310,KLRB1 gene,CD161+,1,1,0.8007
+C1334477,MAP3K7 gene,TAK1,1,1,0.9743
+C1334481,MAPK7 gene,ERK5,1,1,0.9722
+C1334879,NGFR gene,NGFR,2,2,0.9951
+C1334889,NOTCH1 gene,NOTCH1,5,5,0.9687
+C1334894,NPM1 gene,NPM1,1,1,0.9928
+C1334899,NR3C1 gene,GR,1,1,0.9487
+C1334914,NURF,NURF,1,1,0.9891
+C1335060,Non-Small Cell Adenocarcinoma,non-small cell lung adenocarcinoma,1,1,0.9164
+C1335196,PBX3 gene,PBX3,1,1,0.9951
+C1335201,PDGFRA gene,Pdgfra,1,1,0.9669
+C1335212,PIK3CA gene,PIK3CA,1,1,0.9698
+C1335238,PPARG gene,PPARG,2,2,0.9812
+C1335253,PRDM1 gene,PRDM1,1,1,0.9531
+C1335253,PRDM1 gene,PRDM11,1,1,0.7039
+C1335302,Pancreatic Ductal Adenocarcinoma,Pancreatic Ductal Adenocarcinoma,1,1,0.9872
+C1335302,Pancreatic Ductal Adenocarcinoma,pancreatic ductal adenocarcinoma,1,1,0.9872
+C1335330,Papillomavirus Protein E2,HPV1 E2,1,1,0.7184
+C1335524,Prostatic Basal Cell Hyperplasia,human prostate basal cell hyperplasia reveals,1,1,0.8189
+C1335608,RECQL5 gene,RECQL5,1,1,0.9267
+C1335610,RELA gene,RelA,1,1,0.9877
+C1335624,RIPK2 gene,RIPK2,1,1,0.9495
+C1335625,RIPK3 gene,RIPK3,1,1,0.9493
+C1335631,ROCK1 gene,ROCK1,1,1,0.9611
+C1335654,RUNX1 gene,RUNX1,4,4,0.9777
+C1335654,RUNX1 gene,Runx1,1,1,0.9777
+C1335848,SMARCD2 gene,SMARCD2 k/d,1,1,0.8452
+C1335875,STAT5A gene,STAT5,1,1,0.9272
+C1336578,TAFAZZIN gene,TAZ,2,2,0.9659
+C1336587,"TAF7L protein, human",RNA Polymerase II-associated factor 1,1,1,0.7442
+C1336596,TCF3 gene,E47,1,1,0.9876
+C1336602,TEK gene,IE2,1,1,0.7312
+C1336602,TEK gene,TIE2,1,1,0.9299
+C1336602,TEK gene,Tie2,1,1,0.9299
+C1336670,TREX1 gene,TREX1,1,1,0.9548
+C1336674,TRIO gene,TRIO,1,1,0.9859
+C1336681,TSLP gene,TSLP,1,1,0.988
+C1336708,Testicular Germ Cell Tumor,testicular germ cell tumors,1,1,0.939
+C1336763,Toll-Like Receptor Family Gene,TLR,1,1,0.9978
+C1336781,"TCF7L2 protein, human",TCF4,2,1,0.9928
+C1336781,"TCF7L2 protein, human",TCF7L2,1,1,0.9871
+C1336781,"TCF7L2 protein, human",human T-cell,1,1,0.7504
+C1337001,WNT3 gene,WNT3,1,1,0.9966
+C1337050,hSWI/SNF Complex,SWI/SNF,4,4,0.9119
+C1337090,CREBBP gene,CREBBP,1,1,0.963
+C1337090,CREBBP gene,CREBBP+/+,1,1,0.8794
+C1364818,APP gene,APP,1,1,0.9688
+C1366462,KAT2B gene,Gcn5,1,1,0.997
+C1366526,BTG2 gene,BTG2,1,1,0.9905
+C1366557,TGFB1 gene,TGFb,3,3,0.9992
+C1366571,CXCL8 gene,CXCL8,1,1,0.9977
+C1366587,MCL1 gene,human myeloid leukemia cells,1,1,0.796
+C1366876,MAPK14 gene,p38,2,2,0.9932
+C1366882,MAPK1 gene,MAPK1,1,1,0.9679
+C1367453,NR4A1 gene,NR4A1,1,1,0.9846
+C1367710,C5 gene,C5a,1,1,0.9945
+C1383501,Cytoplasmic matrix,Cytosolic Hsp60,1,1,0.795
+C1383501,Cytoplasmic matrix,cytosol,1,1,0.9987
+C1383501,Cytoplasmic matrix,cytosolic DNA,1,1,0.8587
+C1384559,"POU2AF1 protein, human",POU2AF1,1,1,0.961
+C1384564,"CDK8 protein, human",CDK8,1,1,0.9785
+C1384621,"ENPP2 protein, human",ENPP2,1,1,0.9662
+C1412046,A2M gene,A2M,2,2,0.9897
+C1412050,SERPINA3 gene,SERPINA3,1,1,0.9433
+C1412056,AAVS1 gene,AAV,1,1,0.998
+C1412125,ACLY gene,ACLY,1,1,0.9537
+C1412215,ADAR gene,ADAR1,6,6,0.9834
+C1412215,ADAR gene,ADAR,1,1,0.9863
+C1412216,ADARB1 gene,ADAR2,1,1,0.9804
+C1412333,ALDH1A1 gene,ALDH1A1,1,1,0.9695
+C1412335,ALDH2 gene,ALDH2,1,1,0.9723
+C1412335,ALDH2 gene,ALDH2*,1,1,0.7639
+C1412339,ALDH5A1 gene,ALDH5A1,1,1,0.9594
+C1412517,RHOD gene,Rho,1,1,0.9887
+C1412575,ASCL2 gene,ASCL2,1,1,0.9753
+C1412616,ATF3 gene,ATF3,1,1,0.9643
+C1412617,ATF4 gene,ATF4,3,3,0.9587
+C1412697,ATRX gene,ATRX,2,2,0.9523
+C1412739,BASP1 gene,BASP1,1,1,0.979
+C1412821,BRD3 gene,BRD3R,1,1,0.729
+C1412824,ZFP36L1 gene,ZFP36L1,1,1,0.9895
+C1412841,BTK gene,BTK,2,2,0.9946
+C1413062,CACNA1H gene,Cav3.2,1,1,0.966
+C1413112,CAPN2 gene,Calpain 2,1,1,0.9537
+C1413158,CBX3 gene,CBX3,1,1,0.9896
+C1413262,CDK13 gene,CDK13,1,1,0.9767
+C1413322,CEBPA gene,C/EBP-alpha,1,1,0.9571
+C1413322,CEBPA gene,CEBPA,1,1,0.964
+C1413324,CEBPD gene,CEBPD,1,1,0.9645
+C1413338,CENPA gene,CenH3/CENP-A,1,1,0.7018
+C1413354,CFDP1 gene,p97,1,1,0.9898
+C1413379,CHD1 gene,CHD1,2,2,0.9603
+C1413381,CHD2 gene,CHD2,1,1,0.9565
+C1413487,CLIC6 gene,CLIC5,1,1,0.9535
+C1413754,CSHL1 gene,CSL,4,4,0.9882
+C1413769,CSRP3 gene,MLP,1,1,0.9646
+C1413824,CELF1 gene,CELF1,1,1,0.9562
+C1413825,CELF2 gene,CELF2,1,1,0.9511
+C1413827,CUX1 gene,CUX1,1,1,0.959
+C1413912,DAZAP1 gene,DAZAP1,1,1,0.9924
+C1413957,DDX17 gene,DDX17,1,1,0.9842
+C1413958,DDX18 gene,HAS1,1,1,0.9867
+C1413962,DDX3X gene,DDX3,1,1,0.9956
+C1413963,DDX5 gene,DDX5,1,1,0.9944
+C1413965,DHX8 gene,DHX8,1,1,0.9866
+C1413966,DHX9 gene,DHX9,1,1,0.9885
+C1414054,DISC1 gene,DISC1,1,1,0.9514
+C1414077,DLX3 gene,DLX3,1,1,0.9896
+C1414121,DNMT1 gene,DNMT1 HL60,1,1,0.735
+C1414123,DNMT3A gene,DNMT3A,2,2,0.9871
+C1414123,DNMT3A gene,Dnmt3a,1,1,0.9871
+C1414145,DPYSL2 gene,DPYSL2,1,1,0.9927
+C1414347,EIF4A1 gene,eIF4A1,1,1,0.9874
+C1414349,EIF4A2 gene,eIF4A2,1,1,0.9864
+C1414357,EIF4G2 gene,DAP5,1,1,0.983
+C1414371,ELAVL1 gene,HuR,1,1,0.9853
+C1414407,ENPP1 gene,ENPP1,1,1,0.9653
+C1414421,EPAS1 gene,EPAS1,2,2,0.9879
+C1414437,EPRS1 gene,EPRS,1,1,0.9706
+C1414461,ESR1 gene,ESR1,3,3,0.9829
+C1414465,ESRRB gene,Esrrb,1,1,0.9786
+C1414625,FKBP3 gene,FKBP25,1,1,0.9886
+C1414649,FMR1 gene,FMR1,1,1,0.9948
+C1414668,FOXC1 gene,Foxc1,1,1,0.9629
+C1414672,FOXD3 gene,FOXD3,1,1,0.9579
+C1414674,FOXE1 gene,FOXE1,1,1,0.9527
+C1414676,FOXE3 gene,FOXE3,1,1,0.9557
+C1414685,FOXM1 gene,FOXM1,4,3,0.9512
+C1414685,FOXM1 gene,FoxM1,1,1,0.9512
+C1414688,FOXP1 gene,FOXP1,2,1,0.9615
+C1414805,MTOR gene,mTORC1,1,1,0.9738
+C1414872,FXR1 gene,FXR1,1,1,0.9827
+C1414905,GABPA gene,Nrf2,3,3,0.9892
+C1414905,GABPA gene,NRF2,1,1,0.9892
+C1414990,GAS1 gene,GAS1,1,1,0.9831
+C1414991,GAS6 gene,GAS6,1,1,0.9477
+C1414993,GATA2 gene,GATA2,3,2,0.9686
+C1414995,GATA4 gene,GATA4,3,3,0.9596
+C1414996,GATA6 gene,GATA6,3,3,0.9502
+C1415020,KAT2A gene,KAT2A,1,1,0.9905
+C1415324,GSPT1 gene,GSPT1,1,1,0.9946
+C1415347,GTF2I gene,GTF2I,1,1,0.9939
+C1415384,H1-0 gene,H1.0,1,1,0.9904
+C1415388,H1-4 gene,H1.4,1,1,0.9926
+C1415488,HBS1L gene,HBS1L,1,1,0.9909
+C1415504,HTT gene,HTT,1,1,0.9989
+C1415549,HIRA gene,HIRA,2,2,0.993
+C1415626,FOXA1 gene,FOXA1,2,2,0.959
+C1415627,FOXA2 gene,FOXA2,1,1,0.9579
+C1415628,FOXA3 gene,FOXA3,1,1,0.949
+C1415631,HNF4G gene,HNF4G,1,1,0.9938
+C1415636,HNRNPA2B1 gene,Nuclear HNRNPA2B1,1,1,0.7467
+C1415638,HNRNPD gene,AUF1,4,2,0.9656
+C1415641,HNRNPF gene,hnRNPF,1,1,0.992
+C1415645,HNRNPK gene,hnRNPK,1,1,0.9983
+C1415646,HNRNPL gene,HNRNPL,1,1,0.9963
+C1415647,HNRNPM gene,hnRNPM,1,1,0.9981
+C1415653,HOXA1 gene,HOXA1,1,1,0.9622
+C1415655,HOXA13 gene,HOXA13,1,1,0.9638
+C1415661,HOXA7 gene,HOXA7,2,2,0.9375
+C1415664,HOXB13 gene,HOXB13,1,1,0.9586
+C1416180,IGKV1-27 gene,A20,2,2,0.9881
+C1416390,IL17D gene,IL-27,1,1,0.9929
+C1416401,IL1RL2 gene,IL36,1,1,0.7928
+C1416409,IL6R gene,IL6R,1,1,0.9757
+C1416419,ILF2 gene,ILF2,2,2,0.9835
+C1416433,IDO1 gene,IDO1,1,1,0.9347
+C1416467,FOXP3 gene,FOXP3,1,1,0.9625
+C1416480,ISL1 gene,ISL1,1,1,0.9846
+C1416525,JAG1 gene,JAG1,1,1,0.987
+C1416613,KCNQ1OT1 gene,KCNQ1OT1,1,1,0.985
+C1416631,KHSRP gene,KSRP,1,1,0.9901
+C1416657,KLF1 gene,KLF1,1,1,0.9905
+C1416661,KLF5 gene,KLF5,1,1,0.988
+C1416809,LDB1 gene,LDB1,3,2,0.9953
+C1416877,LMNA gene,LMNA,1,1,0.9667
+C1416963,SMAD5 gene,Smad5,1,1,0.9784
+C1416991,MALT1 gene,MALT1,2,2,0.9508
+C1417031,MAPRE3 gene,EBF3,1,1,0.9894
+C1417050,MBD2 gene,Demethylases,1,1,0.8723
+C1417050,MBD2 gene,MBD2,1,1,0.9924
+C1417050,MBD2 gene,m6A demethylase,1,1,0.8725
+C1417093,ME2 gene,malic enzyme 2,1,1,0.9801
+C1417098,MECP2 gene,MeCP2,1,1,0.9531
+C1417101,MEF2B gene,MEF2B,2,2,0.9533
+C1417106,MEIS2 gene,MEIS2,1,1,0.9571
+C1417374,MSR1 gene,SRA,1,1,0.9583
+C1417393,MT1E gene,MT1E,1,1,0.9859
+C1417422,MTHFD2 gene,MTHFD2,1,1,0.9881
+C1417584,MYT1 gene,Myt1,1,1,0.9741
+C1417585,MYT1L gene,Myt1l,1,1,0.9757
+C1417675,NEK6 gene,NEK6,1,1,0.9511
+C1417695,NFATC2 gene,NFATC2,1,1,0.9902
+C1417704,NFIB gene,NFIB,1,1,0.9963
+C1417735,NKX2-2 gene,NKX2.2,1,1,0.9875
+C1417820,NR0B1 gene,NR0B1,1,1,0.9818
+C1417825,NR1H4 gene,NR1H4,1,1,0.9849
+C1417830,NR2C2 gene,TR4,1,1,0.9371
+C1417837,NR4A3 gene,Nr4a3,1,1,0.9874
+C1417945,OGT gene,O-GlcNAc,1,1,0.9889
+C1418202,OTX2 gene,OTX2,1,1,0.9751
+C1418205,OVOL1 gene,OVO-like 1,1,1,0.9762
+C1418205,OVOL1 gene,OVOL1,1,1,0.9826
+C1418276,PAX6 gene,PAX6,2,1,0.9495
+C1418297,PCBP1 gene,PCBP1,1,1,0.9904
+C1418372,PCK2 gene,PCK2,1,1,0.9901
+C1418401,PDCD1 gene,PD-1,1,1,0.9921
+C1418489,PFKFB3 gene,PFKFB3,1,1,0.987
+C1418490,PFKFB4 gene,"6-phosphofructo-2-kinase/fructose-2,6-biphosphatase 4",1,1,0.9618
+C1418596,PITX2 gene,PITX2,1,1,0.963
+C1418676,PMP2 gene,PMP2,1,1,0.9934
+C1418768,POU5F1 gene,Oct4,1,1,0.9733
+C1418778,PPARD gene,PPARD,1,1,0.9798
+C1418816,PPM1D gene,Wip1,1,1,0.974
+C1418870,PRC1 gene,PRC1,1,1,0.9452
+C1418880,PRDX2 gene,TSA,2,2,0.981
+C1418921,PRKCI gene,PRKCI,1,1,0.943
+C1418944,PROCR gene,EPCR,1,1,0.9812
+C1418951,PROX1 gene,Prox1,2,2,0.9114
+C1418951,PROX1 gene,PROX1,1,1,0.9114
+C1419019,PSMB9 gene,LMP2,1,1,0.9907
+C1419031,PSMD13 gene,PSMD13,1,1,0.9716
+C1419054,PTBP1 gene,PTB,1,1,0.9827
+C1419054,PTBP1 gene,PTBP1,1,1,0.9844
+C1419149,PEX2 gene,PAF1,1,1,0.9623
+C1419288,KDM5A gene,RBP2,1,1,0.9934
+C1419296,RBM10 gene,RBM10,1,1,0.9746
+C1419300,RBM4 gene,RBM4,1,1,0.9908
+C1419420,RNF20 gene,RNF20,1,1,0.9768
+C1419603,RORC gene,RORC,1,1,0.9895
+C1419689,RPL9 gene,RPL9,1,1,0.9767
+C1419771,RUNX2 gene,RUNX2,2,2,0.9733
+C1419772,RUNX3 gene,RUNX3,1,1,0.9699
+C1419810,SALL2 gene,L-like,1,1,0.7119
+C1419846,SCD gene,SCD1,1,1,0.9634
+C1419989,SRSF1 gene,SRSF1,1,1,0.9961
+C1419991,SRSF11 gene,SFRS11,1,1,0.9856
+C1419994,SRSF3 gene,SRSF3,1,1,0.9966
+C1419998,SRSF7 gene,SRSF7,1,1,0.9902
+C1420000,SRSF9 gene,SRSF9,1,1,0.9905
+C1420123,SLC1A5 gene,ASCT2,1,1,0.9589
+C1420244,SLIT2 gene,Slit2,1,1,0.9691
+C1420258,SMN2 gene,SMN2,2,2,0.9805
+C1420270,SNAP25 gene,SNAP25,1,1,0.9893
+C1420317,SOX10 gene,SOX10,3,3,0.9588
+C1420318,SOX11 gene,SOX11,1,1,0.9618
+C1420322,SOX2 gene,SOX2,3,3,0.97
+C1420323,SOX15 gene,SOX15,1,1,0.9625
+C1420328,SOX5 gene,SOX5,1,1,0.9614
+C1420331,SOX9 gene,SOX9,2,2,0.953
+C1420331,SOX9 gene,SRA1,1,1,0.9939
+C1420331,SOX9 gene,Sox9,1,1,0.953
+C1420332,SP100 gene,Sp100,1,1,0.939
+C1420342,SPARC gene,SPARC,1,1,0.9404
+C1420357,SPHK1 gene,SphK1,1,1,0.9151
+C1420368,SPOP gene,SPOP,1,1,0.9487
+C1420588,TARDBP gene,TDP-43,1,1,0.9943
+C1420610,TBX21 gene,T-bet,1,1,0.9852
+C1420614,TBX4 gene,TBX4,1,1,0.9936
+C1420631,HNF1A gene,HNF1,1,1,0.9952
+C1420631,HNF1A gene,HNF1A,1,1,0.9935
+C1420638,TCF21 gene,TCF21,2,2,0.9863
+C1420643,TCF7L1 gene,TCF7L1,1,1,0.9859
+C1420645,ZEB1 gene,ZEB1,1,1,0.9886
+C1420682,TEAD4 gene,TEAD4,1,1,0.9687
+C1420710,TGFB1I1 gene,estrogen receptor/coactivator,1,1,0.8033
+C1420836,EP400 gene,EP400,3,3,0.9696
+C1420865,TP53BP1 gene,53BP1,1,1,0.9864
+C1421152,JMJD1C gene,JMJD1C,1,1,0.9917
+C1421240,TUFT1 gene,TUFT1,1,1,0.9762
+C1421254,U2AF1 gene,U2AF1,5,4,0.9932
+C1421293,UBE3A gene,E6AP,1,1,0.9765
+C1421355,UNC119 gene,human retina,3,3,0.7504
+C1421414,KDM6A gene,KDM6A,2,1,0.9902
+C1421417,UXT gene,UXT,1,1,0.9935
+C1421428,VASP gene,VASP,1,1,0.9943
+C1421467,TRPV1 gene,TRPV1,1,1,0.962
+C1421496,WDR5 gene,WDR5,1,1,0.9976
+C1421536,XIST gene,XIST+,1,1,0.708
+C1421565,YY1 gene,YY1,1,1,0.9978
+C1421635,ZNF143 gene,ZNF143,1,1,0.9965
+C1421887,BCL11B gene,BCL11B,2,2,0.9965
+C1422009,TP63 gene,TP63,2,2,0.9924
+C1422009,TP63 gene,p63,1,1,0.9926
+C1422073,BRD4 gene,BRD4,14,14,0.9793
+C1422073,BRD4 gene,Brd4,3,3,0.9644
+C1422073,BRD4 gene,Bromodomain-containing Protein 4,1,1,0.9793
+C1422084,FBXO10 gene,FBXO10,1,1,0.9766
+C1422085,FBXO11 gene,PRMT9,1,1,0.9487
+C1422104,KDM2B gene,KDM2B,1,1,0.992
+C1422134,MACF1 gene,ACF7,1,1,0.9569
+C1422174,UBL5 gene,UBL5,1,1,0.9799
+C1422186,CYFIP1 gene,CYFIP1,1,1,0.9686
+C1422223,CNTNAP2 gene,CNTNAP2,1,1,0.9918
+C1422227,ADGRG6 gene,GPR126,1,1,0.9951
+C1422249,FOXP2 gene,FOXP2,1,1,0.9621
+C1422386,HDAC9 gene,HDAC,6,6,0.9794
+C1422394,BACH2 gene,BACH2,2,2,0.9468
+C1422492,RBM14 gene,coactivators,1,1,0.8306
+C1422551,SHANK2 gene,SHANK2,1,1,0.9692
+C1422735,KLF15 gene,KLF15,1,1,0.9821
+C1423021,ZEB2 gene,ZEB1/ZEB2,1,1,0.7652
+C1423021,ZEB2 gene,ZEB2,1,1,0.9861
+C1423066,SIRT6 gene,SIRT6,2,2,0.9673
+C1423067,SIRT7 gene,SIRT7,1,1,0.9668
+C1423110,ZFP91 gene,ZFP91,1,1,0.9875
+C1423573,IL36RN gene,IL36RN,1,1,0.9672
+C1423633,TLR9 gene,TLR9,1,1,0.9937
+C1423715,ADNP gene,ADNP,1,1,0.9729
+C1423837,SAMHD1 gene,SAMHD1,1,1,0.9657
+C1423884,WNT3A gene,Wnt3A,1,1,0.9948
+C1423887,LIN28A gene,LIN28A,3,3,0.9523
+C1423887,LIN28A gene,LIN28,1,1,0.9447
+C1423887,LIN28A gene,Lin28,1,1,0.9447
+C1423931,ANGPTL4 gene,ANGPTL4,1,1,0.9465
+C1423951,MYOCD gene,MYOCD,1,1,0.9673
+C1423951,MYOCD gene,Myocardial Gene,1,1,0.8252
+C1424213,GAS5 gene,GAS5,2,2,0.9535
+C1424235,TRIM28 gene,TRIM28,3,3,0.9384
+C1424458,SRRM2 gene,SRRM2,1,1,0.992
+C1424499,SRSF10 gene,SRSF10,3,3,0.9813
+C1424590,WTAP gene,WTAP,3,3,0.9604
+C1424602,BCLAF1 gene,BCLAF1,1,1,0.9851
+C1424611,MFN2 gene,MFN2,1,1,0.9885
+C1424687,KAT7 gene,HBO1,1,1,0.9893
+C1424723,KDM4C gene,JMJD2C,1,1,0.9911
+C1424724,SARM1 gene,SARM,1,1,0.9959
+C1424808,OLFM1 gene,AMY,1,1,0.9965
+C1424853,SPDEF gene,SPDEF,1,1,0.9315
+C1424951,RNF111 gene,Arkadia,2,2,0.9373
+C1424999,METTL3 gene,m6A,10,9,0.9918
+C1425181,TFCP2L1 gene,Tfcp2l1,1,1,0.9899
+C1425260,ARID1B gene,ARID1B,3,3,0.9386
+C1425272,ARX gene,ARX,1,1,0.9464
+C1425328,SOX17 gene,SOX17,1,1,0.9642
+C1425389,RAB25 gene,RAB25,1,1,0.9757
+C1425389,RAB25 gene,Rab25,1,1,0.9757
+C1425441,RND1 gene,Rnd1,1,1,0.9766
+C1425569,ZHX2 gene,RAF,1,1,0.9839
+C1425583,NUSAP1 gene,NUSAP1,1,1,0.9895
+C1425650,LRRK2 gene,LRRK2,1,1,0.9965
+C1425745,PDCD1LG2 gene,PD-L2,1,1,0.9939
+C1425746,KLHL9 gene,KLHL9,1,1,0.9874
+C1426102,AATF gene,Che-1,2,2,0.9712
+C1426156,KANK1 gene,KANK1,1,1,0.9889
+C1426330,GPBAR1 gene,GPBAR1,1,1,0.9763
+C1426665,USP49 gene,USP49,1,1,0.9782
+C1426677,ATF7IP gene,ATF7IP,1,1,0.9469
+C1426808,AJUBA gene,AJUBAÂ,1,1,0.9162
+C1426812,SFMBT1 gene,SFMBT1,1,1,0.9861
+C1427004,MBNL3 gene,MBNL3,1,1,0.9879
+C1427021,EGFL7 gene,EGFL7,1,1,0.982
+C1427164,NANOG gene,NANOG,1,1,0.9939
+C1427203,FOXQ1 gene,FOXQ1,1,1,0.9469
+C1427221,SMYD2 gene,SMYD2,1,1,0.977
+C1427234,ASF1B gene,ASF1B,1,1,0.9704
+C1427272,CDKAL1 gene,CDKAL1,1,1,0.9833
+C1427363,RNF123 gene,KPC1,1,1,0.9881
+C1427500,PDHX gene,PDX1,1,1,0.9895
+C1427624,KDM1B gene,KDM1B,1,1,0.9928
+C1427665,SATB2 gene,SATB2,1,1,0.9654
+C1427734,CPEB1 gene,CPEB1,1,1,0.9879
+C1427808,DEPTOR gene,Deptor,1,1,0.9808
+C1427952,U2AF2 gene,U2AF2,1,1,0.9956
+C1428272,ASXL2 gene,ASXL2,1,1,0.9628
+C1428545,TRMT10C gene,TRMT10C,1,1,0.9761
+C1428636,CXXC5 gene,CXXC5,1,1,0.988
+C1428772,KDM6B gene,JMJD3,2,2,0.9861
+C1428772,KDM6B gene,KDM6B,1,1,0.9901
+C1428785,KDM1A gene,LSD1,7,6,0.9923
+C1428785,KDM1A gene,KDM1A,2,2,0.9914
+C1428785,KDM1A gene,Lysine-Specific Demethylase 1,1,1,0.9791
+C1428785,KDM1A gene,Lysine-specific demethylase 1,1,1,0.9791
+C1428863,TET1 gene,TET1,3,3,0.9647
+C1434346,"PARP3 protein, human",PARP3,1,1,0.9512
+C1435016,"ZRSR2 protein, human",ZRSR2,1,1,0.9934
+C1435338,nutlin 3,Nutlin-3,1,1,0.9728
+C1440080,Alveolar,alveolar,2,2,0.9759
+C1442459,3 Days,3D,3,3,0.9997
+C1442489,IKBKB gene,IKKB,2,1,0.993
+C1448193,"PHF20 protein, human",PHF20,1,1,0.9483
+C1449849,raf Kinases,RAF kinase,1,1,0.9726
+C1450218,Blood-Nerve Barrier,human blood-nerve barrier,1,1,0.8508
+C1456377,TFCP2 gene,TFCP2,1,1,0.987
+C1456392,RXRA gene,RXRA,1,1,0.9512
+C1456426,"MAGEA1 protein, human",MAGE-A1,1,1,0.9762
+C1456828,"MET protein, human",c-MET,1,1,0.9639
+C1458146,"TOP1 protein, human",Topoisomerase 1,1,1,0.9876
+C1458155,Mammary Neoplasms,breast tumors,3,3,0.992
+C1458155,Mammary Neoplasms,breast neoplasias,1,1,0.8124
+C1458155,Mammary Neoplasms,breast tumor,1,1,0.9908
+C1458155,Mammary Neoplasms,breast tumor cells,1,1,0.8215
+C1504404,Hippocampal Sclerosis,mesial temporal,1,1,0.7552
+C1506307,Kruppel-Like Transcription Factors,KLF10,1,1,0.8114
+C1506307,Kruppel-Like Transcription Factors,Kruppel-like factor-9,1,1,0.8837
+C1506770,lapatinib,Lapatinib,1,1,0.9717
+C1506770,lapatinib,lapatinib,1,1,0.9717
+C1511041,Balanced translocation of chromosome,BCRs,1,1,0.943
+C1511200,Bladder Tissue,bladder tissues,1,1,0.8769
+C1512035,Dopaminergic Neurons,dopaminergic neurons,1,1,0.9859
+C1512035,Dopaminergic Neurons,human dopaminergic neurons,1,1,0.8773
+C1512151,EWS/FLI 1 Type 4,EWS/FLI,1,1,0.8633
+C1512505,Breast Cancer Cell,breast cancer cells,22,22,0.8951
+C1512505,Breast Cancer Cell,breast cancer cell lines,9,9,0.8659
+C1512505,Breast Cancer Cell,Breast Cancer Cells,6,6,0.8951
+C1512505,Breast Cancer Cell,breast cancer cell line,3,3,0.8873
+C1512505,Breast Cancer Cell,Human Breast Cancer,2,2,0.8944
+C1512505,Breast Cancer Cell,MCF-7 breast cancer cells,2,2,0.7868
+C1512505,Breast Cancer Cell,breast cancer cell,2,2,0.992
+C1512505,Breast Cancer Cell,human breast cancer,2,2,0.8944
+C1512505,Breast Cancer Cell,human cancer cell lines,2,2,0.7198
+C1512505,Breast Cancer Cell,Breast Cancer Cell Line,1,1,0.8873
+C1512505,Breast Cancer Cell,Breast Cancer Cell Lines,1,1,0.8659
+C1512505,Breast Cancer Cell,ER+ breast cancer cell lines,1,1,0.81
+C1512505,Breast Cancer Cell,Human ALT Cancer Cells,1,1,0.7747
+C1512505,Breast Cancer Cell,Human Breast Cancer Cells,1,1,0.9898
+C1512505,Breast Cancer Cell,MCF7 breast cancer cell lines,1,1,0.7936
+C1512505,Breast Cancer Cell,MCF7 breast cancer cells,1,1,0.8053
+C1512505,Breast Cancer Cell,MCF7 human breast cancer cells,1,1,0.9105
+C1512505,Breast Cancer Cell,T47D-MTVL human breast cancer cells,1,1,0.8338
+C1512505,Breast Cancer Cell,breast cancer cell-lines,1,1,0.7868
+C1512505,Breast Cancer Cell,human breast,1,1,0.7462
+C1512505,Breast Cancer Cell,human breast cancer cell lines,1,1,0.8928
+C1512505,Breast Cancer Cell,human breast cells,1,1,0.8729
+C1512505,Breast Cancer Cell,human cancer cells,1,1,0.8442
+C1512505,Breast Cancer Cell,human colon cancer cells,1,1,0.7368
+C1512505,Breast Cancer Cell,human lung cancer cells,1,1,0.755
+C1512505,Breast Cancer Cell,tamoxifen-resistant human breast cancer cells,1,1,0.7251
+C1512977,Mammalian Cell,mammalian cells,1,1,0.8757
+C1513095,Melanoma Cell,melanoma cell,2,2,0.9915
+C1513143,Mesenchymal,mesenchymal,2,2,0.9728
+C1513143,Mesenchymal,Mesenchymal,1,1,0.9728
+C1513712,Mucinous,Mucinous Tubular,1,1,0.709
+C1513753,Multipotent Bone Marrow Stem Cell,multipotent mesoderm progenitor cells,1,1,0.8038
+C1513822,Consortium or Network,A network,2,2,0.9211
+C1513822,Consortium or Network,IRF4 network,1,1,0.7855
+C1514485,Proliferation,proliferating 4N,1,1,0.9115
+C1515984,Androgen Response Element,Human Androgen Responsive Elements [,1,1,0.7319
+C1516097,B lymphoblast,B Lymphoblastoid Cells,2,2,0.7102
+C1516119,sorafenib,sorafenib,2,1,0.9776
+C1516213,Cancer Patient,cancer patients,2,2,0.8879
+C1516835,En Bloc,bloc,1,1,0.8862
+C1516859,Stromal cell of endometrium,human endometrial stromal cells,3,3,0.837
+C1516960,Erythroid,erythroid,2,2,0.9917
+C1516960,Erythroid,Human Erythroid,1,1,0.7951
+C1516960,Erythroid,human erythroid,1,1,0.7951
+C1517161,Fetal Kidney,human fetal kidney,2,2,0.8064
+C1517163,Fetal Lung,Human Fetal Lung,1,1,0.7773
+C1517320,From,fromÂ,1,1,0.8295
+C1517336,G-Quadruplexes,G-quadruplex,2,2,0.9653
+C1517480,Gene Amplification Technique,STA,1,1,0.7155
+C1517565,Intratumoral Route of Drug Administration,intratumor,1,1,0.984
+C1517631,K-562,K562,1,1,0.9867
+C1517806,Leukemic Cell,leukemic cells,1,1,0.8567
+C1517886,Limited stage (cancer stage),early-stage gastric cancer,1,1,0.8076
+C1518071,Lymphoid,lymphoid,1,1,0.9875
+C1518178,Malignant Epithelial Small Cell,malignant lung epithelial cell lines,1,1,0.7624
+C1518271,Neuroectoderm,neuroectoderm,2,2,0.981
+C1518371,Non-Malignant,non-malignant,2,1,0.9754
+C1518371,Non-Malignant,non-malignant MCF10A,1,1,0.8068
+C1518999,Peripheral Blood Stem Cells,peripheral blood CD4 T cells,1,1,0.8253
+C1518999,Peripheral Blood Stem Cells,peripheral blood CD8 T cells,1,1,0.8253
+C1518999,Peripheral Blood Stem Cells,peripheral blood NK cells,1,1,0.862
+C1519221,Secretory cell,Secretory Cell,1,1,0.9887
+C1519658,Trophoblast cell,BeWo trophoblast cells,1,1,0.7902
+C1521761,Factor,Factor Im,1,1,0.8583
+C1521840,Target,HUSH target,1,1,0.7681
+C1522529,Islet Cell,human pancreatic endocrine cells,1,1,0.7201
+C1522619,Esophageal,human esophageal,1,1,0.7992
+C1523298,epithelial to mesenchymal transition,Epithelial-to-Mesenchymal,4,4,0.8915
+C1523298,epithelial to mesenchymal transition,epithelial-to-mesenchymal,2,2,0.8915
+C1523298,epithelial to mesenchymal transition,Type II Epithelial Mesenchymal,1,1,0.7566
+C1523298,epithelial to mesenchymal transition,epithelial-mesenchymal,1,1,0.8767
+C1523298,epithelial to mesenchymal transition,epithelial-mesenchymal transition-like,1,1,0.8879
+C1523298,epithelial to mesenchymal transition,epithelial/mesenchymal,1,1,0.7996
+C1523298,epithelial to mesenchymal transition,hypoxia-induced epithelial-mesenchymal transition,1,1,0.8028
+C1523298,epithelial to mesenchymal transition,mesothelial-to-mesenchymal,1,1,0.7508
+C1537011,Epoxyeicosatrienoic Acid,Epoxyeicosatrienoic Acids,1,1,0.912
+C1537486,KLF6 gene,iPS cell-derived,1,1,0.7949
+C1537489,KLF11 gene,KLF11,1,1,0.9772
+C1538153,ZBTB33 gene,Kaiso,1,1,0.9733
+C1538153,ZBTB33 gene,ZBTB33,1,1,0.9906
+C1538178,ZMYND11 gene,ZMYND11,2,2,0.9729
+C1538306,ATXN7L3 gene,ATXN7L3,1,1,0.9674
+C1538450,CHD8 gene,CHD8,2,2,0.948
+C1538450,CHD8 gene,CHD8Â,1,1,0.8017
+C1538456,CHMP2B gene,CHMP2B,1,1,0.9695
+C1538577,PARP1 gene,PARP,1,1,0.9635
+C1538631,PHB2 gene,PHB2,1,1,0.958
+C1538659,PKN1 gene,PKN1,1,1,0.9882
+C1538703,PORCN gene,PORCN,1,1,0.9454
+C1538791,RBM25 gene,RBM25,1,1,0.9823
+C1538842,RIPK4 gene,RIPK4,1,1,0.9448
+C1538917,ARAF gene,ARAF,1,1,0.9752
+C1539033,MIR17HG gene,miR-17-92,1,1,0.9769
+C1539044,SLIRP gene,SLIRP,1,1,0.9965
+C1539338,EHMT1 gene,EHMT1,1,1,0.996
+C1539445,TENT5C gene,FAM46C,2,2,0.9613
+C1539559,GDPD5 gene,GDE2,1,1,0.9918
+C1539628,H2AB3 gene,H2A.Bbd,1,1,0.987
+C1539790,KDM5C gene,KDM5C,1,1,0.9926
+C1539895,SUMO1 gene,SUMO-1,1,1,0.9753
+C1539902,SUZ12 gene,SUZ12,1,1,0.93
+C1540046,TRAF3IP2 gene,Act1,1,1,0.9268
+C1540100,TSPYL2 gene,hCINAP,1,1,0.7046
+C1540206,ASCC3 gene,ASCC3,1,1,0.9676
+C1540298,CDK19 gene,CDK19,2,2,0.9765
+C1564904,Catenins,Î²-catenin,3,3,0.863
+C1564985,Abraxane,Abraxane,1,1,0.9627
+C1565830,"PTGS1 protein, human",COX-1,1,1,0.9568
+C1567060,"RELA protein, human",Human RELA,1,1,0.7867
+C1567060,"RELA protein, human",NF-KB p65,1,1,0.872
+C1567965,Benzothiazoles,Benzotriazoles,1,1,0.7862
+C1568257,"BMP4 protein, human",BMP-4,1,1,0.9971
+C1568493,"RNASEL protein, human",Human RNase L,1,1,0.7115
+C1568493,"RNASEL protein, human",human prostate cancer,1,1,0.8907
+C1568493,"RNASEL protein, human",human prostate cancer cell lines,1,1,0.7337
+C1568493,"RNASEL protein, human",human prostate cancer xenograft,1,1,0.7337
+C1571705,Follicle,human T follicular,1,1,0.7849
+C1611863,"CD1C protein, human",Human blood CD1câº dendritic cells,1,1,0.7367
+C1611863,"CD1C protein, human",human blood dendritic cell,1,1,0.836
+C1619903,"HUWE1 protein, human",HUWE1 ubiquitin ligase,1,1,0.7953
+C1620114,"CDK12 protein, human",human CDK12,1,1,0.8463
+C1621958,Glioblastoma Multiforme,Glioblastoma Multiforme,1,1,0.9853
+C1621958,Glioblastoma Multiforme,glioblastoma multiforme patient,1,1,0.8582
+C1646817,Human bocavirus,Human Bocavirus 1,1,1,0.9417
+C1657235,NFAT protein binding,NFAT,1,1,0.7523
+C1667752,"IL33 protein, human",IL-33,1,1,0.9938
+C1679839,"PRDM1 protein, human",human PRDM12,1,1,0.7282
+C1700512,"BMP1 protein, human",Mammalian Protein,1,1,0.7727
+C1700957,"IL1RAP protein, human",IL-36,1,1,0.7879
+C1701901,Conditional,BRD4-dependent,2,2,0.7093
+C1701901,Conditional,AR-dependent,1,1,0.7661
+C1701901,Conditional,DEK-dependent,1,1,0.8084
+C1701901,Conditional,MYC-dependent,1,1,0.7361
+C1701901,Conditional,SOX2-dependent,1,1,0.7093
+C1704241,complex (molecular entity),BAF complexes,1,1,0.8281
+C1704336,Skeletal Myocytes,human skeletal myocytes,2,2,0.8492
+C1704336,Skeletal Myocytes,skeletal muscle progenitor cells,1,1,0.7278
+C1705314,Terminal Device,Extra Terminal (,1,1,0.7358
+C1705316,TERT wt Allele,hTERT,1,1,0.9432
+C1706289,Interleukin-27,Interleukin-27,1,1,0.96
+C1706389,STK11 wt Allele,LKB1/STK11,1,1,0.9561
+C1706757,Akita,AKIT,1,1,0.7703
+C1706912,BARRIER,barrier,1,1,0.982
+C1707291,NUT midline carcinoma,midline carcinoma,1,1,0.8473
+C1707719,Switch Device,Switch,1,1,0.9797
+C1708690,Let-7,let-7,2,2,0.9501
+C1709087,Multilayered Extended Release Tablet Dosage Form,Multilayer,1,1,0.7929
+C1709111,NBAS wt Allele,MYCN-amplified neuroblastoma,1,1,0.7634
+C1709160,Neoplastic,diffuse neoplastic,1,1,0.7598
+C1710494,Tuner Device,Tuner,1,1,0.9662
+C1741700,Serine-Arginine Splicing Factors,SR-Rich Protein,1,1,0.7308
+C1744034,"PALB2 protein, human",PALB2,1,1,0.9559
+C1749797,heart development,Human Cardiogenesis [,1,1,0.8145
+C1800706,Idiopathic Pulmonary Fibrosis,IPF,1,1,0.8719
+C1817293,glutamine transport,glutamine transporter,1,1,0.8765
+C1817541,senescence-associated vacuole,senescence-associated,1,1,0.7983
+C1817541,senescence-associated vacuole,senescence-associated long,1,1,0.7317
+C1818596,medial ganglionic eminence cell proliferation,Medial Ganglionic Eminence,1,1,0.792
+C1819994,host intracellular region,host cellular,1,1,0.8072
+C1819995,Host Cell,host cell,3,3,0.996
+C1819995,Host Cell,host cells,1,1,0.8131
+C1822686,SETD2 gene,SET2,1,1,0.9499
+C1822686,SETD2 gene,SETD2,1,1,0.9501
+C1822691,SETD7 gene,Set7,1,1,0.9451
+C1822692,KMT5A gene,SETD8,1,1,0.9418
+C1822789,SMG6 gene,SMG6,2,1,0.9759
+C1822800,SNHG5 gene,SNHG5,1,1,0.9856
+C1823178,ALKBH5 gene,ALKBH5,1,1,0.9576
+C1823185,AMIGO2 gene,AMIGO2,1,1,0.9508
+C1823488,TRIM24 gene,TRIM24,1,1,0.94
+C1823492,TRIM71 gene,LIN-41,1,1,0.9646
+C1823546,TTLL12 gene,TTLL12,1,1,0.9772
+C1823600,UPF1 gene,UPF1,1,1,0.9668
+C1823656,WAPL gene,WAPL,1,1,0.9748
+C1823726,INAVA gene,C1orf106,1,1,0.9877
+C1823882,YBX1 gene,YBX1,1,1,0.9933
+C1823897,YTHDC1 gene,YTHDC1,1,1,0.9876
+C1823935,CISD1 gene,mitoNEET,1,1,0.9831
+C1824069,ZNF804A gene,ZNF804A,1,1,0.9926
+C1824794,CDK12 gene,CDK12,1,1,0.9715
+C1824939,DIP2C gene,DIP2C,1,1,0.9562
+C1825022,EBF1 gene,EBF1,2,2,0.9889
+C1825027,UBR5 gene,EDD,1,1,0.9933
+C1825038,EHMT2 gene,EHMT2,1,1,0.9974
+C1825038,EHMT2 gene,G9a,1,1,0.9864
+C1825351,GIPC1 gene,Synectin,1,1,0.9725
+C1825463,HEXIM1 gene,HEXIM1,3,3,0.9746
+C1825588,IKZF1 gene,Ikaros,1,1,0.9744
+C1825786,LARP1 gene,LARP1,1,1,0.9688
+C1825790,LARP4B gene,LARP4B,1,1,0.9396
+C1826258,MLXIP gene,MondoA,1,1,0.9742
+C1826266,MORC2 gene,MORC2,3,3,0.9647
+C1826381,NCAPD3 gene,CAP-D3,1,1,0.9542
+C1826433,NLRC4 gene,NLRC4,1,1,0.9928
+C1826435,NLRP1 gene,NLRP1,1,1,0.9911
+C1826449,NOD2 gene,NOD2,1,1,0.9493
+C1826493,NUDT21 gene,CFIm25,1,1,0.9749
+C1826517,OSGIN1 gene,OSGIN1,1,1,0.9671
+C1826526,OVOL2 gene,OVOL2,1,1,0.9751
+C1826560,PDPN gene,podoplanin,1,1,0.9841
+C1826630,BPTF gene,BPTF,1,1,0.9914
+C1826642,POLA1 gene,POLA1,1,1,0.9517
+C1826758,RAB7A gene,RAB7,1,1,0.9617
+C1826779,ESRP2 gene,ESRP2,2,2,0.9861
+C1826781,RBM39 gene,RBM39,1,1,0.9875
+C1826944,RSPO1 gene,RSPO1,1,1,0.9807
+C1826961,S100A7A gene,S100A7A,2,1,0.9717
+C1831796,pazopanib,Pazopanib,1,1,0.9653
+C1832360,RNU6ATAC gene,U6atac,1,1,0.9533
+C1833235,AIMP2 gene,AIMP2,1,1,0.99
+C1835417,BCR-ABL Fusion Gene,BCR-ABL,1,1,0.9853
+C1835417,BCR-ABL Fusion Gene,BCR-ABL1+,1,1,0.7804
+C1835840,MIR29B1 gene,miR-29b-1,1,1,0.7475
+C1837820,GRHL2 gene,GRHL2,2,2,0.9656
+C1837820,GRHL2 gene,Grainyhead-like 2,1,1,0.9659
+C1840457,Retinal pigment epithelial atrophy,retinal pigment epithelial cells,2,2,0.7765
+C1847425,Abnormal oral glucose tolerance,NGT,1,1,0.7563
+C1847791,PAX3/FOXO1 Fusion Gene,PAX3-FOXO1,1,1,0.8701
+C1849394,Enhanced S-Cone Syndrome,ESCs,2,2,0.9811
+C1853131,MIR23B gene,MiRNA23B,1,1,0.9651
+C1854107,"Hyperaldosteronism, Familial, Type II",Hyperaldosteronism Type II,1,1,0.8725
+C1854634,RBFOX1 gene,RBFOX1,1,1,0.9916
+C1854634,RBFOX1 gene,Rbfox1,1,1,0.9916
+C1857796,INO80 gene,INO80,2,2,0.9134
+C1872880,BIX 01294,BIX-01294,1,1,0.9703
+C1879526,Aberrant Crypt Foci,Crypt Foci,1,1,0.7883
+C1881379,Lineage,Lineage,3,3,0.9801
+C1881379,Lineage,human lineage,1,1,0.7486
+C1881379,Lineage,otic lineage,1,1,0.7819
+C1882071,Network,networks,5,5,0.9811
+C1883178,Subclone,Subclones,1,1,0.8347
+C1883351,To,3' to,1,1,0.7069
+C1948023,Stimulation (motivation),[LRA stimulated],1,1,0.7638
+C1948068,belinostat,Belinostat,1,1,0.9927
+C1955469,Fixed tissue,Fixed tissue,1,1,0.9712
+C1955861,T-Cell Large Granular Lymphocyte Leukemia,T-cell large granular lymphocytic leukemia,1,1,0.978
+C1955939,Lymphoid Progenitor Cells,human lymphoid progenitors,1,1,0.7453
+C1956101,Cumulus Cells,human cumulus cell,1,1,0.7994
+C1956101,Cumulus Cells,human cumulus cells,1,1,0.8128
+C1956368,nutlin-3A,Nutlin-3a,3,3,0.9711
+C1956385,Plasmacytoid Dendritic Cells,plasmacytoid dendritic cells,2,2,0.9835
+C1956385,Plasmacytoid Dendritic Cells,pDCs,1,1,0.9835
+C1956385,Plasmacytoid Dendritic Cells,plasmacytoid dendritic cell,1,1,0.9841
+C1956421,Neoplastic Stem Cells,TICs,1,1,0.982
+C1956422,Cancer Stem Cells,cancer stem cell,2,2,0.9929
+C1956422,Cancer Stem Cells,Cancer Stem Cells,1,1,0.9866
+C1956422,Cancer Stem Cells,breast cancer stem cells,1,1,0.8339
+C1956422,Cancer Stem Cells,cancer stem cells,1,1,0.9866
+C1956422,Cancer Stem Cells,human cancer stem cells,1,1,0.8544
+C1956422,Cancer Stem Cells,liver cancer stem cells,1,1,0.8538
+C1957306,"CLP1 protein, human",Human CLP1,1,1,0.8281
+C1960398,HER2-positive carcinoma of breast,HER2-Positive Breast Cancer,1,1,0.956
+C1960398,HER2-positive carcinoma of breast,HER2-positive breast cancer,1,1,0.956
+C1961099,Precursor T-Cell Lymphoblastic Leukemia-Lymphoma,T cell acute lymphoblastic leukemia,2,2,0.9737
+C1961099,Precursor T-Cell Lymphoblastic Leukemia-Lymphoma,T-cell acute lymphoblastic leukemia,2,2,0.9723
+C1961099,Precursor T-Cell Lymphoblastic Leukemia-Lymphoma,T Cell acute lymphoblastic leukemia,1,1,0.9737
+C1969088,CISD2 gene,NAF-1,2,2,0.9781
+C1969641,HOTAIR gene,HOTAIR,2,2,0.9971
+C1970205,MIAT gene,MIAT,1,1,0.9932
+C1979768,Neuromuscular,neuromuscular,1,1,0.9904
+C1998098,panobinostat,Panobinostat,1,1,0.9909
+C1998098,panobinostat,panobinostat,1,1,0.9909
+C1999167,Old age,SEN,1,1,0.7594
+C1999257,ZGLP1 gene,ATAD3,1,1,0.7759
+C2239176,Liver carcinoma,hepatocellular carcinoma,7,7,0.9887
+C2239176,Liver carcinoma,human hepatocellular carcinoma,2,2,0.8961
+C2239176,Liver carcinoma,liver cancer cells,2,2,0.8918
+C2239176,Liver carcinoma,HCC,1,1,0.9887
+C2239176,Liver carcinoma,Hepatocellular Carcinoma,1,1,0.9887
+C2239176,Liver carcinoma,Hepatocellular carcinoma,1,1,0.9887
+C2239176,Liver carcinoma,Human Hepatocellular Carcinoma Huh-7 Cells,1,1,0.7727
+C2239176,Liver carcinoma,SK-Hep1 hepatocellular carcinoma cell lines,1,1,0.8033
+C2239176,Liver carcinoma,hepatocellular carcinoma cells,1,1,0.906
+C2239176,Liver carcinoma,liver cancer cell lines,1,1,0.88
+C2239804,PDE12 gene,PDE12,1,1,0.9778
+C2239866,PWWP2A gene,PWWP2A,1,1,0.9888
+C2239875,RBM47 gene,RBM47,3,3,0.986
+C2245774,5'-3' RNA helicase activity,5' to 3' RNA,1,1,0.7164
+C2247782,activation of protein kinase A activity,protein kinase C-activating,2,2,0.7811
+C2265586,histone H3-K36 methylation,H3K36me2,1,1,0.7699
+C2304881,Merkel cell polyomavirus,Merkel cell polyomavirus,1,1,0.9601
+C2330060,Brodmann area 40,BA40,1,1,0.9583
+C2331651,Polar Bodies,Polar Body Genomes (,1,1,0.7242
+C2340138,Hepatic Stellate Cells,hepatic stellate cells,2,2,0.9827
+C2347425,BEZ235,BEZ235,1,1,0.9674
+C2348174,MDV 3100,MDV3100,1,1,0.9524
+C2348499,FLT3 Internal Tandem Duplication,FLT3-ITD+ AML,1,1,0.7281
+C2349967,Compartment of cell,cancer stem cell compartment,1,1,0.7481
+C2350175,Erythroid Progenitor Cells,erythroid progenitor cells,2,2,0.9829
+C2350175,Erythroid Progenitor Cells,human erythroid progenitor cells,1,1,0.8941
+C2350332,Exosomes,Exosomes,4,4,0.9681
+C2350332,Exosomes,exosomes,2,2,0.9681
+C2350332,Exosomes,exosome,1,1,0.9741
+C2350562,Brominated Diphenyl Ethers,PBDE,1,1,0.9696
+C2604240,cortistatin A,cortistatin A,2,2,0.9901
+C2608045,Trilateral Retinoblastoma,Trilateral Retinoblastoma,1,1,0.9762
+C2611094,ERK1 and ERK2 cascade,ERK1/2,1,1,0.8227
+C2611154,NAD+ binding,NAD+,1,1,0.7958
+C2613137,histone lysine methylation,histone lysine,1,1,0.7907
+C2613324,histone H3-K4 acetylation,histone H3K4,1,1,0.7893
+C2613325,histone H3-K27 acetylation,H3K27 histone,1,1,0.8035
+C2674774,MLL/AF4 FUSION GENE,MLL-AF4,2,2,0.8395
+C2677316,MSMP gene,PC-3,1,1,0.9941
+C2680450,SRRT gene,ARS2,1,1,0.9606
+C2697585,Hepatocellular,liver hepatocellular cells,1,1,0.7888
+C2697961,trametinib,Trametinib,1,1,0.9786
+C2697961,trametinib,trametinib,1,1,0.9786
+C2698903,"JAG1 protein, human",Jagged1,1,1,0.99
+C2698936,RNA-Binding Protein Musashi Homolog 1,Musashi1,1,1,0.7423
+C2700087,Tubular Epithelial Cell Count,tubular epithelial cells,1,1,0.827
+C2700343,15q11.2,15q11.2,1,1,0.9826
+C2703131,CAL 101,CAL-101,1,1,0.9709
+C2715150,"RORC protein, human",RORgamma,1,1,0.8564
+C2717756,Corneal Endothelial Cell Loss,Corneal Endothelial Cells,1,1,0.8252
+C2717756,Corneal Endothelial Cell Loss,corneal endothelial cells,1,1,0.8252
+C2717756,Corneal Endothelial Cell Loss,human corneal endothelial cells,1,1,0.7533
+C2717822,Histone Demethylases,UTX histone demethylases,2,2,0.9146
+C2717822,Histone Demethylases,histone demethylase,1,1,0.985
+C2717940,Hep G2 Cells,HepG2 cells,4,4,0.9295
+C2717940,Hep G2 Cells,HepG2,2,2,0.8616
+C2717940,Hep G2 Cells,HepG2 cell,1,1,0.9198
+C2717959,Induced Pluripotent Stem Cells,iPS cells,4,4,0.9758
+C2717959,Induced Pluripotent Stem Cells,iPSC,3,3,0.9941
+C2717959,Induced Pluripotent Stem Cells,human iPS cells,2,2,0.7655
+C2717959,Induced Pluripotent Stem Cells,iPS Cell,1,1,0.9703
+C2743673,teplizumab,Teplizumab,3,3,0.9855
+C2752798,intestinal epithelial cell maturation,intestinal epithelial cells,3,3,0.7928
+C2752798,intestinal epithelial cell maturation,HIECs,1,1,0.7282
+C2752798,intestinal epithelial cell maturation,Human Intestinal Epithelial Cells,1,1,0.7282
+C2752798,intestinal epithelial cell maturation,intestinal epithelial cell,1,1,0.8461
+C2752912,epithelial-mesenchymal cell signaling,epithelial-mesenchymal cell,1,1,0.869
+C2753301,histone H3-K36 demethylation,H3K36,3,2,0.8135
+C2753504,interleukin-35 receptor binding,IL-35,1,1,0.9931
+C2754763,histone H3-K27 demethylation,H3K27 mono-methylation,1,1,0.7076
+C2755544,mesendoderm migration,mesendoderm,1,1,0.7596
+C2755747,"phosphatidylinositol-3,4,5-trisphosphate binding",PIP3,1,1,0.788
+C2825796,MIR17 wt Allele,miR-17,1,1,0.9856
+C2826019,MIR221 wt Allele,miR-221,1,1,0.9865
+C2827433,Argonaute Proteins,Argonaute,2,2,0.9765
+C2827433,Argonaute Proteins,Argonaute Proteins,1,1,0.9696
+C2829000,UCA1 gene,UCA1,1,1,0.9936
+C2829966,NUPR1 gene,NUPR1,1,1,0.9836
+C2930696,tofacitinib,tofacitinib,1,1,0.9692
+C2930967,Gastro-enteropancreatic neuroendocrine tumor,GEP-NET,1,1,0.8941
+C2931822,Nasopharyngeal carcinoma,Nasopharyngeal Carcinoma,3,3,0.9821
+C2931822,Nasopharyngeal carcinoma,nasopharyngeal carcinoma,2,2,0.9821
+C2936239,HEK293 Cells,HEK293 cells,7,7,0.9401
+C2936239,HEK293 Cells,HEK293T cells,5,5,0.8114
+C2936239,HEK293 Cells,HEK 293T cells,2,2,0.8209
+C2936239,HEK293 Cells,293T,1,1,0.8972
+C2936239,HEK293 Cells,293T cells,1,1,0.9374
+C2936239,HEK293 Cells,HEK 293,1,1,0.8857
+C2936239,HEK293 Cells,HEK 293 cells,1,1,0.9593
+C2936239,HEK293 Cells,Human 293T cells,1,1,0.7516
+C2936239,HEK293 Cells,human embryonic kidney 293 cells,1,1,0.8992
+C2936239,HEK293 Cells,human kidney cell line,1,1,0.8343
+C2936411,Th17 Cells,Human Th17 Cells,1,1,0.7589
+C2936411,Th17 Cells,Th17,1,1,0.9547
+C2936498,Embryoid Bodies,Human Embryoid Body,1,1,0.8193
+C2936597,Human papillomavirus 31,HPV31,1,1,0.9825
+C2936598,Pancreatic Stellate Cells,iPSCs,4,4,0.7294
+C2936626,Tumor Microenvironment,Breast Tumor Microenvironment 3' RNA,1,1,0.7829
+C2959953,Tetum Language,TET,1,1,0.9951
+C2973981,spliceostatin A,spliceostatin A,1,1,0.9568
+C2974289,crizotinib,Crizotinib,1,1,0.9794
+C2981819,BGJ398,BGJ398,1,1,0.9751
+C2984187,RNA-Binding Protein Musashi Homolog 2,Musashi-2,1,1,0.9778
+C2985183,ARN-509,ARN-509,1,1,0.9712
+C2986475,Antitumor,Antitumor,1,1,0.9848
+C2986475,Antitumor,antitumor,1,1,0.9848
+C2986658,Diffuse Intrinsic Pontine Glioma,DIPG,1,1,0.9339
+C2987431,tofacitinib citrate,Tofacitinib Citrate,1,1,0.971
+C3146221,Juvenile,Juvenile,1,1,0.9718
+C3158583,Hippo Signaling Pathway,Hippo,2,2,0.7277
+C3178810,Transcriptome,Transcriptome-wide,14,14,0.7737
+C3178844,Mesenchymal Stromal Cells,mesenchymal stromal cells,1,1,0.9697
+C3179112,Feeder Cell Layers,feeder layer,1,1,0.9573
+C3179121,Human Umbilical Vein Endothelial Cells,HUVEC,3,3,0.8716
+C3179121,Human Umbilical Vein Endothelial Cells,Human Umbilical Vein Endothelial Cells,3,3,0.9715
+C3179121,Human Umbilical Vein Endothelial Cells,human umbilical vein endothelial cells,2,2,0.9715
+C3179121,Human Umbilical Vein Endothelial Cells,HUVECs,1,1,0.9715
+C3181682,cabozantinib,Cabozantinib,1,1,0.9456
+C3192263,vemurafenib,Vemurafenib,1,1,0.9859
+C3192263,vemurafenib,vemurafenib,1,1,0.9859
+C3271793,positive regulation of cell migration by vascular endothelial growth factor signaling pathway,VEGF-induced,1,1,0.7741
+C3272529,Intestinal Neuroendocrine Tumor,intestinal neuroendocrine tumors,1,1,0.933
+C3273781,SP3 wt Allele,PR2,1,1,0.7064
+C3274132,PIK3CA NP_006209.2:p.H1047R,PIK3CA-H1047R,1,1,0.8125
+C3274678,MLL/AFF1 Fusion Protein,MLL-AF4 oncofusion proteins,1,1,0.7574
+C3274681,MLL/MLLT3 Fusion Gene,MLL-AF9,1,1,0.8397
+C3463824,MYELODYSPLASTIC SYNDROME,Myelodysplastic Syndromes,1,1,0.9773
+C3471356,PCAT1 gene,PCAT-1,1,1,0.9834
+C3494414,Polycomb Repressive Complex 2,PRC2,5,5,0.9457
+C3496194,Epidermal cells,SECs,1,1,0.881
+C3496194,Epidermal cells,human epidermal stem cell,1,1,0.7587
+C3496194,Epidermal cells,skin epithelial cells,1,1,0.881
+C3496793,enzalutamide,enzalutamide,3,3,0.9784
+C3496793,enzalutamide,Enzalutamide,1,1,0.9784
+C3498657,Subventricular Zone,Subventricular Zone,1,1,0.9309
+C3501358,ibrutinib,Ibrutinib,1,1,0.9788
+C3530053,CUDC-907,CUDC-907,1,1,0.9784
+C3535670,human adipose preparation,Human Adipose,1,1,0.9921
+C3539878,Triple Negative Breast Neoplasms,triple-negative breast cancer,5,5,0.9659
+C3539878,Triple Negative Breast Neoplasms,MDA-MB-231 triple-negative breast cancer cells,1,1,0.7744
+C3539878,Triple Negative Breast Neoplasms,triple-negative breast cancer cell lines,1,1,0.8365
+C3539878,Triple Negative Breast Neoplasms,triple-negative breast cancers,1,1,0.97
+C3539881,gamma-interferon,IFNÎ³,1,1,0.9928
+C3540014,CENTRAL NERVOUS SYSTEM DIAGNOSTIC RADIOPHARMACEUTICALS,central nervous system,1,1,0.9741
+C3540280,LINC00673 gene,SLNCR1,2,2,0.9789
+C3542845,BANCR gene,BANCR,1,1,0.9698
+C3641722,Effector T-Lymphocyte,T Effector Lymphocytes,1,1,0.9211
+C3641847,Epstein-Barr Nuclear Antigen 2,EBNA2,1,1,0.9898
+C3642254,Ovarian High Grade Serous Adenocarcinoma,high-grade serous ovarian cancer,2,2,0.7193
+C3642254,Ovarian High Grade Serous Adenocarcinoma,high grade serous ovarian cancer,1,1,0.7021
+C3642254,Ovarian High Grade Serous Adenocarcinoma,high-grade serous ovarian carcinoma,1,1,0.8827
+C3642254,Ovarian High Grade Serous Adenocarcinoma,ovarian high-grade serous carcinoma,1,1,0.8827
+C3642347,Basal-Like Breast Carcinoma,basal-like breast cancer,2,2,0.9784
+C3642347,Basal-Like Breast Carcinoma,Human basal-like breast cancer cell line HCC1143,1,1,0.7081
+C3658200,Clustered Regularly Interspaced Short Palindromic Repeats,DOCK8 CRISPR,1,1,0.7235
+C3658289,Human Induced Pluripotent Stem Cells,hiPSCs,1,1,0.9785
+C3658298,External Lateral Ligament,LCL,1,1,0.9914
+C3658354,Aurora Kinases,Aurora kinases,1,1,0.98
+C3661517,Neutrophil Band Cells,stalk cells,1,1,0.7123
+C3710967,"latent Orf73 antigen, human herpesvirus 8",LANA,1,1,0.9999
+C3710967,"latent Orf73 antigen, human herpesvirus 8",LNA,1,1,0.9677
+C3711547,"AURKB protein, human",Aurora B,1,1,0.9839
+C3711557,"AURKA protein, human",Aurora,1,1,0.9262
+C3711557,"AURKA protein, human",Aurora-A,1,1,0.9819
+C3711983,3MB-PP1,3MB-PP1,1,1,0.9887
+C3714606,Neural,neural,7,7,0.9774
+C3811474,SENCR gene,SENCR,1,1,0.9673
+C3816168,B-Cell Receptor Complex,B-cell receptor,1,1,0.9651
+C3820560,RNA N6-methyladenosine methyltransferase complex,N6-methyladenosine,3,3,0.7295
+C3824340,exosomal secretion,Exosomal,1,1,0.7089
+C3824340,exosomal secretion,exosomal,1,1,0.7089
+C3828338,Reprogram,Reprogrammed myeloid cell,1,1,0.7027
+C3828338,Reprogram,Reprogrammed neurons,1,1,0.7731
+C3828361,Recent Thymic Emigrant,thymic emigrants,1,1,0.8669
+C3829683,histone H3 trimethyl Lys4,H3K4me3,2,2,0.9905
+C3829684,Histone H3 Lysine 9,H3K9,1,1,0.9891
+C3829685,Histone H3 Lysine 4,H3K4,2,2,0.9921
+C3829685,Histone H3 Lysine 4,Histone H3 lysine 4,1,1,0.9556
+C3830308,Epstein-Barr Virus Early RNA,Epstein-Barr virus-encoded MHC class I TAP,1,1,0.719
+C3831111,Chromatin Immunoprecipitation Sequencing,ChIP-seq,4,4,0.9665
+C3849193,"TGFA protein, human",TGFÎ²,3,3,0.7792
+C3849193,"TGFA protein, human",TGFÎ²1,1,1,0.7792
+C3850017,Endothelial Progenitor Cells,Endothelial Progenitor Cells,1,1,0.9808
+C3850017,Endothelial Progenitor Cells,endothelial progenitor,1,1,0.9012
+C3853635,Race,human 3' RACE,1,1,0.9029
+C3859811,human skin preparation,human skin,2,2,0.9875
+C3859811,human skin preparation,Human Skin,1,1,0.9875
+C3884533,"BTC protein, human",beta-cells,1,1,0.7165
+C3887934,FUS/ERG FUSION GENE,FUS-ERG,1,1,0.8857
+C3890720,PC-3 cell line,PC-3 cells,1,1,0.9612
+C3890720,PC-3 cell line,PC3 cells,1,1,0.9546
+C3891713,HHV8 ORF73 Gene,KSHV LANA,1,1,0.9331
+C3893601,A axonemal microtubule,tubule,1,1,0.9346
+C3894683,Extracellular Vesicles,Extracellular Vesicles,1,1,0.986
+C3894683,Extracellular Vesicles,cancer extracellular vesicles,1,1,0.8695
+C3894683,Extracellular Vesicles,extracellular vesicles,1,1,0.986
+C3896514,cholangiocyte proliferation,Cholangiocytes,1,1,0.7043
+C3897260,UACC-62,UACC-62,1,1,0.9871
+C3897686,SK-MEL-28,SK-Mel-28,1,1,0.9756
+C3898555,MDA-MB-435,MDA-MB-435 cells,1,1,0.8121
+C3898826,IDH1 NP_005887.2:p.R132X,IDH1-R132H,1,1,0.7749
+C3898881,Histone H3 Lysine 28,H3K27,4,4,0.9844
+C3898882,Histone H3 Acetyl Lys28,H3K27ac,1,1,0.9802
+C3899488,High-Throughput Sequencing of RNA Isolated by Crosslinking Immunoprecipitation,Ago2 HITS-CLIP,1,1,0.8206
+C3899807,CDK4/6 Inhibition,CDK4/6,3,3,0.8373
+C4019080,Dorsolateral Prefrontal Cortex,DLPFC,1,1,0.815
+C4019080,Dorsolateral Prefrontal Cortex,Dorsolateral Prefrontal Cortex Neurons,1,1,0.8684
+C4019080,Dorsolateral Prefrontal Cortex,dorsolateral prefrontal cortex,1,1,0.9583
+C4049822,Stable Metabolic Disease,SMD,1,1,0.9782
+C4049845,2-deoxyglucose,2-deoxy-d-glucose,1,1,0.9839
+C4050317,Patient Derived Xenograft,PDX,1,1,0.877
+C4053532,Circulating Epithelial Cell,Circulating Epithelial Cells,1,1,0.9177
+C4063051,Social vulnerability,Vulnerabilities,1,1,0.8578
+C4082861,Vascular smooth muscle cell,vascular smooth muscle cell,1,1,0.9842
+C4084729,Cardiac Stem Cell,cardiac progenitors,2,2,0.8248
+C4084729,Cardiac Stem Cell,cardiac progenitor cells,1,1,0.913
+C4085194,Conventional Dendritic Cell,myeloid dendritic cells,1,1,0.9093
+C4085937,Adipose-derived Stromal Vascular Fraction Cells,Adipose-derived Stromal Stem Cells,1,1,0.7501
+C4086919,Tumor Antigen-specific Antibody,anti-tumor,1,1,0.8611
+C4086919,Tumor Antigen-specific Antibody,antigen-specific,1,1,0.8027
+C4086919,Tumor Antigen-specific Antibody,tumor-specific,1,1,0.8295
+C4086963,Whole Transcriptome Sequencing,RNA-seq,6,6,0.982
+C4086963,Whole Transcriptome Sequencing,RNA-Seq,3,3,0.982
+C4086963,Whole Transcriptome Sequencing,3' RNA-Seq,1,1,0.8661
+C4086963,Whole Transcriptome Sequencing,FFPE RNA-Seq I,1,1,0.7501
+C4086963,Whole Transcriptome Sequencing,HCT RNA-Seq,1,1,0.8216
+C4086963,Whole Transcriptome Sequencing,RNA-Seq II,1,1,0.8661
+C4086963,Whole Transcriptome Sequencing,RNA-seq B-ALL,1,1,0.7501
+C4235151,Wnt signalosome,LRP5/6,1,1,0.8182
+C4236857,bacterial outer membrane vesicle,bacterial membrane vesicles,1,1,0.8369
+C4277548,Cancer-Associated Fibroblasts,pancreatic cancer-associated fibroblasts,1,1,0.8444
+C4277577,A549 Cells,A549 Cell Line,1,1,0.9255
+C4277577,A549 Cells,A549 cell,1,1,0.9437
+C4277577,A549 Cells,A549 cells,1,1,0.952
+C4283899,"Androgen Receptor Splice Variant 3, Human",AR-V7,1,1,0.9465
+C4287589,Serous Tubal Intraepithelial Carcinoma,serous tubal intra-epithelial carcinoma,1,1,0.8665
+C4287767,DS-3201 Tosylate,EZH1/2,1,1,0.7055
+C4288814,Liver X Receptor-Like Family,LXRs,1,1,0.7401
+C4288937,Human Papillomavirus Positive,HPV+,1,1,0.9758
+C4289970,Anti-PD1 Monoclonal Antibody,anti-PD-1,1,1,0.7734
+C4289970,Anti-PD1 Monoclonal Antibody,anti-PD1,1,1,0.7685
+C4320366,LNCPRESS1 gene,LncPRESS1,1,1,0.9517
+C4330475,Immune Cell,human immune cell,1,1,0.8033
+C4330475,Immune Cell,immune cell type,1,1,0.8315
+C4505192,THP-1 Cells,THP-1 cells,2,2,0.9495
+C4505192,THP-1 Cells,THP-1,1,1,0.8548
+C4508067,AZD5153,AZD5153,1,1,0.9846
+C4511687,Pancreatic Intraductal Papillary Mucinous Neoplasm,Intraductal Papillary Mucinous Neoplasms,1,1,0.8618
+C4511687,Pancreatic Intraductal Papillary Mucinous Neoplasm,pancreatic intraductal papillary mucinous neoplasms,1,1,0.9435
+C4521512,MIR506 wt Allele,miR-503,2,2,0.7038
+C4521594,United States Military enlisted E8 (qualifier value),E8,1,1,0.9999
+C4522160,Invasive Mucinous Lung Adenocarcinoma,invasive mucinous adnocarcinoma,1,1,0.8526
+C4525548,Fish Melanoma,zebrafish melanoma,1,1,0.7638
+C4525597,Autologous Peripheral Blood Mononuclear Cells,PBMCs,3,3,0.7961
+C4527303,PI3K/MTOR Pathway Mutation,PI3K/mTOR,1,1,0.7704
+C4527316,Chimeric Antigen Receptor T-cells,CAR-T cells,1,1,0.9501
+C4528785,Non-Metabolic Medical Gases,Non-Metabolic,1,1,0.7685
+C4551686,Malignant neoplasm of soft tissue,cancer tissue,1,1,0.7162
+C4684401,Merkel Cell Polyomavirus T Antigen Positive,Merkel cell polyomavirus small T antigen,1,1,0.8279
+C4684677,First-in-Human Study,First-in-human Phase 1,1,1,0.7115
+C4684677,First-in-Human Study,first-in-human,1,1,0.8504
+C4684951,Formalin-Fixed Paraffin-Embedded,FFPE,1,1,0.9393
+C4684951,Formalin-Fixed Paraffin-Embedded,Formalin-Fixed Paraffin-Embedded Prostate Cancer,1,1,0.8109
+C4690844,mRNA alternative polyadenylation,APA,1,1,0.8605
+C4704710,CRISPR-Associated Protein 9,Cas9,4,4,0.8127
+C4704950,Adipose-Derived Mesenchymal Stem Cells,adipose-derived mesenchymal stem cells,1,1,0.9747
+C4704952,Bone Marrow Mesenchymal Stem Cells,bone marrow mesenchymal stem cells,1,1,0.978
+C4721402,"INS protein, human",human Pumilio proteins,1,1,0.7314
+C4721414,Mantle cell lymphoma,mantle cell lymphoma,2,2,0.9759
+C4721414,Mantle cell lymphoma,Mantle Cell Lymphoma,1,1,0.9759
+C4721414,Mantle cell lymphoma,Mantle Cell Lymphoma Cells,1,1,0.88
+C4721414,Mantle cell lymphoma,Mantle cell lymphoma,1,1,0.9759
+C4727083,Epigenome,Epigenomes,3,3,0.9809
+C4744539,ATAC-Seq,ATAC-seq,1,1,0.9733
+C4744827,Derived Cell Line,urine derived cells,1,1,0.7276
+C4761345,ADAR wt Allele,ADAR,1,1,0.9256
+C4761367,MicroRNA 1290,miR-129,1,1,0.7636
+C4761474,TINAGL1 wt Allele,androgen-regulated,1,1,0.9057
+C4763622,Epstein-Barr Viral Status,Epstein-Barr viral,1,1,0.8778
+C4764118,Lean Mass,Lean,1,1,0.7179
+C5202600,Histone H2A.V,H2A.Z.2,1,1,0.9808
+C5202600,Histone H2A.V,H2A.Z],1,1,0.834
+C5202726,Stabilin-1,Stabilin-1,1,1,0.9853
+C5202968,Histone H1.5,Histone H1.5,1,1,0.9467
+C5205215,MET Gene Mutation Negative,wild-type(WT,1,1,0.755
+C5226280,"SLFN12 protein, human",Human Schlafen 5,1,1,0.7856
+C5236017,Fumarate Hydratase-Deficient Renal Cell Carcinoma,FH-deficient,1,1,0.8113
+C5392070,Immune Checkpoint Proteins,Immune Checkpoint,1,1,0.8847
+C5392114,T Follicular Helper Cells,Tfh,1,1,0.9894
+C5393824,Cutaneous lesions,cutaneous lesions,1,1,0.9867
+C5401424,Innate Lymphoid Cell,Innate Lymphoid Cells,1,1,0.8979
+C5401424,Innate Lymphoid Cell,innate lymphoid cells,1,1,0.8979
+C5416839,Amniotic Epithelial Cells,human Amniotic Epithelial cells,1,1,0.9786
+C5419456,Allogeneic Adipose-derived Mesenchymal Stem Cells,Adipose-Derived Mesechymal Stromal Cells,1,1,0.704
+C5419555,Formalin-Fixed Paraffin-Embedded Tissue Scroll,Formalin-Fixed Paraffin-Embedded tissues,1,1,0.8812
+C5420594,Histone H3 Trimethyl Lys28,H3K27me3,2,2,0.9941
+C5441588,"Histone H3.3, human",H3.3,3,3,0.8071
+C5441588,"Histone H3.3, human",Histone H3.3,1,1,0.9449
+C5441588,"Histone H3.3, human",histone H3.3,1,1,0.9449
+C5441588,"Histone H3.3, human",histone H3.3K27,1,1,0.7453
+C5441588,"Histone H3.3, human",histone H3.3K36,1,1,0.7453
+C5441626,"HNRNPA2B1 protein, human",hnRNP A2/B1,1,1,0.986
+C5446371,Diseased,undiseased,2,2,0.7881
+C5447228,Increased Cellular Aggregates,cellular aggregates,1,1,0.8225
+C5544403,Secretome,SECRETOME,1,1,0.9912
+C5551176,Tumor cells,tumour cells,2,2,0.9922
+C5551293,IFNB1 wt Allele,IFN-b,1,1,0.9638
+C5551293,IFNB1 wt Allele,IFN-beta,1,1,0.9638
+C5552711,Circulating Endothelial Cell,Tumor-derived circulating endothelial cell,1,1,0.7972
+C5555123,TRA-1-81 Antigen,TRA-1-81+ H1,1,1,0.7401
+C5555124,TRA-1-60 Antigen,TRA-1-60+ H1,1,1,0.7519
+C5670142,Monocytic Myeloid-Derived Suppressor Cell Count,human monocytic myeloid-derived,1,1,0.7109
+C5670542,Posterior Fossa Ependymoma,posterior fossa ependymomas,2,2,0.9122
+C5690732,MDA-MB-231 Cells,MDA-MB-231 cells,4,4,0.9707
+C5690732,MDA-MB-231 Cells,MDA-MB-231 breast cancer cells,2,2,0.77
+C5690732,MDA-MB-231 Cells,MDA-MB-231,1,1,0.9392
+C5690732,MDA-MB-231 Cells,MDA-MB-231 Breast Cancer Cell Lines,1,1,0.7434
+C5690732,MDA-MB-231 Cells,MDA-MB-231 cell,1,1,0.9674
+C5690732,MDA-MB-231 Cells,MDA-MB-231 cell line,1,1,0.948
+C5690732,MDA-MB-231 Cells,MDA-MB231,1,1,0.7028
+C5690765,Limbal Stem Cells,CECs,1,1,0.8777
+C5690765,Limbal Stem Cells,Cornea epithelial cells,1,1,0.8777
+C5690765,Limbal Stem Cells,corneal epithelial cells,1,1,0.9068
+C5690812,Ribosome Profiling,Ribo-seq,1,1,0.9667
+C5690848,Interferon Lambda,Type I IFNs,1,1,0.7941
